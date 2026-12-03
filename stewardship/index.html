@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lead Steward Season Kit · M Coburn</title>
+<meta name="author" content="M Coburn">
+<meta name="description" content="A work sample for the Chicago Park District Volunteer Stewardship Coordinator role: support behind the stewards who run the program.">
+<meta property="og:title" content="Lead Steward Season Kit">
+<meta property="og:description" content="Your stewards already run the program. This kit is about running the support behind them.">
+<meta name="theme-color" content="#0B6B3A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,700;1,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--g:#0B6B3A;--g2:#2f8a57;--ink:#14201a;--mut:#56635b;--line:#d5e2d9;--lt:#eef6f0;--bg:#f6f8f6;--amb:#8a5a00;--ambl:#fbefd9}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{font-family:"Source Sans 3",system-ui,sans-serif;color:var(--ink);background:var(--bg);font-size:18px;line-height:1.45;padding-bottom:env(safe-area-inset-bottom)}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+.splash{background:var(--g);color:#fff;min-height:92vh;display:flex;align-items:center}
+.splash .wrap{padding-top:48px;padding-bottom:48px}
+.kick{font-size:13px;letter-spacing:.09em;text-transform:uppercase;font-weight:700;opacity:.8}
+h1{font-family:Lora,Georgia,serif;font-size:clamp(36px,8vw,58px);line-height:1.02;margin:10px 0 12px}
+.hook{font-family:Lora,Georgia,serif;font-style:italic;font-size:clamp(19px,3.4vw,24px);margin:0 0 26px;max-width:30ch}
+.leaf{display:flex;gap:6px;margin-bottom:6px}.leaf i{width:14px;height:22px;border-radius:14px 0;background:#fff;opacity:.9;display:block}.leaf i:nth-child(2){opacity:.6}.leaf i:nth-child(3){opacity:.35}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.btn{font:inherit;font-weight:700;border:0;border-radius:12px;padding:12px 18px;background:#fff;color:var(--g);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.btn.ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.6)}
+.btn.g{background:var(--g);color:#fff}.btn.gl{background:var(--lt);color:var(--g)}
+.btn.sm{padding:8px 12px;font-size:15px}
+.who{margin-top:28px;font-size:15px;opacity:.85}
+nav.toc{position:sticky;top:0;background:rgba(246,248,246,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);z-index:5}
+nav.toc .wrap{display:flex;gap:16px;overflow-x:auto;padding-top:10px;padding-bottom:10px;font-size:15px;font-weight:700;white-space:nowrap}
+nav.toc a{color:var(--g);text-decoration:none}
+section{padding:40px 0 10px}
+h2{font-family:Lora,Georgia,serif;color:var(--g);font-size:28px;line-height:1.15;margin:4px 0 10px}
+.sk{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);font-weight:700}
+.builds{font-size:15px;color:var(--g);font-weight:700;background:var(--lt);border-radius:10px;padding:8px 12px;margin:8px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.card{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:14px 16px}
+.card h3{margin:0 0 4px;font-size:18px}
+.card.keep{background:var(--lt);border-color:var(--lt)}
+.stat b{display:block;font-family:Lora,Georgia,serif;font-size:34px;color:var(--g);line-height:1}
+.stat span{font-size:15px;color:var(--mut)}
+.src{font-size:13px;color:var(--mut);margin-top:10px}
+.chart{display:flex;align-items:flex-end;gap:6px;height:200px;margin:14px 0 4px;padding:0 2px}
+.chart div{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;font-size:13px;color:var(--mut)}
+.chart div i{display:block;width:100%;background:var(--g);border-radius:6px 6px 0 0;transition:height .6s}
+.chart div b{color:var(--ink);font-size:13px;margin-bottom:3px}
+.chart div span{margin-top:4px}
+ul.take{padding-left:20px}ul.take li{margin:6px 0}
+.board-tools{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.chip{font:inherit;font-size:14px;font-weight:700;border:1.5px solid var(--line);background:#fff;border-radius:20px;padding:6px 12px;cursor:pointer;color:var(--ink)}
+.chip.on{background:var(--g);border-color:var(--g);color:#fff}
+.req{background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;margin:8px 0;display:grid;grid-template-columns:1fr auto;gap:4px 10px;align-items:center}
+.req .s{font-weight:700}.req .m{font-size:14px;color:var(--mut)}
+.tag{font-size:13px;font-weight:700;padding:4px 10px;border-radius:14px;cursor:pointer;border:0;font-family:inherit;white-space:nowrap}
+.t-new{background:var(--ambl);color:var(--amb)}.t-routed{background:#e8eefc;color:#2a4a9a}.t-ready{background:var(--lt);color:var(--g)}.t-done{background:#eee;color:#555}
+form.add{background:#fff;border:1.5px dashed var(--g2);border-radius:12px;padding:12px 14px;margin:12px 0;display:grid;gap:8px}
+form.add label{font-size:14px;font-weight:700}
+form.add input,form.add select{font:inherit;font-size:16px;padding:8px 10px;border:1.5px solid var(--line);border-radius:8px;width:100%}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.cal{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}
+.cal .m{background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;font-size:15px}
+.cal .m b{color:var(--g);display:block;font-size:16px}
+.cal .m.ex{background:var(--lt);border-color:var(--lt)}
+.cal .m em{font-size:13px;color:var(--mut);font-style:normal}
+table{border-collapse:collapse;width:100%;font-size:15px;background:#fff;border-radius:12px;overflow:hidden}
+th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--lt)}
+.note{font-size:14px;color:var(--mut)}
+footer{background:var(--ink);color:#d8e4dc;margin-top:40px;padding:28px 0 40px;font-size:15px}
+footer a{color:#fff}
+@media (max-width:560px){.row2{grid-template-columns:1fr}.req{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.chart div i{transition:none}}
+</style>
+</head>
+<body>
+
+<div class="splash"><div class="wrap">
+  <div class="leaf"><i></i><i></i><i></i></div>
+  <div class="kick">Work sample · Volunteer Stewardship Coordinator</div>
+  <h1>Lead Steward<br>Season Kit</h1>
+  <p class="hook">Your stewards already run the program. This kit is about running the support behind them.</p>
+  <div class="cta">
+    <a class="btn" href="#board">Try the needs board</a>
+    <a class="btn ghost" href="MCoburn_SeasonKit.pdf" download>Download the 4-page PDF</a>
+  </div>
+  <div class="who">M Coburn · (773) 807-9223 · <a href="mailto:malik.coburn123@gmail.com" style="color:#fff">malik.coburn123@gmail.com</a></div>
+</div></div>
+
+<nav class="toc"><div class="wrap">
+  <a href="#working">What's working</a><a href="#schedule">The 2026 schedule</a><a href="#board">Needs board</a><a href="#calendar">Season calendar</a><a href="#pulse">Pulse + workday plan</a><a href="#ninety">First 90 days</a>
+</div></nav>
+
+<main class="wrap">
+
+<section id="working">
+  <div class="sk">Start with respect</div>
+  <h2>What's already working</h2>
+  <p>I started with the Community Stewardship Program Policy Guide (April 2025) and the public 2026 Community Stewardship Days page. I'd keep every one of these.</p>
+  <div class="grid">
+    <div class="card keep"><h3>25 years, built from the ground up</h3>Neighbors started this in 2001, and the partnership with The Nature Conservancy has helped it reach further since 2015.</div>
+    <div class="card keep"><h3>A real leadership ladder</h3>Apprentice, then Assistant, then Lead Steward, with Greeters and Nature Ambassadors alongside. Most programs never write that path down.</div>
+    <div class="card keep"><h3>One simple data habit</h3>Hours go into Volgistics, with a summary to the program by the Monday after each workday.</div>
+    <div class="card keep"><h3>Organizations host too</h3>Shedd Aquarium, the Field Museum, Friends of the Chicago River, Lincoln Park Conservancy and Loyola all lead workdays this year.</div>
+  </div>
+  <div class="grid" style="margin-top:12px">
+    <div class="card stat"><b>3,500+</b><span>volunteers in 2024, about 20,000 hours</span></div>
+    <div class="card stat"><b>415</b><span>workdays across 41 natural areas in 2024</span></div>
+    <div class="card stat"><b>38</b><span>natural areas on the 2026 Stewardship Days page</span></div>
+  </div>
+  <div class="src">Sources: Chicago Park District 2025 Sustainability Report · Community Stewardship Program Policy Guide (Apr 2025) · 2026 Community Stewardship Days page, read Dec 3, 2026.</div>
+</section>
+
+<section id="schedule">
+  <div class="sk">The 2026 schedule, tallied</div>
+  <h2>Your leads are the front door</h2>
+  <p>I counted every dated workday on the public 2026 page: <b>287 across 38 sites</b>, plus North Park Village's weekly workdays and a few sites that post dates by mailing list.</p>
+  <div class="chart" id="chart" aria-label="Dated 2026 workdays by month" role="img"></div>
+  <div class="grid" style="margin-top:12px">
+    <div class="card stat"><b>33 of 38</b><span>sites take RSVPs by emailing one person, usually the Lead Steward</span></div>
+    <div class="card stat"><b>27 · 11</b><span>sites led by volunteer stewards · sites hosted by organizations or CPD staff</span></div>
+    <div class="card stat"><b>7</b><span>sites with any workday from December through February</span></div>
+  </div>
+  <ul class="take">
+    <li><b>April through October is the field season.</b> 31 to 39 dated workdays every month, so a lead who runs short in June needs an answer that week.</li>
+    <li><b>Winter is when the season gets built.</b> Site plans, schedules, waivers and training, the way the guide already lays it out.</li>
+    <li><b>Each lead is the inbox.</b> That keeps workdays personal. A light shared backup protects a site's volunteer list if a lead steps away, without replacing the personal touch.</li>
+    <li><b>Partner hosts run on their own rhythms.</b> One check-in rhythm per partner keeps everyone close without changing how they run their days.</li>
+  </ul>
+  <p class="note">Tally method: dated workdays per site, nature walks counted separately (10). Sites that post elsewhere or meet weekly count as zero, so the real total is higher. Only public site names and dates were used; no steward contact details.</p>
+</section>
+
+<section id="board">
+  <div class="sk">Add 1 · Coordinate what each site needs</div>
+  <h2>Site Needs Board</h2>
+  <div class="builds">Builds on the guide: "Coordinate tool and supply requests with the Program Manager" and "Share observations… for use in CPD site management plans."</div>
+  <p>One queue for what leads need, sent from a phone in under a minute. I'd triage it every Tuesday, and each lead can see where their request stands. <b>Tap a status to move it along, or add a request below.</b> Sites here are fictional.</p>
+  <div class="board-tools" id="filters"></div>
+  <div id="list"></div>
+  <form class="add" id="add">
+    <label>Send a request as a lead steward</label>
+    <div class="row2">
+      <div><label for="site">Site</label><select id="site"><option>Site A · lakefront dune</option><option>Site B · South Side prairie</option><option>Site C · river woodland</option><option>Site D · neighborhood savanna</option></select></div>
+      <div><label for="kind">Type</label><select id="kind"><option>Tools</option><option>Supplies</option><option>Plants</option><option>Group request</option><option>Safety</option><option>Site plan note</option></select></div>
+    </div>
+    <div><label for="what">What do you need?</label><input id="what" placeholder="e.g., 10 loppers for buckthorn" required></div>
+    <div><label for="when">For which workday?</label><input id="when" placeholder="e.g., Sat, Jun 20"></div>
+    <button class="btn g" type="submit">Send to the board</button>
+    <div class="note">Nothing here is saved or sent anywhere. It's a demo.</div>
+  </form>
+</section>
+
+<section id="calendar">
+  <div class="sk">Add 2 · Keep leads and partners close</div>
+  <h2>Season Calendar</h2>
+  <div class="builds">Builds on the guide: January schedules, February 1 waivers, the Apprentice season, recognition and retention.</div>
+  <div class="cal">
+    <div class="m ex"><b>Jan</b>Leads post their year of workdays <em>(already in the guide)</em></div>
+    <div class="m ex"><b>Feb</b>Waivers in by Feb 1 <em>(already in the guide)</em></div>
+    <div class="m"><b>Mar</b>Spring huddle for all leads: what's new, tools, safety. Match each new Apprentice to a site.</div>
+    <div class="m"><b>Apr–Jun</b>One site walk with every lead. Partner hosts get a quarterly 20-minute call.</div>
+    <div class="m"><b>Jul</b>Three-question pulse to every lead: what's working, what's missing, what to drop.</div>
+    <div class="m"><b>Aug–Oct</b>Monthly 15-minute check-ins. Fall seed collection and planting plans set early.</div>
+    <div class="m"><b>Nov</b>Recognition: thank every lead by name, with their own site's hours and returning faces.</div>
+    <div class="m"><b>Dec</b>One-page site plan with each lead, so January scheduling is quick.</div>
+  </div>
+</section>
+
+<section id="pulse">
+  <div class="sk">Add 3 · Run it as one citywide program</div>
+  <h2>Citywide Pulse + Workday Plan</h2>
+  <div class="builds">Builds on the guide: Volgistics hours and the Monday-after summaries leads already send. No new data entry for leads.</div>
+  <p><b>Sample month</b> <span class="note">(illustrative numbers)</span></p>
+  <table>
+    <tr><th>Held / scheduled</th><th>Volunteers · returning</th><th>Hours</th><th>Needs open &gt;14 days</th><th>Sites with no Apprentice</th></tr>
+    <tr><td>34 / 36</td><td>410 · 46%</td><td>1,180</td><td>3</td><td>9</td></tr>
+  </table>
+  <p style="margin-top:18px"><b>Workday Plan, one page, approved in a minute:</b> site, date and lead · today's task and why it matters for the site plan · tools from the needs board · expected headcount and any approved groups · safety, with any CPD-approved herbicide work done only by trained staff · who greets first-timers and which Apprentice is learning to lead · hours in Volgistics by Monday.</p>
+</section>
+
+<section id="ninety">
+  <div class="sk">If I'm hired</div>
+  <h2>My first 90 days</h2>
+  <div class="grid">
+    <div class="card"><h3>Weeks 1–6</h3>Walk every site with its lead steward before changing anything. Listen more than I talk.</div>
+    <div class="card"><h3>By day 45</h3>Meet each partner host on their own turf. Ask what they wish CPD did differently.</div>
+    <div class="card"><h3>By day 60</h3>Pilot the needs board with a handful of volunteer-led sites and one partner host.</div>
+    <div class="card"><h3>By day 90</h3>First Citywide Pulse, and a short list of what the leads asked me to drop.</div>
+  </div>
+  <p style="margin-top:16px">I've run this kind of support before: a 400+ person volunteer community at Green City Market, crews on 30+ city lots under a land stewardship contract, and a partner map of 400+ organizations across 28 Cook County communities.</p>
+  <p><a class="btn g" href="MCoburn_SeasonKit.pdf" download>Download the 4-page PDF</a></p>
+</section>
+</main>
+
+<footer><div class="wrap">
+  M Coburn · Chicago · (773) 807-9223 · <a href="mailto:malik.coburn123@gmail.com">malik.coburn123@gmail.com</a> · <a href="https://linkedin.com/in/m-coburn">linkedin.com/in/m-coburn</a><br>
+  <span style="opacity:.7">An independent work sample built from public Chicago Park District documents. Not affiliated with or endorsed by the Chicago Park District or The Nature Conservancy.</span>
+</div></footer>
+
+<script>
+const months=[["Jan",5],["Feb",7],["Mar",11],["Apr",31],["May",35],["Jun",32],["Jul",35],["Aug",36],["Sep",35],["Oct",39],["Nov",16],["Dec",5]];
+const ch=document.getElementById('chart');const max=39;
+months.forEach(([m,n])=>{const d=document.createElement('div');d.innerHTML=`<b>${n}</b><i style="height:0"></i><span>${m}</span>`;ch.appendChild(d);
+  requestAnimationFrame(()=>setTimeout(()=>{d.querySelector('i').style.height=(n/max*150)+'px'},60));});
+
+const STEPS=[["new","New"],["routed","Routed"],["ready","Ready"],["done","Done"]];
+let reqs=[
+ {site:"Site A · lakefront dune",kind:"Tools",what:"20 pairs of gloves, 2 hand trucks",when:"Sat, Apr 18",to:"Tool library",st:2},
+ {site:"Site B · South Side prairie",kind:"Group request",what:"Corporate group of 25 asking to join",when:"Sat, May 16",to:"Program approval",st:0},
+ {site:"Site C · river woodland",kind:"Site plan note",what:"Buckthorn regrowth past the trail edge",when:"Next site plan",to:"Natural Areas staff",st:1},
+ {site:"Site D · neighborhood savanna",kind:"Plants",what:"Plugs for 40 ft of trail edge",when:"Sat, Jun 6",to:"Plant order",st:1}
+];
+const ROUTE={"Tools":"Tool library","Supplies":"Tool library","Plants":"Plant order","Group request":"Program approval","Safety":"Natural Areas staff, same day","Site plan note":"Natural Areas staff"};
+let filter="All";
+function render(){
+ const f=document.getElementById('filters');f.innerHTML="";
+ ["All",...STEPS.map(s=>s[1])].forEach(n=>{const b=document.createElement('button');b.className='chip'+(filter===n?' on':'');
+   const c=n==="All"?reqs.length:reqs.filter(r=>STEPS[r.st][1]===n).length;b.textContent=`${n} (${c})`;b.onclick=()=>{filter=n;render()};f.appendChild(b)});
+ const l=document.getElementById('list');l.innerHTML="";
+ reqs.forEach((r,i)=>{if(filter!=="All"&&STEPS[r.st][1]!==filter)return;
+   const d=document.createElement('div');d.className='req';
+   d.innerHTML=`<div><div class="s">${esc(r.site)} · ${esc(r.kind)}</div><div>${esc(r.what)}</div><div class="m">For ${esc(r.when||'—')} · routed to ${esc(r.to)}</div></div>`;
+   const t=document.createElement('button');t.className='tag t-'+STEPS[r.st][0];t.textContent=STEPS[r.st][1]+' →';t.title='Tap to move to the next status';
+   t.onclick=()=>{r.st=(r.st+1)%STEPS.length;render()};d.appendChild(t);l.appendChild(d)});
+}
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+document.getElementById('add').addEventListener('submit',e=>{e.preventDefault();
+ const what=document.getElementById('what').value.trim();if(!what)return;const kind=document.getElementById('kind').value;
+ reqs.unshift({site:document.getElementById('site').value,kind,what,when:document.getElementById('when').value.trim(),to:ROUTE[kind],st:0});
+ document.getElementById('what').value="";document.getElementById('when').value="";filter="All";render();});
+render();
+</script>
+</body>
+</html>
