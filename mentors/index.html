@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>First 90 Days Toward 550 to 725 Mentors · M Coburn</title>
+<meta name="author" content="M Coburn">
+<meta name="description" content="An independent work sample by M Coburn: a first-90-days plan for recruiting 550 to 725 new mentors a year in Chicago, built on what already works.">
+<meta property="og:title" content="First 90 days toward 550 to 725 mentors">
+<meta property="og:description" content="Keep the wheel. Add a tire. A work sample by M Coburn.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0B6B3A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,700;1,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--g:#0B6B3A;--ink:#14201a;--mut:#56635b;--line:#d5e2d9;--lt:#eef6f0;--bg:#f6f8f6;--amb:#8a5a00;--ambl:#fbefd9}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{font-family:"Source Sans 3",system-ui,sans-serif;color:var(--ink);background:var(--bg);font-size:18px;line-height:1.45;padding-bottom:env(safe-area-inset-bottom)}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+.splash{background:var(--g);color:#fff;min-height:88vh;display:flex;align-items:center}
+.splash .wrap{padding-top:48px;padding-bottom:48px}
+.kick{font-size:13px;letter-spacing:.09em;text-transform:uppercase;font-weight:700;opacity:.85}
+h1{font-family:Lora,Georgia,serif;font-size:clamp(34px,8vw,56px);line-height:1.04;margin:10px 0 12px}
+.hook{font-family:Lora,Georgia,serif;font-style:italic;font-size:clamp(19px,3.4vw,24px);margin:0 0 26px;max-width:32ch}
+.btn{font:inherit;font-weight:700;border:0;border-radius:12px;padding:12px 18px;background:#fff;color:var(--g);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.btn.ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.6)}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.who{margin-top:28px;font-size:15px;opacity:.9}
+nav.toc{position:sticky;top:0;background:rgba(246,248,246,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);z-index:5}
+nav.toc .wrap{display:flex;gap:16px;overflow-x:auto;padding-top:10px;padding-bottom:10px;font-size:15px;font-weight:700;white-space:nowrap}
+nav.toc a{color:var(--g);text-decoration:none}
+section{padding:38px 0 8px}
+h2{font-family:Lora,Georgia,serif;color:var(--g);font-size:28px;line-height:1.15;margin:4px 0 10px}
+.sk{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.card{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:14px 16px}
+.card h3{margin:0 0 4px;font-size:18px}
+.card p{margin:0}
+.card.keep{background:var(--lt);border-color:var(--lt)}
+.stat b{display:block;font-family:Lora,Georgia,serif;font-size:38px;color:var(--g);line-height:1}
+.stat span{display:block;margin-top:6px}
+.src{font-size:13px;color:var(--mut);margin-top:6px}
+.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;border-radius:6px;padding:2px 7px;margin-bottom:6px}
+.tag.theirs{background:var(--lt);color:var(--g)}
+.tag.mine{background:var(--ambl);color:var(--amb)}
+.tag.test{background:#e8eef9;color:#2b4a8a}
+.tire{border-left:5px solid var(--g)}
+.tire ul{margin:6px 0 0;padding-left:20px}
+.phase{display:grid;grid-template-columns:92px 1fr;gap:12px;align-items:start;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:10px}
+.phase .d{font-family:Lora,Georgia,serif;color:var(--g);font-size:20px;font-weight:700;line-height:1.1}
+.phase ul{margin:0;padding-left:20px}
+.done{font-size:15px;color:var(--g);font-weight:700;margin-top:6px}
+.calc{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:16px}
+.calc label{display:block;font-weight:700;font-size:16px;margin:12px 0 4px}
+.calc .row{display:flex;align-items:center;gap:10px}
+.calc input[type=range]{flex:1;accent-color:var(--g)}
+.calc output{min-width:58px;text-align:right;font-weight:700;color:var(--g)}
+.seg{display:flex;gap:8px;flex-wrap:wrap}
+.seg button{font:inherit;font-weight:700;border:2px solid var(--g);background:#fff;color:var(--g);border-radius:10px;padding:8px 14px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--g);color:#fff}
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-top:16px}
+.res div{background:var(--lt);border-radius:12px;padding:10px 12px}
+.res b{display:block;font-family:Lora,Georgia,serif;font-size:28px;color:var(--g)}
+.warn{background:var(--ambl);color:#5a3c00;border-radius:10px;padding:10px 12px;font-size:15px;margin-top:12px}
+.srcs li{margin-bottom:8px;font-size:16px}
+.srcs a{color:var(--g)}
+footer{margin:40px 0 0;padding:22px 0 40px;border-top:1px solid var(--line);font-size:14px;color:var(--mut)}
+a{color:var(--g)}
+</style>
+</head>
+<body>
+
+<header class="splash">
+  <div class="wrap">
+    <div class="kick">Work sample · M Coburn</div>
+    <h1>First 90 days toward 550 to 725 mentors</h1>
+    <p class="hook">Keep the wheel. Add a tire.</p>
+    <div class="cta">
+      <a class="btn" href="#goal">Start with the numbers</a>
+      <a class="btn ghost" href="#calc">Try the funnel math</a>
+      <a class="btn ghost" href="MCoburn_WorkSample.pdf">One-page PDF</a>
+    </div>
+    <p class="who">Independent work sample built from public pages, for the Director of Volunteer Recruitment &amp; Engagement role in Chicago. Not an iMentor document.</p>
+  </div>
+</header>
+
+<nav class="toc"><div class="wrap">
+  <a href="#goal">The goal</a><a href="#keep">Keep</a><a href="#add">Add</a><a href="#days">90 days</a><a href="#calc">Funnel math</a><a href="#why">Why orientation</a><a href="#sources">Sources</a>
+</div></nav>
+
+<main class="wrap">
+
+<section id="goal">
+  <div class="sk">The goal</div>
+  <h2>A new class of juniors every fall, and a summer to find them</h2>
+  <p>Matches run two years, junior and senior year. So each fall a whole new junior class needs a mentor, and most of the recruiting lands in the summer and early fall high season.</p>
+  <div class="grid">
+    <div class="card stat"><span class="tag theirs">Theirs</span><b>550–725</b><span>new mentors a year</span><div class="src">Job posting, Lever</div></div>
+    <div class="card stat"><span class="tag theirs">Theirs</span><b>6</b><span>partner high schools</span><div class="src">Deputy Director posting; TechNexus</div></div>
+    <div class="card stat"><span class="tag theirs">Theirs</span><b>50%+</b><span>of partner-school students identify as Latino</span><div class="src">iMentor Chicago on Idealist, Sep 30, 2025</div></div>
+    <div class="card stat"><span class="tag theirs">Theirs</span><b>~1 in 5</b><span>mentors come back to mentor again (national)</span><div class="src">iMentor, 25 Years site</div></div>
+    <div class="card stat"><span class="tag theirs">Theirs</span><b>2 in 3</b><span>iMentor Chicago students go on to college</span><div class="src">CBS Chicago, May 4, 2023</div></div>
+  </div>
+</section>
+
+<section id="keep">
+  <div class="sk">Keep</div>
+  <h2>What's already working</h2>
+  <div class="grid">
+    <div class="card keep"><h3>Corporate partners</h3><p>Companies send employee mentors. Bloomberg recruits its people in Chicago, and Grainger's Sean Ramsey sits on the Chicago Advisory Board.</p></div>
+    <div class="card keep"><h3>Info sessions</h3><p>Several a week in high season, at lunch and in the evening, booked on Eventbrite.</p></div>
+    <div class="card keep"><h3>Fast Track</h3><p>Four of the five steps to becoming a mentor, done at one event, including at Humboldt Park Library.</p></div>
+    <div class="card keep"><h3>Word of mouth</h3><p>Named, along with companies and community connections, as where mentors come from.</p></div>
+  </div>
+</section>
+
+<section id="add">
+  <div class="sk">Add</div>
+  <h2>Three tires, not a new wheel</h2>
+  <div class="card tire" style="margin-bottom:12px">
+    <span class="tag mine">My plan</span>
+    <h3>1. One weekly page, lead to match</h3>
+    <ul>
+      <li>Leads, applications, screenings and matches on one Salesforce page, split by source.</li>
+      <li>A partner scorecard: which companies turn leads into matches, not just sign-ups.</li>
+      <li>Shared weekly with the team and monthly with the Advisory Board Partnerships Sub-Committee.</li>
+    </ul>
+  </div>
+  <div class="card tire" style="margin-bottom:12px">
+    <span class="tag mine">My plan</span>
+    <h3>2. Bring one coworker</h3>
+    <ul>
+      <li>Every mentor finishing senior year gets one personal ask in spring, before high season.</li>
+      <li>The ask is small: bring one coworker to an info session. Their company is already a partner, or could be.</li>
+      <li>It builds on the ~1 in 5 who already come back on their own.</li>
+    </ul>
+  </div>
+  <div class="card tire">
+    <span class="tag test">To test</span>
+    <h3>3. Community partners for the Latino mentor gap</h3>
+    <ul>
+      <li>More Fast Track sessions at branch libraries near partner schools.</li>
+      <li>Groups to approach (not current partners): City Colleges of Chicago, HACE (Hispanic Alliance for Career Enhancement, based in Chicago), Kappa League alumni, churches and alumni chapters.</li>
+      <li>Info sessions in Spanish where the audience asks for it. I recruit in both.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="days">
+  <div class="sk">The 90 days</div>
+  <h2>Listen, build, then test</h2>
+  <div class="phase"><div class="d">Days 1–30<br>Listen</div><div>
+    <ul>
+      <li>Sit in on info sessions, Fast Track and orientation before changing anything.</li>
+      <li>One-on-ones with both Managers of Volunteer Recruitment. Learn how they work and what they'd fix first.</li>
+      <li>Pull last cycle's funnel from Salesforce, by source.</li>
+    </ul>
+    <div class="done">Done when: last cycle's conversion rates by source are on one page.</div>
+  </div></div>
+  <div class="phase"><div class="d">Days 31–60<br>Build</div><div>
+    <ul>
+      <li>Weekly lead-to-match page live. The team reviews it every Monday.</li>
+      <li>First partner scorecard, walked through with External Relations.</li>
+    </ul>
+    <div class="done">Done when: the page has run four weeks straight.</div>
+  </div></div>
+  <div class="phase"><div class="d">Days 61–90<br>Test</div><div>
+    <ul>
+      <li>"Bring one coworker" goes to every mentor finishing senior year.</li>
+      <li>Two community pilots on the calendar, each with a Fast Track date.</li>
+      <li>First report to the Advisory Board Partnerships Sub-Committee.</li>
+    </ul>
+    <div class="done">Done when: the summer calendar is built backward from match day.</div>
+  </div></div>
+</section>
+
+<section id="calc">
+  <div class="sk">Funnel math</div>
+  <h2>How many leads does 725 take?</h2>
+  <p>iMentor doesn't publish its conversion rates, so the sliders start on placeholder rates. Drop in last year's real numbers and the math updates.</p>
+  <div class="calc">
+    <label>Match goal</label>
+    <div class="seg" role="group" aria-label="Match goal">
+      <button type="button" data-goal="550" aria-pressed="false">550</button>
+      <button type="button" data-goal="725" aria-pressed="true">725</button>
+    </div>
+    <label for="r1">Leads who start an application</label>
+    <div class="row"><input id="r1" type="range" min="10" max="90" value="50"><output id="o1"></output></div>
+    <label for="r2">Applicants who finish screening</label>
+    <div class="row"><input id="r2" type="range" min="10" max="100" value="75"><output id="o2"></output></div>
+    <label for="r3">Screened mentors who get matched</label>
+    <div class="row"><input id="r3" type="range" min="10" max="100" value="90"><output id="o3"></output></div>
+    <label for="r4">Weeks of high season</label>
+    <div class="row"><input id="r4" type="range" min="6" max="24" value="14"><output id="o4"></output></div>
+    <div class="res">
+      <div>Leads needed<b id="leads"></b></div>
+      <div>Applications<b id="apps"></b></div>
+      <div>Screenings<b id="scr"></b></div>
+      <div>Leads a week<b id="wk"></b></div>
+    </div>
+    <div class="warn"><b>Assumption:</b> the starting rates are placeholders, not iMentor's numbers. The real ones come out of Salesforce in week two.</div>
+  </div>
+</section>
+
+<section id="why">
+  <div class="sk">Why orientation stays</div>
+  <h2>Faster can't mean thinner</h2>
+  <p>A study of 29,708 Big Brothers Big Sisters matches found that mentor training was the one program standard that predicted longer matches on its own (Kupersmidt, Stump, Stelter and Rhodes, 2017). So the plan speeds up the front of the funnel and leaves orientation alone.</p>
+  <p>I learned the same thing at Green City Market. Volunteers who heard why a rule existed ended up teaching it to everyone else.</p>
+</section>
+
+<section id="sources">
+  <div class="sk">Sources</div>
+  <h2>Where the numbers come from</h2>
+  <ol class="srcs">
+    <li><a href="https://jobs.lever.co/imentor/15cf172d-1c93-4bf1-b942-adeedbcb5a9e">Director of Volunteer Recruitment &amp; Engagement posting</a>: 550–725 goal, info sessions, summer high season.</li>
+    <li><a href="https://pcdn-global.jobboardly.com/jobs/deputy-director-f6e1da28">Deputy Director posting</a>: 6 schools, 725 mentors, $2.5M region.</li>
+    <li><a href="https://www.technexus.com/a-champion-for-every-student-how-imentor-is-changing-lives-in-chicago/">TechNexus, "A champion for every student"</a>: two-year matches, where mentors come from.</li>
+    <li><a href="https://www.idealist.org/en/volunteer-opportunity/284a4b2b61fe4095ac1568d712d59807-latino-mentors-needed-mentor-a-high-school-student-imentor-chicago-chicago">"Latino Mentors Needed!" (Idealist, Sep 30, 2025)</a>: partner-school demographics.</li>
+    <li><a href="https://www.idealist.org/en/volunteer-opportunity/a745f2fd695840d8b7c9e9b9b1e65770-imentor-chicago-fast-track-to-mentoring-humboldt-park-library-imentor-chicago-chicago">Fast Track at Humboldt Park Library (Idealist, Dec 2025)</a>.</li>
+    <li><a href="https://annualreport.imentor.org/25-years/">iMentor, 25 Years of Mentoring Moments</a>: nearly 1 in 5 mentors return.</li>
+    <li><a href="https://www.cbsnews.com/chicago/news/imentor-high-schoolers-higher-ed">CBS Chicago, May 4, 2023</a>: 2 in 3 to college; 800 more mentors needed by Aug 1.</li>
+    <li><a href="https://www.bloomberg.com/company/press/imentor-launches-anti-racism-education-program-for-thousands-of-volunteers-across-the-country-funded-by-bloomberg-lp">Bloomberg press release</a>: recruits employee mentors in Chicago.</li>
+    <li><a href="https://www.ojp.gov/index%2Ephp/node/1338706">Kupersmidt et al. (2017), Journal of Community Psychology</a>: training and match length.</li>
+  </ol>
+</section>
+
+<footer>
+  M Coburn · (773) 807-9223 · <a href="mailto:malik.coburn123@gmail.com">malik.coburn123@gmail.com</a><br>
+  An independent work sample written from public sources. It isn't affiliated with or endorsed by iMentor, and it uses no internal data.
+</footer>
+</main>
+
+<script>
+(function(){
+  var goal=725;
+  var $=function(id){return document.getElementById(id)};
+  function fmt(n){return Math.ceil(n).toLocaleString('en-US')}
+  function run(){
+    var a=$('r1').value/100,b=$('r2').value/100,c=$('r3').value/100,w=+$('r4').value;
+    $('o1').textContent=$('r1').value+'%';$('o2').textContent=$('r2').value+'%';$('o3').textContent=$('r3').value+'%';$('o4').textContent=w+' wks';
+    var scr=goal/c, apps=scr/b, leads=apps/a;
+    $('scr').textContent=fmt(scr);$('apps').textContent=fmt(apps);$('leads').textContent=fmt(leads);$('wk').textContent=fmt(leads/w);
+  }
+  ['r1','r2','r3','r4'].forEach(function(id){$(id).addEventListener('input',run)});
+  document.querySelectorAll('.seg button').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      goal=+btn.dataset.goal;
+      document.querySelectorAll('.seg button').forEach(function(x){x.setAttribute('aria-pressed',x===btn?'true':'false')});
+      run();
+    });
+  });
+  run();
+})();
+</script>
+</body>
+</html>
