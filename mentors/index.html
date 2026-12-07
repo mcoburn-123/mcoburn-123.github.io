@@ -3,280 +3,235 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>First 90 Days Toward 550 to 725 Mentors · M Coburn</title>
+<title>First 90 Days: 550 to 725 New Mentors · M Coburn</title>
 <meta name="author" content="M Coburn">
-<meta name="description" content="An independent work sample by M Coburn: a first-90-days plan for recruiting 550 to 725 new mentors a year in Chicago, built on what already works.">
-<meta property="og:title" content="First 90 days toward 550 to 725 mentors">
-<meta property="og:description" content="Keep the wheel. Add a tire. A work sample by M Coburn.">
+<meta name="description" content="An independent work sample by M Coburn: a first-90-days plan for recruiting 550 to 725 new mentors a year in Chicago.">
+<meta property="og:title" content="First 90 days: 550 to 725 new mentors">
+<meta property="og:description" content="Follow one mentor from lead to match. A work sample by M Coburn.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#0B6B3A">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,700;1,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--g:#0B6B3A;--ink:#14201a;--mut:#4e5b53;--line:#d5e2d9;--lt:#eef6f0;--bg:#f6f8f6;--amb:#7a4f00;--ambl:#fbefd9;--blu:#2b4a8a;--blul:#e8eef9}
+:root{--g:#0B6B3A;--ink:#14201a;--mut:#56635b;--line:#dfe7e1;--lt:#eef6f0;--bg:#fafbfa}
 *{box-sizing:border-box}
 html,body{margin:0}
-body{font-family:"Source Sans 3",system-ui,sans-serif;color:var(--ink);background:var(--bg);font-size:19px;line-height:1.55;padding-bottom:env(safe-area-inset-bottom)}
-.wrap{max-width:660px;margin:0 auto;padding:0 20px}
+body{font-family:"Source Sans 3",system-ui,sans-serif;color:var(--ink);background:var(--bg);font-size:19px;line-height:1.55}
+.wrap{max-width:600px;margin:0 auto;padding:0 22px}
 a{color:var(--g)}
 button{font:inherit;cursor:pointer}
 :focus-visible{outline:3px solid var(--g);outline-offset:3px}
-.intro{position:fixed;inset:0;z-index:20;background:var(--g);color:#fff;display:flex;flex-direction:column}
-.intro[hidden]{display:none}
-.intro .top{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;font-size:14px;letter-spacing:.08em;text-transform:uppercase;font-weight:700}
-.intro .skip{background:none;border:0;color:#fff;opacity:.85;text-decoration:underline;font-size:16px;letter-spacing:0;text-transform:none;font-weight:600;min-height:44px}
-.intro .stage{flex:1;display:flex;align-items:center}
-.card-i{display:none;max-width:560px;margin:0 auto;padding:0 24px}
-.card-i.on{display:block;animation:rise .35s ease-out}
-@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-.card-i .big{font-family:Lora,Georgia,serif;font-size:clamp(56px,16vw,96px);line-height:1;margin:0 0 12px}
-.card-i h1,.card-i h2{color:#fff;font-family:Lora,Georgia,serif;font-size:clamp(28px,7vw,40px);line-height:1.12;margin:0 0 14px}
-.card-i p{font-size:20px;margin:0 0 10px;opacity:.95}
-.card-i .src{font-size:15px;color:#fff;opacity:.8}
-.intro .foot{padding:18px 20px 28px;display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:600px;width:100%;margin:0 auto}
-.dots{display:flex;gap:8px}
-.dots i{width:10px;height:10px;border-radius:50%;background:#fff;opacity:.35}
-.dots i.on{opacity:1}
-.next{background:#fff;color:var(--g);border:0;border-radius:12px;padding:14px 22px;font-weight:700;min-height:52px;font-size:19px}
-@media (prefers-reduced-motion:reduce){.card-i.on{animation:none}}
-header.hero{background:var(--g);color:#fff;padding:40px 0 34px}
-.kick{font-size:14px;letter-spacing:.09em;text-transform:uppercase;font-weight:700;opacity:.85}
-.hero h1{font-family:Lora,Georgia,serif;font-size:clamp(32px,7.5vw,48px);line-height:1.08;margin:8px 0 10px}
-.hero .hook{font-family:Lora,Georgia,serif;font-style:italic;font-size:22px;margin:0 0 14px}
-.hero p.who{font-size:16px;opacity:.9;margin:0}
-.replay{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.6);border-radius:10px;padding:8px 14px;font-weight:700;font-size:16px;margin-top:16px;min-height:44px}
-nav.toc{position:sticky;top:0;background:rgba(246,248,246,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);z-index:5}
-nav.toc .wrap{display:flex;gap:18px;overflow-x:auto;padding-top:12px;padding-bottom:12px;font-size:16px;font-weight:700;white-space:nowrap}
-nav.toc a{text-decoration:none}
-section{padding:40px 0 6px;scroll-margin-top:52px}
-.sk{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);font-weight:700}
-h2{font-family:Lora,Georgia,serif;color:var(--g);font-size:30px;line-height:1.15;margin:4px 0 12px}
-h3{font-size:20px;margin:0 0 4px;line-height:1.25}
+.cap{font-size:14px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--mut)}
+h1,h2{font-family:Lora,Georgia,serif;line-height:1.12}
 p{margin:0 0 12px}
-.stack{display:flex;flex-direction:column;gap:12px}
-.card{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:16px 18px}
-.card p:last-child{margin-bottom:0}
-.card.keep{background:var(--lt);border-color:var(--lt)}
-.stat b{display:block;margin-bottom:6px}
-.stat b{font-family:Lora,Georgia,serif;font-size:40px;color:var(--g);line-height:1}
-.src{font-size:15px;color:var(--mut);margin-top:4px}
-.tag{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;border-radius:6px;padding:2px 8px;margin-bottom:8px}
-.tag.theirs{background:#fff;color:var(--g)}
-.tag.mine{background:var(--ambl);color:var(--amb)}
-.tag.test{background:var(--blul);color:var(--blu)}
-.tire{border-left:6px solid var(--g)}
-ul.plain{margin:6px 0 0;padding-left:22px}
-ul.plain li{margin-bottom:6px}
-.phase .d{font-family:Lora,Georgia,serif;color:var(--g);font-size:22px;font-weight:700;margin-bottom:4px}
-.done{font-size:17px;color:var(--g);font-weight:700;margin-top:8px}
-.calc label{display:block;font-weight:700;font-size:18px;margin:14px 0 4px}
+.splash{position:fixed;inset:0;z-index:20;background:var(--g);color:#fff;display:flex;flex-direction:column;justify-content:center;padding:28px}
+.splash[hidden]{display:none}
+.splash .in{max-width:520px;margin:0 auto;width:100%}
+.splash .cap{color:#fff;opacity:.8}
+.splash .num{font-family:Lora,Georgia,serif;font-size:clamp(64px,19vw,110px);line-height:1;margin:18px 0 8px}
+.splash .lbl{font-size:15px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;margin:0 0 26px}
+.splash .btns{display:flex;flex-direction:column;gap:12px;max-width:340px}
+.btn{display:block;border:0;border-radius:12px;padding:15px 20px;font-weight:700;font-size:19px;min-height:54px;text-align:center;text-decoration:none}
+.btn.w{background:#fff;color:var(--g)}
+.btn.o{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.65)}
+.btn.g{background:var(--g);color:#fff}
+.hero{background:var(--g);color:#fff;padding:36px 0 30px}
+.hero .cap{color:#fff;opacity:.85}
+.hero h1{font-size:clamp(30px,7vw,42px);margin:8px 0 8px}
+.hero p{opacity:.92;margin:0}
+section{padding:38px 0 4px}
+h2{color:var(--g);font-size:28px;margin:6px 0 14px}
+.stats{display:flex;flex-direction:column;gap:22px;margin-top:6px}
+.stat b{display:block;font-family:Lora,Georgia,serif;font-size:46px;color:var(--g);line-height:1}
+.stat span{display:block;font-size:14px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;margin-top:6px;max-width:30em}
+.stat i{display:block;font-style:normal;font-size:14px;color:var(--mut);margin-top:2px}
+.game{background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:20px}
+.prog{display:flex;gap:6px;margin-bottom:14px}
+.prog i{flex:1;height:6px;border-radius:3px;background:var(--line)}
+.prog i.on{background:var(--g)}
+.scene{font-size:20px;margin:6px 0 16px}
+.opts{display:flex;flex-direction:column;gap:10px}
+.opt{background:var(--lt);border:2px solid transparent;border-radius:12px;padding:14px 16px;text-align:left;font-size:18px;min-height:54px;color:var(--ink)}
+.opt:hover{border-color:var(--g)}
+.res{border-left:5px solid var(--g);padding:4px 0 4px 14px;margin:4px 0 16px}
+.res b{display:block;color:var(--g);font-size:14px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px}
+.note{font-size:15px;color:var(--mut);margin-top:12px}
+.plan{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:18px}
+.plan li{display:grid;grid-template-columns:56px 1fr;gap:12px;align-items:start}
+.plan .n{font-family:Lora,Georgia,serif;font-size:40px;color:var(--g);line-height:1}
+.plan h3{font-size:20px;margin:2px 0 2px}
+.plan p{margin:0;color:var(--mut);font-size:17px}
+.days{list-style:none;margin:0;padding:0;border-left:3px solid var(--line)}
+.days li{padding:0 0 18px 18px;position:relative}
+.days li::before{content:"";position:absolute;left:-8px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--g)}
+.days b{display:block;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--g)}
+details{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:14px 18px;margin-top:12px}
+summary{font-weight:700;cursor:pointer;min-height:32px}
 .row{display:flex;align-items:center;gap:12px}
-.row input[type=range]{flex:1;accent-color:var(--g);height:32px}
-.row output{min-width:64px;text-align:right;font-weight:700;color:var(--g)}
-.seg{display:flex;gap:10px}
-.seg button{font-weight:700;border:2px solid var(--g);background:#fff;color:var(--g);border-radius:10px;padding:10px 18px;min-height:48px}
-.seg button[aria-pressed=true]{background:var(--g);color:#fff}
-.res{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
-.res div{background:var(--lt);border-radius:12px;padding:10px 14px;font-size:16px}
-.res b{display:block;font-family:Lora,Georgia,serif;font-size:30px;color:var(--g)}
-.warn{background:var(--ambl);color:#4f3300;border-radius:10px;padding:12px 14px;font-size:17px;margin-top:14px}
-.srcs li{margin-bottom:10px;font-size:17px}
-footer{margin:44px 0 0;padding:24px 0 48px;border-top:1px solid var(--line);font-size:16px;color:var(--mut)}
+.row input{flex:1;accent-color:var(--g);height:32px}
+.row output{min-width:58px;text-align:right;font-weight:700;color:var(--g)}
+label.l{display:block;font-weight:700;font-size:17px;margin:14px 0 2px}
+.calcout{display:flex;gap:10px;margin-top:16px}
+.calcout div{flex:1;background:var(--lt);border-radius:12px;padding:10px 12px;font-size:15px}
+.calcout b{display:block;font-family:Lora,Georgia,serif;font-size:28px;color:var(--g)}
+.srcs{padding-left:20px;font-size:16px}
+.srcs li{margin-bottom:8px}
+footer{margin:40px 0 0;padding:22px 0 44px;border-top:1px solid var(--line);font-size:15px;color:var(--mut)}
+@media (prefers-reduced-motion:no-preference){.fade{animation:f .3s ease-out}@keyframes f{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}}
 </style>
 </head>
 <body>
 
-<div class="intro" id="intro" role="dialog" aria-modal="true" aria-label="Introduction" hidden>
-  <div class="top"><span>Work sample · M Coburn</span><button class="skip" id="skip" type="button">Skip intro</button></div>
-  <div class="stage">
-    <div class="card-i on">
-      <div class="big">550–725</div>
-      <h1>new mentors, every single year.</h1>
-      <p>Matches run junior and senior year, so each fall a whole new junior class needs one.</p>
-      <p class="src">From the job posting and iMentor's own pages.</p>
+<div class="splash" id="splash" role="dialog" aria-modal="true" aria-label="Start" hidden>
+  <div class="in">
+    <div class="cap">Work sample · M Coburn</div>
+    <div class="num">550–725</div>
+    <p class="lbl">New mentors needed every year in Chicago</p>
+    <div class="btns">
+      <button class="btn w" id="play" type="button">Follow one mentor (1 min)</button>
+      <button class="btn o" id="skip" type="button">Skip to the plan</button>
     </div>
-    <div class="card-i">
-      <h2>The front door already works.</h2>
-      <p>Three online info sessions a week, even in December. Fast Track sessions at neighborhood libraries. Companies that send their people.</p>
-      <p class="src">From iMentor Chicago's Eventbrite and Idealist pages.</p>
-    </div>
-    <div class="card-i">
-      <h2>So I wouldn't build a new wheel.</h2>
-      <p>I'd add three tires in my first 90 days. Here's the plan, with math you can check.</p>
-    </div>
-  </div>
-  <div class="foot">
-    <div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
-    <button class="next" id="next" type="button">Next</button>
   </div>
 </div>
 
 <header class="hero">
   <div class="wrap">
-    <div class="kick">Work sample · M Coburn</div>
-    <h1>First 90 days toward 550 to 725 mentors</h1>
-    <p class="hook">Keep the wheel. Add a tire.</p>
-    <p class="who">Built from public pages for the Director of Volunteer Recruitment &amp; Engagement role in Chicago. Not an iMentor document. <a href="MCoburn_WorkSample.pdf" style="color:#fff">One-page PDF</a></p>
-    <button class="replay" id="replay" type="button">Replay intro</button>
+    <div class="cap">Work sample · M Coburn</div>
+    <h1>First 90 days: 550 to 725 new mentors</h1>
+    <p>Three additions to what already works. Built from public pages. Not an iMentor document.</p>
   </div>
 </header>
 
-<nav class="toc"><div class="wrap">
-  <a href="#goal">Goal</a><a href="#keep">Keep</a><a href="#add">Add</a><a href="#days">90 days</a><a href="#calc">Math</a><a href="#sources">Sources</a>
-</div></nav>
-
 <main class="wrap">
 
-<section id="goal">
-  <div class="sk">The goal</div>
-  <h2>Their numbers</h2>
-  <div class="stack">
-    <div class="card stat"><b>550–725</b><div>New mentors a year.<div class="src">Job posting</div></div></div>
-    <div class="card stat"><b>5</b><div>Partner high schools on iMentor's Chicago page today. A posting for next year plans for 6, which pushes the target toward 725.<div class="src">imentor.org/chicago; Deputy Director posting</div></div></div>
-    <div class="card stat"><b>50%+</b><div>Of students at the partner schools identify as Latino, and iMentor is asking for more Latino mentors.<div class="src">Idealist, Sep 30, 2025</div></div></div>
-    <div class="card stat"><b>~1 in 5</b><div>Mentors come back to mentor again (national figure).<div class="src">iMentor, 25 Years site</div></div></div>
-    <div class="card stat"><b>2 in 3</b><div>iMentor Chicago students go on to college.<div class="src">CBS Chicago, May 4, 2023</div></div></div>
+<section id="numbers" aria-labelledby="h-num">
+  <div class="cap">The numbers</div>
+  <h2 id="h-num">Where it starts</h2>
+  <div class="stats">
+    <div class="stat"><b>550–725</b><span>New mentors a year</span><i>Job posting</i></div>
+    <div class="stat"><b>More than half</b><span>Of students at partner schools identify as Latino</span><i>iMentor Chicago, Idealist, Sep 2025</i></div>
+    <div class="stat"><b>Nearly 1 in 5</b><span>Mentors come back to mentor again</span><i>iMentor, 25 Years (national)</i></div>
   </div>
 </section>
 
-<section id="keep">
-  <div class="sk">Keep</div>
-  <h2>What's already working</h2>
-  <div class="stack">
-    <div class="card keep"><span class="tag theirs">Theirs</span><h3>Info sessions, all year</h3><p>Three online sessions this week alone: Tuesday at noon, Wednesday at 7 PM, Friday at noon.</p><div class="src">Eventbrite, week of Dec 8, 2026</div></div>
-    <div class="card keep"><span class="tag theirs">Theirs</span><h3>Fast Track</h3><p>Four of the five steps to becoming a mentor, done in one visit. One ran at Humboldt Park Library looking for 30 mentors.</p><div class="src">Idealist, Dec 13, 2025 and Jun 24, 2026 listings</div></div>
-    <div class="card keep"><span class="tag theirs">Theirs</span><h3>A small, clear ask</h3><p>One message a week and one meetup a month at the student's school, about 3 hours a month. Mentors are 21+.</p><div class="src">Idealist and Points of Light listings</div></div>
-    <div class="card keep"><span class="tag theirs">Theirs</span><h3>Companies that send their people</h3><p>Bloomberg recruits its own employees as mentors in Chicago. Grainger's Sean Ramsey sits on the Chicago Advisory Board.</p><div class="src">Bloomberg press release; iMentor team page</div></div>
-  </div>
+<section id="game" aria-labelledby="h-game">
+  <div class="cap">Follow one mentor</div>
+  <h2 id="h-game">From lead to match</h2>
+  <div class="game" id="g" aria-live="polite"></div>
 </section>
 
-<section id="add">
-  <div class="sk">Add</div>
-  <h2>Three tires, not a new wheel</h2>
-  <div class="stack">
-    <div class="card tire"><span class="tag mine">My plan</span><h3>1. One weekly page, lead to match</h3>
-      <ul class="plain">
-        <li>Leads, applications, screenings and matches on one Salesforce page, split by source.</li>
-        <li>A partner scorecard: which companies turn leads into matches, not just sign-ups.</li>
-        <li>Weekly for the team. Monthly for the Advisory Board Partnerships Sub-Committee.</li>
-      </ul></div>
-    <div class="card tire"><span class="tag mine">My plan</span><h3>2. Bring one coworker</h3>
-      <ul class="plain">
-        <li>Every mentor finishing senior year gets one personal ask in spring, before high season.</li>
-        <li>The ask stays small: bring one coworker to an info session.</li>
-        <li>It builds on the ~1 in 5 who already come back on their own.</li>
-      </ul></div>
-    <div class="card tire"><span class="tag test">To test</span><h3>3. Community partners for the Latino mentor gap</h3>
-      <ul class="plain">
-        <li>More Fast Track sessions at branch libraries near partner schools.</li>
-        <li>Groups to approach, not current partners: City Colleges of Chicago, HACE (Hispanic Alliance for Career Enhancement, based in Chicago), Kappa League alumni, churches and alumni chapters.</li>
-        <li>Spanish-language info sessions where people ask for them. I recruit in both.</li>
-      </ul></div>
-  </div>
+<section id="plan" aria-labelledby="h-plan">
+  <div class="cap">The plan</div>
+  <h2 id="h-plan">Three additions</h2>
+  <ul class="plan">
+    <li><div class="n">1</div><div><h3>Bring one coworker</h3><p>A single spring ask to every mentor finishing senior year.</p></div></li>
+    <li><div class="n">2</div><div><h3>One weekly page, lead to match</h3><p>Leads, applications, screenings and matches by source, plus which partners convert.</p></div></li>
+    <li><div class="n">3</div><div><h3>Two community pilots</h3><p>Fast Track at more branch libraries, plus groups like City Colleges and HACE. To test; not current partners.</p></div></li>
+  </ul>
 </section>
 
-<section id="days">
-  <div class="sk">The 90 days</div>
-  <h2>Listen, build, then test</h2>
-  <div class="stack">
-    <div class="card phase"><div class="d">Days 1–30 · Listen</div>
-      <ul class="plain"><li>Sit in on info sessions, Fast Track and orientation before changing anything.</li><li>One-on-ones with both Managers of Volunteer Recruitment.</li><li>Pull last cycle's funnel from Salesforce, by source.</li></ul>
-      <div class="done">Done when: last cycle's rates by source fit on one page.</div></div>
-    <div class="card phase"><div class="d">Days 31–60 · Build</div>
-      <ul class="plain"><li>Weekly lead-to-match page live, reviewed every Monday.</li><li>First partner scorecard, walked through with External Relations.</li></ul>
-      <div class="done">Done when: the page has run four weeks straight.</div></div>
-    <div class="card phase"><div class="d">Days 61–90 · Test</div>
-      <ul class="plain"><li>"Bring one coworker" goes to every mentor finishing senior year.</li><li>Two community pilots, each with a Fast Track date.</li><li>First report to the Advisory Board Partnerships Sub-Committee.</li></ul>
-      <div class="done">Done when: the summer calendar runs backward from match day.</div></div>
-  </div>
+<section id="days" aria-labelledby="h-days">
+  <div class="cap">First 90 days</div>
+  <h2 id="h-days">Listen, build, test</h2>
+  <ul class="days">
+    <li><b>Days 1–30</b>Sit in on info sessions and orientation. Meet both managers. Pull last cycle's funnel.</li>
+    <li><b>Days 31–60</b>Weekly page live. First partner scorecard.</li>
+    <li><b>Days 61–90</b>Coworker ask goes out. Two pilots on the calendar. First report to the Advisory Board sub-committee.</li>
+  </ul>
 </section>
 
-<section id="calc">
-  <div class="sk">The math</div>
-  <h2>How many leads does the goal take?</h2>
-  <p>iMentor doesn't publish its conversion rates, so the sliders start on placeholder rates. Put in last year's real numbers and it updates.</p>
-  <div class="card calc">
-    <label>Match goal</label>
-    <div class="seg" role="group" aria-label="Match goal">
-      <button type="button" data-goal="550" aria-pressed="false">550</button>
-      <button type="button" data-goal="725" aria-pressed="true">725</button>
-    </div>
-    <label for="r1">Leads who start an application</label>
-    <div class="row"><input id="r1" type="range" min="10" max="90" value="50"><output id="o1" for="r1"></output></div>
-    <label for="r2">Applicants who finish screening</label>
-    <div class="row"><input id="r2" type="range" min="10" max="100" value="75"><output id="o2" for="r2"></output></div>
-    <label for="r3">Screened mentors who get matched</label>
-    <div class="row"><input id="r3" type="range" min="10" max="100" value="90"><output id="o3" for="r3"></output></div>
-    <label for="r4">Weeks of high season</label>
-    <div class="row"><input id="r4" type="range" min="6" max="24" value="14"><output id="o4" for="r4"></output></div>
-    <div class="res" aria-live="polite">
-      <div>Leads needed<b id="leads"></b></div>
-      <div>Leads a week<b id="wk"></b></div>
-      <div>Applications<b id="apps"></b></div>
-      <div>Screenings<b id="scr"></b></div>
-    </div>
-    <div class="warn"><b>Assumption:</b> the starting rates are placeholders, not iMentor's numbers. The real ones come out of Salesforce in week two.</div>
-  </div>
-</section>
-
-<section id="why">
-  <div class="sk">Why orientation stays</div>
-  <h2>Faster can't mean thinner</h2>
-  <p>In a study of 29,708 Big Brothers Big Sisters matches, mentor training was the one program standard that predicted longer matches on its own (Kupersmidt, Stump, Stelter and Rhodes, 2017). So the plan speeds up the front of the funnel and leaves orientation alone.</p>
-  <p>I saw the same thing at Green City Market. Volunteers who heard why a rule existed ended up teaching it to everyone else.</p>
-</section>
-
-<section id="sources">
-  <div class="sk">Sources</div>
-  <h2>Where the numbers come from</h2>
-  <ol class="srcs">
-    <li><a href="https://jobs.lever.co/imentor/15cf172d-1c93-4bf1-b942-adeedbcb5a9e">Director of Volunteer Recruitment &amp; Engagement posting</a>: the 550–725 goal and summer high season.</li>
-    <li><a href="https://imentor.org/chicago">iMentor Chicago page</a>: five partner high schools.</li>
-    <li><a href="https://pcdn-global.jobboardly.com/jobs/deputy-director-f6e1da28">Deputy Director posting</a>: six schools next year, 725 mentors.</li>
-    <li><a href="https://www.technexus.com/a-champion-for-every-student-how-imentor-is-changing-lives-in-chicago/">TechNexus</a>: two-year matches; mentors come from companies, community connections and word of mouth.</li>
-    <li><a href="https://www.eventbrite.com/o/imentor-chicago-mentor-orientation-31782363031">iMentor Chicago on Eventbrite</a>: info sessions Dec 8, 9 and 11, 2026.</li>
-    <li><a href="https://www.idealist.org/en/volunteer-opportunity/284a4b2b61fe4095ac1568d712d59807-latino-mentors-needed-mentor-a-high-school-student-imentor-chicago-chicago">"Latino Mentors Needed!" on Idealist (Sep 30, 2025)</a>.</li>
-    <li><a href="https://www.idealist.org/en/volunteer-opportunity/a745f2fd695840d8b7c9e9b9b1e65770-imentor-chicago-fast-track-to-mentoring-humboldt-park-library-imentor-chicago-chicago">Fast Track at Humboldt Park Library on Idealist (Dec 13, 2025)</a>.</li>
-    <li><a href="https://engage.pointsoflight.org/opportunities/75-b2945042-29c6-68e7-50df-cc4ea9617f0a">Points of Light listing</a>: 21+, weekly online check-in, monthly meetup.</li>
-    <li><a href="https://annualreport.imentor.org/25-years/">iMentor, 25 Years of Mentoring Moments</a>: nearly 1 in 5 mentors return.</li>
-    <li><a href="https://www.cbsnews.com/chicago/news/imentor-high-schoolers-higher-ed">CBS Chicago, May 4, 2023</a>: 2 in 3 go on to college.</li>
-    <li><a href="https://www.bloomberg.com/company/press/imentor-launches-anti-racism-education-program-for-thousands-of-volunteers-across-the-country-funded-by-bloomberg-lp">Bloomberg press release</a>: recruits employee mentors in Chicago.</li>
-    <li><a href="https://www.ojp.gov/index%2Ephp/node/1338706">Kupersmidt et al. (2017), Journal of Community Psychology</a>: training and match length.</li>
-  </ol>
+<section aria-label="More detail">
+  <details id="math">
+    <summary>Do the math: how many leads does 725 take?</summary>
+    <p class="note">Placeholder rates, not iMentor's. Drop in last year's real ones.</p>
+    <label class="l" for="r1">Leads who apply</label><div class="row"><input id="r1" type="range" min="10" max="90" value="50"><output id="o1" for="r1"></output></div>
+    <label class="l" for="r2">Applicants who finish screening</label><div class="row"><input id="r2" type="range" min="10" max="100" value="75"><output id="o2" for="r2"></output></div>
+    <label class="l" for="r3">Screened who get matched</label><div class="row"><input id="r3" type="range" min="10" max="100" value="90"><output id="o3" for="r3"></output></div>
+    <label class="l" for="r4">Weeks of high season</label><div class="row"><input id="r4" type="range" min="6" max="24" value="14"><output id="o4" for="r4"></output></div>
+    <div class="calcout"><div>Leads for 725<b id="lA"></b></div><div>Leads for 550<b id="lB"></b></div><div>Per week (725)<b id="lW"></b></div></div>
+  </details>
+  <details>
+    <summary>Why orientation stays as is</summary>
+    <p style="margin-top:10px">In 29,708 Big Brothers Big Sisters matches, mentor training was the one program standard that predicted longer matches on its own (Kupersmidt et al., 2017).</p>
+  </details>
+  <details>
+    <summary>Sources</summary>
+    <ol class="srcs">
+      <li><a href="https://jobs.lever.co/imentor/15cf172d-1c93-4bf1-b942-adeedbcb5a9e">Job posting</a>: 550–725 goal, summer high season.</li>
+      <li><a href="https://imentor.org/chicago">iMentor Chicago</a>: five partner schools.</li>
+      <li><a href="https://www.idealist.org/en/volunteer-opportunity/284a4b2b61fe4095ac1568d712d59807-latino-mentors-needed-mentor-a-high-school-student-imentor-chicago-chicago">Idealist, Sep 30, 2025</a>: partner-school demographics.</li>
+      <li><a href="https://annualreport.imentor.org/25-years/">iMentor, 25 Years</a>: nearly 1 in 5 mentors return.</li>
+      <li><a href="https://www.eventbrite.com/o/imentor-chicago-mentor-orientation-31782363031">Eventbrite</a>: info sessions Dec 8, 9 and 11, 2026.</li>
+      <li><a href="https://www.idealist.org/en/volunteer-opportunity/a745f2fd695840d8b7c9e9b9b1e65770-imentor-chicago-fast-track-to-mentoring-humboldt-park-library-imentor-chicago-chicago">Idealist, Dec 13, 2025</a>: Fast Track at Humboldt Park Library.</li>
+      <li><a href="https://engage.pointsoflight.org/opportunities/75-b2945042-29c6-68e7-50df-cc4ea9617f0a">Points of Light</a>: one message a week, one meetup a month, 21+.</li>
+      <li><a href="https://www.technexus.com/a-champion-for-every-student-how-imentor-is-changing-lives-in-chicago/">TechNexus</a>: two-year matches.</li>
+      <li><a href="https://www.ojp.gov/index%2Ephp/node/1338706">Kupersmidt et al. (2017)</a>: training and match length.</li>
+    </ol>
+  </details>
+  <p style="margin-top:18px"><a href="MCoburn_WorkSample.pdf">One-page PDF</a></p>
 </section>
 
 <footer>
   M Coburn · <a href="tel:+17738079223">(773) 807-9223</a> · <a href="mailto:malik.coburn123@gmail.com">malik.coburn123@gmail.com</a><br>
-  An independent work sample written from public sources. It isn't affiliated with or endorsed by iMentor, and it uses no internal data.
+  Independent work sample from public sources. Not affiliated with or endorsed by iMentor. The mentors in the walk-through are fiction.
 </footer>
 </main>
 
 <script>
 (function(){
-  var intro=document.getElementById('intro'),cards=intro.querySelectorAll('.card-i'),dots=intro.querySelectorAll('.dots i'),next=document.getElementById('next'),i=0;
-  function show(n){i=n;cards.forEach(function(c,k){c.classList.toggle('on',k===n)});dots.forEach(function(d,k){d.classList.toggle('on',k===n)});next.textContent=n===cards.length-1?'See the plan':'Next';}
-  function close(){intro.hidden=true;document.body.style.overflow='';try{sessionStorage.setItem('mentors-intro','1')}catch(e){}document.getElementById('replay').focus();}
-  function open(){show(0);intro.hidden=false;document.body.style.overflow='hidden';next.focus();}
-  next.addEventListener('click',function(){if(i<cards.length-1)show(i+1);else close();});
-  document.getElementById('skip').addEventListener('click',close);
-  document.getElementById('replay').addEventListener('click',open);
-  document.addEventListener('keydown',function(e){if(!intro.hidden&&e.key==='Escape')close();});
-  var seen=false;try{seen=sessionStorage.getItem('mentors-intro')==='1'}catch(e){}
-  if(!seen&&!location.hash)open();
+  var sp=document.getElementById('splash');
+  function closeSplash(target){sp.hidden=true;document.body.style.overflow='';try{sessionStorage.setItem('mentors-splash','1')}catch(e){}if(target){var t=document.getElementById(target);t.scrollIntoView();var f=t.querySelector('button');if(f)f.focus();}}
+  document.getElementById('play').addEventListener('click',function(){closeSplash('game')});
+  document.getElementById('skip').addEventListener('click',function(){closeSplash('plan')});
+  document.addEventListener('keydown',function(e){if(!sp.hidden&&e.key==='Escape')closeSplash()});
+  var seen=false;try{seen=sessionStorage.getItem('mentors-splash')==='1'}catch(e){}
+  if(!seen&&!location.hash){sp.hidden=false;document.body.style.overflow='hidden';document.getElementById('play').focus();}
 
-  var goal=725,$=function(id){return document.getElementById(id)};
+  var S=[
+    {t:"Dana is finishing two years as a mentor. Her mentee just graduated. It's April.",
+     o:[["Thank her and wait for summer",0],["Ask her to bring one coworker to an info session",1]],
+     r:["Nearly 1 in 5 mentors come back on their own. Spring is the time to ask, before high season.","That's addition 1. One ask, timed before the summer rush."]},
+    {t:"Her coworker Marcus signs up for Tuesday's noon info session.",
+     o:[["Count him as a lead",0],["Track him by source: which company, which ask",1]],
+     r:["A count says how many. A source says where to go back for more.","That's addition 2. The weekly page shows which partners turn leads into matches."]},
+    {t:"Marcus says his cousin Ana wants in. She speaks Spanish and lives near Humboldt Park.",
+     o:[["Send her the general sign-up link",0],["Invite her to a Fast Track at the branch library",1]],
+     r:["More than half the students at partner schools are Latino. Meeting people near home helps close that gap.","That's addition 3. More Fast Tracks near the schools, and community partners who already reach people like Ana."]},
+    {t:"Marcus and Ana finish screening in June.",
+     o:[["Shorten orientation to save time",0],["Keep orientation as is",1]],
+     r:["Training is the practice most tied to longer matches. Speed up the front of the funnel instead.","Faster at the front. Unchanged where it counts."]}
+  ];
+  var g=document.getElementById('g'),step=0;
+  function prog(){var h='<div class="prog" aria-hidden="true">';for(var k=0;k<S.length;k++)h+='<i class="'+(k<step?'on':'')+'"></i>';return h+'</div>';}
+  function scene(){
+    if(step>=S.length){
+      g.innerHTML=prog()+'<div class="fade"><p class="scene"><b>Two new mentors, matched with juniors by fall.</b></p><p>Each step you just saw is in the 90-day plan below.</p><div class="opts"><a class="btn g" href="#plan">See the plan</a><button class="opt" type="button" id="again">Play again</button></div></div>';
+      document.getElementById('again').addEventListener('click',function(){step=0;scene();g.querySelector('button').focus();});
+      return;
+    }
+    var s=S[step],h=prog()+'<div class="fade"><div class="cap">Step '+(step+1)+' of '+S.length+'</div><p class="scene">'+s.t+'</p><div class="opts">';
+    s.o.forEach(function(o,k){h+='<button class="opt" type="button" data-k="'+k+'">'+o[0]+'</button>';});
+    g.innerHTML=h+'</div></div>';
+    g.querySelectorAll('.opt').forEach(function(b){b.addEventListener('click',function(){answer(+b.dataset.k)})});
+  }
+  function answer(k){
+    var s=S[step],good=s.o[k][1]===1;
+    var h=prog()+'<div class="fade"><div class="cap">Step '+(step+1)+' of '+S.length+'</div><p class="scene">'+s.t+'</p><div class="res"><b>'+(good?'The plan':'Here’s the catch')+'</b>'+(good?s.r[1]:s.r[0]+' '+s.r[1])+'</div><button class="btn g" type="button" id="nx">'+(step===S.length-1?'Finish':'Next')+'</button></div>';
+    g.innerHTML=h;var nx=document.getElementById('nx');nx.focus();
+    nx.addEventListener('click',function(){step++;scene();var f=g.querySelector('button,a');if(f)f.focus();});
+  }
+  scene();
+
+  var $=function(id){return document.getElementById(id)};
   function fmt(n){return Math.ceil(n).toLocaleString('en-US')}
   function run(){
     var a=$('r1').value/100,b=$('r2').value/100,c=$('r3').value/100,w=+$('r4').value;
     $('o1').textContent=$('r1').value+'%';$('o2').textContent=$('r2').value+'%';$('o3').textContent=$('r3').value+'%';$('o4').textContent=w+' wks';
-    var scr=goal/c,apps=scr/b,leads=apps/a;
-    $('scr').textContent=fmt(scr);$('apps').textContent=fmt(apps);$('leads').textContent=fmt(leads);$('wk').textContent=fmt(leads/w);
+    var f=function(goal){return goal/c/b/a};
+    $('lA').textContent=fmt(f(725));$('lB').textContent=fmt(f(550));$('lW').textContent=fmt(f(725)/w);
   }
   ['r1','r2','r3','r4'].forEach(function(id){$(id).addEventListener('input',run)});
-  document.querySelectorAll('.seg button').forEach(function(btn){
-    btn.addEventListener('click',function(){goal=+btn.dataset.goal;document.querySelectorAll('.seg button').forEach(function(x){x.setAttribute('aria-pressed',x===btn?'true':'false')});run();});
-  });
   run();
 })();
 </script>
