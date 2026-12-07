@@ -9,12 +9,12 @@
 <meta property="og:title" content="First 90 days: 550 to 725 new mentors">
 <meta property="og:description" content="Follow one mentor from lead to match. A work sample by M Coburn.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#0B6B3A">
+<meta name="theme-color" content="#1F3550">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lora:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--g:#0B6B3A;--ink:#14201a;--mut:#56635b;--line:#dfe7e1;--lt:#eef6f0;--bg:#fafbfa}
+:root{--g:#2B5A7E;--navy:#1F3550;--ink:#1C2733;--mut:#5A6878;--line:#DCE4EC;--lt:#EAF1F7;--bg:#F6F8FB;--warm:#C08A55}
 *{box-sizing:border-box}
 html,body{margin:0}
 body{font-family:"Source Sans 3",system-ui,sans-serif;color:var(--ink);background:var(--bg);font-size:19px;line-height:1.55}
@@ -25,23 +25,32 @@ button{font:inherit;cursor:pointer}
 .cap{font-size:14px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--mut)}
 h1,h2{font-family:Lora,Georgia,serif;line-height:1.12}
 p{margin:0 0 12px}
-.splash{position:fixed;inset:0;z-index:20;background:var(--g);color:#fff;display:flex;flex-direction:column;justify-content:center;padding:28px}
+.splash{position:fixed;inset:0;z-index:20;background:linear-gradient(160deg,#1F3550 0%,#2B4A6B 60%,#3A5E80 100%);color:#fff;display:flex;flex-direction:column;justify-content:center;padding:28px}
 .splash[hidden]{display:none}
-.splash .in{max-width:520px;margin:0 auto;width:100%}
+.splash .in{max-width:540px;margin:0 auto;width:100%}
+.splash .st{font-family:Lora,Georgia,serif;font-size:clamp(28px,7.5vw,40px);line-height:1.1;margin:12px 0 10px;color:#fff}
+.splash .what{font-size:18px;opacity:.95;margin:0 0 16px}
+.facts{margin:0 0 6px}.facts div{display:grid;grid-template-columns:78px 1fr;gap:10px;margin-bottom:8px}
+.facts dt{font-size:13px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;opacity:.8;padding-top:3px}
+.facts dd{margin:0;font-size:17px}
+.gets{margin:0 0 22px 88px;padding-left:18px;font-size:17px}.gets li{margin-bottom:4px}
+@media (max-width:420px){.gets{margin-left:0}}
+.splash{overflow-y:auto}
+
 .splash .cap{color:#fff;opacity:.8}
 .splash .num{font-family:Lora,Georgia,serif;font-size:clamp(64px,19vw,110px);line-height:1;margin:18px 0 8px}
 .splash .lbl{font-size:15px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;margin:0 0 26px}
 .splash .btns{display:flex;flex-direction:column;gap:12px;max-width:340px}
 .btn{display:block;border:0;border-radius:12px;padding:15px 20px;font-weight:700;font-size:19px;min-height:54px;text-align:center;text-decoration:none}
-.btn.w{background:#fff;color:var(--g)}
-.btn.o{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.65)}
+.btn.w{background:#fff;color:var(--navy)}
+.btn.o{background:rgba(255,255,255,.08);color:#fff;border:2px solid rgba(255,255,255,.7)}
 .btn.g{background:var(--g);color:#fff}
-.hero{background:var(--g);color:#fff;padding:36px 0 30px}
+.hero{background:linear-gradient(160deg,#1F3550,#2B4A6B);color:#fff;padding:36px 0 30px}
 .hero .cap{color:#fff;opacity:.85}
 .hero h1{font-size:clamp(30px,7vw,42px);margin:8px 0 8px}
 .hero p{opacity:.92;margin:0}
 section{padding:38px 0 4px}
-h2{color:var(--g);font-size:28px;margin:6px 0 14px}
+h2{color:var(--navy);font-size:28px;margin:6px 0 14px}
 .stats{display:flex;flex-direction:column;gap:22px;margin-top:6px}
 .stat b{display:block;font-family:Lora,Georgia,serif;font-size:46px;color:var(--g);line-height:1}
 .stat span{display:block;font-size:14px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;margin-top:6px;max-width:30em}
@@ -49,7 +58,7 @@ h2{color:var(--g);font-size:28px;margin:6px 0 14px}
 .game{background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:20px}
 .prog{display:flex;gap:6px;margin-bottom:14px}
 .prog i{flex:1;height:6px;border-radius:3px;background:var(--line)}
-.prog i.on{background:var(--g)}
+.prog i.on{background:var(--warm)}
 .scene{font-size:20px;margin:6px 0 16px}
 .opts{display:flex;flex-direction:column;gap:10px}
 .opt{background:var(--lt);border:2px solid transparent;border-radius:12px;padding:14px 16px;text-align:left;font-size:18px;min-height:54px;color:var(--ink)}
@@ -64,7 +73,7 @@ h2{color:var(--g);font-size:28px;margin:6px 0 14px}
 .plan p{margin:0;color:var(--mut);font-size:17px}
 .days{list-style:none;margin:0;padding:0;border-left:3px solid var(--line)}
 .days li{padding:0 0 18px 18px;position:relative}
-.days li::before{content:"";position:absolute;left:-8px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--g)}
+.days li::before{content:"";position:absolute;left:-8px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--warm)}
 .days b{display:block;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--g)}
 details{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:14px 18px;margin-top:12px}
 summary{font-weight:700;cursor:pointer;min-height:32px}
@@ -83,13 +92,22 @@ footer{margin:40px 0 0;padding:22px 0 44px;border-top:1px solid var(--line);font
 </head>
 <body>
 
-<div class="splash" id="splash" role="dialog" aria-modal="true" aria-label="Start" hidden>
+<div class="splash" id="splash" role="dialog" aria-modal="true" aria-label="What this is" hidden>
   <div class="in">
     <div class="cap">Work sample · M Coburn</div>
-    <div class="num">550–725</div>
-    <p class="lbl">New mentors needed every year in Chicago</p>
+    <h1 class="st">A 90-day plan to recruit 550–725 new mentors a year</h1>
+    <p class="what">My plan for the Director of Volunteer Recruitment &amp; Engagement role in Chicago, built from iMentor's public numbers.</p>
+    <dl class="facts">
+      <div><dt>Takes</dt><dd>1 minute. 4 taps through one mentor's path, lead to match.</dd></div>
+      <div><dt>You get</dt><dd>The 3 additions, the 90-day plan and what's done by day 90:</dd></div>
+    </dl>
+    <ul class="gets">
+      <li>A weekly page showing which partners turn leads into matches</li>
+      <li>Every mentor finishing senior year asked to bring one coworker</li>
+      <li>Two community pilots on the calendar for the Latino mentor gap</li>
+    </ul>
     <div class="btns">
-      <button class="btn w" id="play" type="button">Follow one mentor (1 min)</button>
+      <button class="btn w" id="play" type="button">Start (1 min)</button>
       <button class="btn o" id="skip" type="button">Skip to the plan</button>
     </div>
   </div>
