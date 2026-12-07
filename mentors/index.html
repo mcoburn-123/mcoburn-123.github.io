@@ -86,6 +86,11 @@ label.l{display:block;font-weight:700;font-size:17px;margin:14px 0 2px}
 .calcout b{display:block;font-family:Lora,Georgia,serif;font-size:28px;color:var(--g)}
 .srcs{padding-left:20px;font-size:16px}
 .srcs li{margin-bottom:8px}
+.soft{filter:saturate(.35) brightness(1.05)}
+#map{height:320px;border-radius:12px;margin-top:12px;background:var(--lt)}
+.mapbox{margin-top:10px;padding:10px 14px}
+.dot{display:inline-block;width:11px;height:11px;border-radius:50%;vertical-align:-1px;margin-right:4px}
+.dot.s{background:#1F3550}.dot.l{background:#C08A55}
 footer{margin:40px 0 0;padding:22px 0 44px;border-top:1px solid var(--line);font-size:15px;color:var(--mut)}
 @media (prefers-reduced-motion:no-preference){.fade{animation:f .3s ease-out}@keyframes f{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}}
 </style>
@@ -145,7 +150,11 @@ footer{margin:40px 0 0;padding:22px 0 44px;border-top:1px solid var(--line);font
   <ul class="plan">
     <li><div class="n">1</div><div><h3>Bring one coworker</h3><p>A single spring ask to every mentor finishing senior year.</p></div></li>
     <li><div class="n">2</div><div><h3>One weekly page, lead to match</h3><p>Leads, applications, screenings and matches by source, plus which partners convert.</p></div></li>
-    <li><div class="n">3</div><div><h3>Two community pilots</h3><p>Fast Track at more branch libraries, plus groups like City Colleges and HACE. To test; not current partners.</p></div></li>
+    <li><div class="n">3</div><div><h3>Two community pilots</h3><p>Fast Track at more branch libraries, plus groups like City Colleges and HACE. To test; not current partners.</p>
+      <details class="mapbox" id="mapbox"><summary>See where</summary>
+        <div id="map" role="img" aria-label="Map of iMentor Chicago's five partner high schools and Humboldt Park Library"></div>
+        <p class="note"><span class="dot s"></span>Partner high schools (imentor.org/chicago) &nbsp; <span class="dot l"></span>Humboldt Park Library, where a Fast Track already ran. Pilots would add Fast Tracks at branches near each school. Pins are approximate.</p>
+      </details></div></li>
   </ul>
 </section>
 
@@ -240,6 +249,22 @@ footer{margin:40px 0 0;padding:22px 0 44px;border-top:1px solid var(--line);font
     nx.addEventListener('click',function(){step++;scene();var f=g.querySelector('button,a');if(f)f.focus();});
   }
   scene();
+
+  /* small map, loaded only when opened */
+  var mb=document.getElementById('mapbox'),mapDone=false;
+  mb.addEventListener('toggle',function(){
+    if(!mb.open||mapDone)return;mapDone=true;
+    var css=document.createElement('link');css.rel='stylesheet';css.href='https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css';document.head.appendChild(css);
+    var sc=document.createElement('script');sc.src='https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js';
+    sc.onload=function(){
+      var m=L.map('map',{scrollWheelZoom:false,attributionControl:true});
+      L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'&copy; OpenStreetMap contributors',maxZoom:17,className:'soft'}).addTo(m);
+      var pts=[["Wendell Phillips Academy HS",41.8244,-87.6197,'s'],["Chicago Military Academy at Bronzeville",41.8305,-87.6190,'s'],["Chicago Tech Academy",41.8638,-87.6583,'s'],["Crane Medical Prep HS",41.8777,-87.6838,'s'],["North-Grand HS",41.9118,-87.7352,'s'],["Humboldt Park Library (Fast Track ran here)",41.9100,-87.7055,'l']];
+      var b=[];pts.forEach(function(p){L.circleMarker([p[1],p[2]],{radius:9,weight:2,color:'#fff',fillColor:p[3]==='s'?'#1F3550':'#C08A55',fillOpacity:1}).addTo(m).bindTooltip(p[0]);b.push([p[1],p[2]]);});
+      m.fitBounds(b,{padding:[36,36]});
+    };
+    document.body.appendChild(sc);
+  });
 
   var $=function(id){return document.getElementById(id)};
   function fmt(n){return Math.ceil(n).toLocaleString('en-US')}
