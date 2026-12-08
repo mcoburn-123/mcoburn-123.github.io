@@ -6,129 +6,142 @@
 <title>One Volunteer Season · M Coburn</title>
 <meta name="author" content="M Coburn">
 <meta name="description" content="A work sample by M Coburn: one volunteer season for Naperville Park District, from the holiday events to National Volunteer Week.">
-<meta property="og:title" content="One volunteer season, in 4 taps">
-<meta property="og:description" content="A first-90-days work sample by M Coburn for Naperville Park District's Volunteer and Events Manager role.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#234B3A">
+<meta name="theme-color" content="#F6F5F1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700&family=Fira+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 <style>
-/* Park signage: spruce green, river blue, one clearance-yellow mark. Simplicity and results. */
-:root{--spruce:#234B3A;--spruce-d:#1A3A2C;--river:#234B3A;--ink:#1D2125;--mut:#4E5A55;--line:#D3DBD6;--bg:#F3F6F4;--card:#FFFFFF;--clear:#F2C230;--clear-soft:#FBEDB8}
-@media (prefers-color-scheme:dark){:root{--spruce:#8CC7A6;--spruce-d:#0F1F18;--river:#8CC7A6;--ink:#E5ECE8;--mut:#A7B4AD;--line:#2F3934;--bg:#121715;--card:#1A211D;--clear:#F2C230;--clear-soft:#3A3115}}
+:root{--bg:#F6F5F1;--ink:#141414;--mut:#55534E;--line:#DDDAD2;--card:#FFFFFF;--accent:#1F4FD8}
 *{box-sizing:border-box}
-html,body{margin:0;height:100%}
-body{font-family:"Fira Sans",system-ui,sans-serif;color:var(--ink);background:var(--bg);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
-h1,h2{font-family:Bitter,Georgia,serif;font-weight:700;line-height:1.15;margin:0 0 14px;color:var(--spruce)}
-h1{font-size:clamp(30px,7vw,44px)}
-h2{font-size:clamp(24px,5.5vw,32px)}
-p{margin:0 0 14px}
-a{color:var(--river);text-underline-offset:3px}
-button,.btn{font:inherit;cursor:pointer}
+html{scroll-padding-top:88px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Inter,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;margin:0}
+a{color:var(--ink)}a:hover{color:var(--accent)}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-.app{min-height:100%;display:flex;flex-direction:column;max-width:640px;margin:0 auto;padding:20px 22px 28px}
-.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:22px;font-size:15px;color:var(--mut)}
-.dots{display:flex;gap:8px}
-.dots span{width:28px;height:6px;border-radius:3px;background:var(--line)}
-.dots span.on{background:var(--spruce)}
-.screen{flex:1;display:flex;flex-direction:column}
-.screen[hidden]{display:none}
-.lede{font-size:19px;color:var(--mut);max-width:34em}
-.result{margin:6px 0 22px;padding:14px 16px;border-left:5px solid var(--clear);background:var(--clear-soft);border-radius:0 10px 10px 0}
-.result b{display:block;font-family:Bitter,Georgia,serif;font-size:20px;color:var(--ink);margin-bottom:2px}
-.next{margin-top:auto;padding-top:22px}
-.btn{display:flex;justify-content:center;align-items:center;width:100%;min-height:58px;border:0;border-radius:12px;background:var(--spruce);color:#fff;font-weight:600;font-size:18px;text-decoration:none}
-@media (prefers-color-scheme:dark){.btn{color:#0F1F18}}
-.btn:hover{filter:brightness(1.08)}
-.btn.ghost{background:transparent;color:var(--spruce);border:2px solid var(--spruce);margin-top:10px}
-.back{background:none;border:0;color:var(--mut);font-size:15px;min-height:44px;min-width:88px;padding:10px 12px;margin-top:10px;text-decoration:underline;text-underline-offset:3px;align-self:center}
-/* season */
-.season{list-style:none;margin:0 0 8px;padding:0;position:relative}
-.season:before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:3px;background:var(--spruce)}
-.season li{position:relative;padding:0 0 16px 36px}
-.season li:before{content:"";position:absolute;left:1px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--card);border:3px solid var(--spruce)}
-.season li.clear:after{content:"";position:absolute;left:-14px;top:6px;width:10px;height:10px;background:var(--clear)}
-.season b{display:block;font-family:Bitter,Georgia,serif;color:var(--river);font-size:19px}
-.key{font-size:15px;color:var(--mut);display:flex;gap:8px;align-items:center;margin:0 0 6px}
-.key i{flex:none;width:12px;height:12px;background:var(--clear)}
-/* adds */
-.adds{display:flex;flex-direction:column;gap:14px}
-.add{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
-.add h3{font-family:Bitter,Georgia,serif;font-size:20px;margin:0 0 4px;color:var(--ink)}
-.add p{margin:0 0 8px;color:var(--mut)}
-.add .gets{margin:0;font-weight:600;color:var(--spruce)}
-.checks{list-style:none;padding:0;margin:0 0 18px}
-.checks li{position:relative;padding:0 0 12px 34px}
-.checks li:before{content:"";position:absolute;left:0;top:4px;width:20px;height:20px;border-radius:5px;background:var(--spruce)}
-.checks li:after{content:"";position:absolute;left:7px;top:7px;width:6px;height:11px;border:solid var(--card);border-width:0 3px 3px 0;transform:rotate(45deg)}
-.proof{font-size:17px;color:var(--mut)}
-.foot{font-size:13px;color:var(--mut);margin-top:16px;line-height:1.45}
-@media (prefers-reduced-motion:no-preference){.screen.enter{animation:in .28s ease-out}@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}}
+.accent :focus-visible,.pill:focus-visible{outline-color:var(--ink)}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:5;background:rgba(246,245,241,.94);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px}
+.name{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:18px;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.pill{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border-radius:999px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600}
+.pill:hover{color:#fff;background:#173FB0}
+main.wrap{padding-top:56px;padding-bottom:80px;display:flex;flex-direction:column;gap:64px}
+.label{margin:0;font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+.hero{display:flex;flex-direction:column;gap:22px}
+h1{font-size:clamp(40px,7.5vw,96px);line-height:.98;font-weight:700;letter-spacing:-.02em;max-width:14ch}
+.outcome{margin:0;max-width:760px;font-size:clamp(19px,2.4vw,24px);line-height:1.4}
+dl{margin:8px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:20px 24px;border-top:1px solid var(--line);padding-top:22px}
+dt{font-size:13px;color:var(--mut)}dd{margin:4px 0 0;font-weight:600}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:40px 48px}
+.two h2,.sec h2{font-size:32px;line-height:1.15}
+.two>div{display:flex;flex-direction:column;gap:12px}
+.two p{margin:0;font-size:18px}
+.adds{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:14px}
+.adds b{display:block;font-family:"Space Grotesk",sans-serif;font-size:19px}
+.sec{display:flex;flex-direction:column;gap:22px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:14px}
+.card .goal{margin:0;font-family:"Space Grotesk",sans-serif;font-size:22px;line-height:1.25;font-weight:700}
+.card .goal span{display:block;font-family:Inter,sans-serif;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);margin-bottom:6px}
+.card .based{margin:0;padding-top:12px;border-top:1px solid var(--line);font-size:15px;color:var(--mut)}
+.card .based b{color:var(--ink)}
+.accent{background:var(--accent);color:#fff;border-radius:16px;padding:clamp(28px,5vw,48px);display:flex;flex-direction:column;gap:26px}
+.accent h2{font-size:clamp(28px,4vw,36px)}
+.months{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin:0;padding:0;list-style:none}
+.months li{border-top:1px solid rgba(255,255,255,.55);padding-top:14px}
+.months h3{font-size:19px;margin-bottom:6px}
+.months p{margin:0;line-height:1.5}
+.key{margin:0;font-size:15px;line-height:1.5}
+.cta{border-top:1px solid var(--line);padding-top:44px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px}
+.cta h2{font-size:clamp(30px,4vw,40px)}
+.cta p{margin:8px 0 0;color:var(--mut);font-size:18px;max-width:640px}
+.cta .links{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.ghost{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border-radius:999px;border:1.5px solid var(--ink);text-decoration:none;font-weight:600}
+.cta .pill{min-height:52px;padding:0 28px}
+.foot{margin:0;font-size:13px;color:var(--mut);max-width:900px}
+@media (max-width:520px){main.wrap{padding-top:36px;gap:52px}.name{font-size:16px}.pill{padding:0 16px}}
 </style>
 </head>
 <body>
-<div class="app">
-  <div class="top"><span>Work sample by M Coburn</span><div class="dots" aria-hidden="true"><span class="on"></span><span></span><span></span><span></span></div></div>
+<header>
+  <div class="wrap">
+    <a class="name" href="#top">M Coburn</a>
+    <a class="pill" href="mailto:malik.coburn123@gmail.com?subject=Volunteer%20and%20Events%20Manager%20-%20M%20Coburn">Email M Coburn</a>
+  </div>
+</header>
 
-  <section class="screen" id="s1" aria-labelledby="h1">
+<main id="top" class="wrap">
+  <section class="hero" aria-labelledby="h1">
+    <p class="label">Work sample · Naperville Park District</p>
     <h1 id="h1">One volunteer season, built to run without me</h1>
-    <p class="lede">How I'd run Naperville Park District's volunteer program in my first 90 days, from the holiday events to National Volunteer Week.</p>
-    <div class="result"><b>The result</b>Every spring event has enough cleared volunteers, a written plan and a named lead, and the people who showed up get thanked by name.</div>
-    <p class="proof">Built only from the district's public pages. It's a draft to test with your team.</p>
-    <div class="next"><button class="btn" data-go="2">See the season</button></div>
+    <p class="outcome">Aim for Day 90: every spring event has enough cleared volunteers, a written plan and a named lead, and the people who showed up get thanked by name.</p>
+    <dl>
+      <div><dt>For</dt><dd>Naperville Park District</dd></div>
+      <div><dt>Role</dt><dd>Volunteer and Events Manager</dd></div>
+      <div><dt>Timeline</dt><dd>First 90 days, December to April</dd></div>
+      <div><dt>Contact</dt><dd><a href="tel:+17738079223">(773) 807-9223</a></dd></div>
+    </dl>
   </section>
 
-  <section class="screen" id="s2" hidden aria-labelledby="h2a">
-    <h2 id="h2a">The season, month by month</h2>
-    <ul class="season">
-      <li><b>December</b>Work your holiday events as a volunteer before I change anything. Read the Volunteer Handbook and learn the volunteer software.</li>
-      <li class="clear"><b>January</b>Start one weekly page: each event's needs, sign-ups and who's cleared.</li>
-      <li class="clear"><b>February to March</b>Book corporate, scout and school groups against spring park projects. Write a run sheet for each recurring event.</li>
-      <li class="clear"><b>April</b>National Volunteer Week. Thank people by name, with the season's real hours.</li>
-    </ul>
-    <p class="key"><i></i>Clearance window: volunteers need an application and DCFS background check two weeks before they serve.</p>
-    <div class="next"><button class="btn" data-go="3">What I'd add</button><button class="back" data-go="1">Back</button></div>
-  </section>
-
-  <section class="screen" id="s3" hidden aria-labelledby="h3a">
-    <h2 id="h3a">Three simple additions</h2>
-    <div class="adds">
-      <div class="add"><h3>One weekly page</h3><p>Needs, sign-ups and clearances in one view.</p><p class="gets">Result: a short-staffed event shows up three weeks out, not the morning of.</p></div>
-      <div class="add"><h3>A run sheet for every recurring event</h3><p>Set-up, roles, the volunteer briefing and clean-up, written down once.</p><p class="gets">Result: any lead can run the day, even when I'm not there.</p></div>
-      <div class="add"><h3>A pipeline for group days</h3><p>Match each corporate, scout or school group to a real park project.</p><p class="gets">Result: groups know where they fit, and get invited back next season.</p></div>
+  <section class="two">
+    <div>
+      <h2>The need</h2>
+      <p>How I'd run Naperville Park District's volunteer program in my first 90 days, from the holiday events to National Volunteer Week.</p>
+      <p>The district supports 50+ special events a year, and volunteers already help across programs, events and the parks. Volunteers need an application and DCFS background check two weeks before they serve.</p>
+      <p>Built only from the district's public pages.</p>
     </div>
-    <div class="next"><button class="btn" data-go="4">See the Day 90 results</button><button class="back" data-go="2">Back</button></div>
+    <div>
+      <h2>What I'd build</h2>
+      <ul class="adds">
+        <li><b>One weekly page</b>so a short-staffed event shows up three weeks out, not the morning of.</li>
+        <li><b>A run sheet for every recurring event</b>so any lead can run the day, even when I'm not there.</li>
+        <li><b>A pipeline for group days</b>so groups know where they fit, and get invited back next season.</li>
+      </ul>
+    </div>
   </section>
 
-  <section class="screen" id="s4" hidden aria-labelledby="h4a">
-    <h2 id="h4a">Day 90, done when</h2>
-    <ul class="checks">
-      <li>Every spring event has a run sheet and a named lead.</li>
-      <li>Event leads use the weekly page, and no volunteer arrives uncleared.</li>
-      <li>National Volunteer Week thanks people by name, with the season's hours behind it.</li>
-    </ul>
-    <p class="proof"><b>Why I can run this:</b> at Green City Market I led a 400+ person volunteer community across two market sites and special events. About 60% of each season's new volunteers kept coming back all season. Before my role ended, I wrote step-by-step plans so our recurring events could run without me.</p>
-    <div class="next">
-      <a class="btn" href="mailto:malik.coburn123@gmail.com?subject=Volunteer%20and%20Events%20Manager%20-%20M%20Coburn">Email M Coburn</a>
-      <a class="btn ghost" href="MCoburn_WorkSample.pdf" download>Download the one-page PDF</a>
-      <button class="back" data-go="1">Start over</button>
+  <section class="sec" aria-labelledby="h-res">
+    <h2 id="h-res">Intended results</h2>
+    <div class="cards">
+      <div class="card">
+        <p class="goal"><span>Target by Day 90</span>Every spring event has a run sheet and a named lead.</p>
+        <p class="based"><b>Based on:</b> before my role ended at Green City Market, I wrote step-by-step plans so our recurring events could run without me.</p>
+      </div>
+      <div class="card">
+        <p class="goal"><span>Target by Day 90</span>Event leads use the weekly page, and no volunteer arrives uncleared.</p>
+        <p class="based"><b>Based on:</b> I led a 400+ person volunteer community across two market sites and special events at Green City Market.</p>
+      </div>
+      <div class="card">
+        <p class="goal"><span>Aim</span>National Volunteer Week thanks people by name, with the season's hours behind it.</p>
+        <p class="based"><b>Based on:</b> ~60% of each season's new volunteers kept coming back all season at GCM.</p>
+      </div>
     </div>
-    <p class="foot">(773) 807-9223. Sources, napervilleparks.org: volunteer FAQs and application pages, volunteer and group volunteer pages, inclusion page, April 20, 2026 National Volunteer Week news; Daily Herald on District 203 and 204 student volunteers.</p>
   </section>
-</div>
-<script>
-(function(){
-  var dots=document.querySelectorAll('.dots span');
-  function go(n){
-    document.querySelectorAll('.screen').forEach(function(s){s.hidden=true;s.classList.remove('enter');});
-    var s=document.getElementById('s'+n); s.hidden=false; s.classList.add('enter');
-    dots.forEach(function(d,i){d.classList.toggle('on',i<n);});
-    var h=s.querySelector('h1,h2'); if(h){h.setAttribute('tabindex','-1');h.focus({preventScroll:true});}
-    window.scrollTo(0,0);
-  }
-  document.addEventListener('click',function(e){var b=e.target.closest('[data-go]'); if(b){go(+b.getAttribute('data-go'));}});
-})();
-</script>
+
+  <section class="accent" aria-labelledby="h-plan">
+    <h2 id="h-plan">The plan, month by month</h2>
+    <ol class="months">
+      <li><h3>December</h3><p>Work your holiday events as a volunteer before I change anything. Read the Volunteer Handbook and learn the volunteer software.</p></li>
+      <li><h3>January</h3><p>Start one weekly page: each event's needs, sign-ups and who's cleared.</p></li>
+      <li><h3>February to March</h3><p>Book corporate, scout and school groups against spring park projects. Write a run sheet for each recurring event.</p></li>
+      <li><h3>April</h3><p>National Volunteer Week. Thank people by name, with the season's real hours.</p></li>
+    </ol>
+    <p class="key">Clearance: volunteers need an application and DCFS background check two weeks before they serve, so every event on the weekly page carries that date.</p>
+  </section>
+
+  <section class="cta" aria-labelledby="h-cta">
+    <div>
+      <h2 id="h-cta">Test this plan with me</h2>
+      <p>It's a draft to test with your team.</p>
+    </div>
+    <div class="links">
+      <a class="pill" href="mailto:malik.coburn123@gmail.com?subject=Volunteer%20and%20Events%20Manager%20-%20M%20Coburn">Email M Coburn</a>
+      <a class="ghost" href="MCoburn_WorkSample.pdf" download>One-page PDF</a>
+    </div>
+  </section>
+
+  <p class="foot">M Coburn · (773) 807-9223 · malik.coburn123@gmail.com. Sources, napervilleparks.org: volunteer FAQs and application pages, volunteer and group volunteer pages, inclusion page, April 20, 2026 National Volunteer Week news; Daily Herald on District 203 and 204 student volunteers.</p>
+</main>
 </body>
 </html>
