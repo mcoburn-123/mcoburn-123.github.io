@@ -15,8 +15,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700&family=Fira+Sans:wght@400;600&display=swap" rel="stylesheet">
 <style>
 /* Park signage: spruce green, river blue, one clearance-yellow mark. Simplicity and results. */
-:root{--spruce:#234B3A;--spruce-d:#1A3A2C;--river:#2C5E86;--ink:#1D2125;--mut:#4E5A55;--line:#D3DBD6;--bg:#F3F6F4;--card:#FFFFFF;--clear:#F2C230;--clear-soft:#FBEDB8}
-@media (prefers-color-scheme:dark){:root{--spruce:#8CC7A6;--spruce-d:#0F1F18;--river:#8DB8DD;--ink:#E5ECE8;--mut:#A7B4AD;--line:#2F3934;--bg:#121715;--card:#1A211D;--clear:#F2C230;--clear-soft:#3A3115}}
+:root{--spruce:#234B3A;--spruce-d:#1A3A2C;--river:#234B3A;--ink:#1D2125;--mut:#4E5A55;--line:#D3DBD6;--bg:#F3F6F4;--card:#FFFFFF;--clear:#F2C230;--clear-soft:#FBEDB8}
+@media (prefers-color-scheme:dark){:root{--spruce:#8CC7A6;--spruce-d:#0F1F18;--river:#8CC7A6;--ink:#E5ECE8;--mut:#A7B4AD;--line:#2F3934;--bg:#121715;--card:#1A211D;--clear:#F2C230;--clear-soft:#3A3115}}
 *{box-sizing:border-box}
 html,body{margin:0;height:100%}
 body{font-family:"Fira Sans",system-ui,sans-serif;color:var(--ink);background:var(--bg);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
@@ -26,7 +26,7 @@ h2{font-size:clamp(24px,5.5vw,32px)}
 p{margin:0 0 14px}
 a{color:var(--river);text-underline-offset:3px}
 button,.btn{font:inherit;cursor:pointer}
-:focus-visible{outline:3px solid var(--clear);outline-offset:3px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .app{min-height:100%;display:flex;flex-direction:column;max-width:640px;margin:0 auto;padding:20px 22px 28px}
 .top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:22px;font-size:15px;color:var(--mut)}
 .dots{display:flex;gap:8px}
@@ -42,7 +42,7 @@ button,.btn{font:inherit;cursor:pointer}
 @media (prefers-color-scheme:dark){.btn{color:#0F1F18}}
 .btn:hover{filter:brightness(1.08)}
 .btn.ghost{background:transparent;color:var(--spruce);border:2px solid var(--spruce);margin-top:10px}
-.back{background:none;border:0;color:var(--mut);font-size:15px;padding:6px 0;margin-top:10px;text-decoration:underline;text-underline-offset:3px;align-self:center}
+.back{background:none;border:0;color:var(--mut);font-size:15px;min-height:44px;min-width:88px;padding:10px 12px;margin-top:10px;text-decoration:underline;text-underline-offset:3px;align-self:center}
 /* season */
 .season{list-style:none;margin:0 0 8px;padding:0;position:relative}
 .season:before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:3px;background:var(--spruce)}
