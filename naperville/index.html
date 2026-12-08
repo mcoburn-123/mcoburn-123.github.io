@@ -59,7 +59,25 @@ dt{font-size:13px;color:var(--mut)}dd{margin:4px 0 0;font-weight:600}
 .cta .links{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 .ghost{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border-radius:999px;border:1.5px solid var(--ink);text-decoration:none;font-weight:600}
 .cta .pill{min-height:52px;padding:0 28px}
+.sketches{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:16px}.sketches>.sk:first-child{grid-column:1/-1}
+.sk{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.sk h3{font-size:19px}.sk p{margin:0;font-size:15px;color:var(--mut)}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:8px}
+.tbl table{border-collapse:collapse;width:100%;font-size:13px;min-width:420px}
+.tbl th,.tbl td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl th{background:var(--bg);font-weight:600}
+.tbl td{color:var(--mut);height:34px}
+.tbl tr:last-child td{border-bottom:0}
+.rs{margin:0;padding:0;list-style:none;border:1px solid var(--line);border-radius:8px}
+.rs li{display:flex;gap:12px;padding:9px 12px;border-bottom:1px solid var(--line);font-size:14px}
+.rs li:last-child{border-bottom:0}.rs b{min-width:118px}.rs span{color:var(--mut)}
+.fit{border-top:1px solid var(--line)}
+.fit>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:8px 32px;padding:16px 0;border-bottom:1px solid var(--line)}
+.fit h3{font-size:17px;line-height:1.35}.fit p{margin:0;font-size:16px}
+@media (max-width:640px){.fit>div{grid-template-columns:1fr}}
 .foot{margin:0;font-size:13px;color:var(--mut);max-width:900px}
+a[href^="tel:"]{display:inline-flex;align-items:center;min-height:44px}
+.foot a[href^="tel:"]{color:var(--mut)}
 @media (max-width:520px){main.wrap{padding-top:36px;gap:52px}.name{font-size:16px}.pill{padding:0 16px}}
 </style>
 </head>
@@ -75,11 +93,11 @@ dt{font-size:13px;color:var(--mut)}dd{margin:4px 0 0;font-weight:600}
   <section class="hero" aria-labelledby="h1">
     <p class="label">Work sample · Naperville Park District</p>
     <h1 id="h1">One volunteer season, built to run without me</h1>
-    <p class="outcome">Aim for Day 90: every spring event has enough cleared volunteers, a written plan and a named lead, and the people who showed up get thanked by name.</p>
+    <p class="outcome">Aim for Day 90: every spring event has enough cleared volunteers, a written plan and a named lead. By National Volunteer Week, the people who showed up get thanked by name.</p>
     <dl>
       <div><dt>For</dt><dd>Naperville Park District</dd></div>
       <div><dt>Role</dt><dd>Volunteer and Events Manager</dd></div>
-      <div><dt>Timeline</dt><dd>First 90 days, December to April</dd></div>
+      <div><dt>Timeline</dt><dd>First 90 days, with National Volunteer Week in April</dd></div>
       <div><dt>Contact</dt><dd><a href="tel:+17738079223">(773) 807-9223</a></dd></div>
     </dl>
   </section>
@@ -101,6 +119,51 @@ dt{font-size:13px;color:var(--mut)}dd{margin:4px 0 0;font-weight:600}
     </div>
   </section>
 
+  <section class="sec" aria-labelledby="h-sk">
+    <h2 id="h-sk">What I'd build, sketched</h2>
+    <div class="sketches">
+      <div class="sk">
+        <h3>One weekly page</h3>
+        <p>Every event's needs, sign-ups and clearances in one view, kept in your volunteer system.</p>
+        <div class="tbl" tabindex="0" role="region" aria-label="Weekly page template"><table>
+          <thead><tr><th scope="col">Event</th><th scope="col">Date</th><th scope="col">Needed</th><th scope="col">Signed up</th><th scope="col">Cleared</th><th scope="col">Clear-by date</th><th scope="col">Lead</th></tr></thead>
+          <tbody><tr><td>[Event]</td><td></td><td></td><td></td><td></td><td>2 weeks before</td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></tbody>
+        </table></div>
+      </div>
+      <div class="sk">
+        <h3>Run sheet</h3>
+        <p>One per recurring event, written once, so any lead can run the day.</p>
+        <ul class="rs" aria-label="Run sheet template">
+          <li><b>Event lead</b><span>[Name] · backup [Name]</span></li>
+          <li><b>Set-up</b><span>[Time, steps, supplies]</span></li>
+          <li><b>Roles</b><span>[Role · how many · where]</span></li>
+          <li><b>Volunteer brief</b><span>[What to say at check-in]</span></li>
+          <li><b>Paperwork</b><span>[Background checks, waivers on file]</span></li>
+          <li><b>Clean-up</b><span>[Steps · who signs off]</span></li>
+          <li><b>After</b><span>[Hours logged · thank-yous sent]</span></li>
+        </ul>
+      </div>
+      <div class="sk">
+        <h3>Group-day pipeline</h3>
+        <p>Corporate, scout and school groups matched to real park projects, then invited back.</p>
+        <div class="tbl" tabindex="0" role="region" aria-label="Group-day pipeline template"><table>
+          <thead><tr><th scope="col">Group</th><th scope="col">Type</th><th scope="col">Park project</th><th scope="col">Date</th><th scope="col">Hours</th><th scope="col">Invited back</th></tr></thead>
+          <tbody><tr><td>[Group]</td><td>Corporate / scout / school</td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr></tbody>
+        </table></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="h-fit">
+    <h2 id="h-fit">Four things the posting asks for, and my proof</h2>
+    <div class="fit">
+      <div><h3>Recruit, schedule and track all volunteers and event staff</h3><p>I led a 400+ person volunteer community across two market sites and special events at Green City Market.</p></div>
+      <div><h3>Placement, supervision, evaluation and recognition of volunteers</h3><p>At Green City Market, about 30 of the roughly 50 new volunteers I brought on this season kept coming back.</p></div>
+      <div><h3>Oversee community-wide special events</h3><p>I've worked the big days, like Green City Market's Chef BBQ for 1,400+ guests. At the 2024 DNC I helped run food rescue at McCormick Place. The team rescued 27,652 lbs of food, and the venue diverted 73% of its waste.</p></div>
+      <div><h3>Write volunteer position descriptions; recommend improvements</h3><p>Before my role ended, I wrote step-by-step plans so our recurring events could run without me.</p></div>
+    </div>
+  </section>
+
   <section class="sec" aria-labelledby="h-res">
     <h2 id="h-res">Intended results</h2>
     <div class="cards">
@@ -114,7 +177,7 @@ dt{font-size:13px;color:var(--mut)}dd{margin:4px 0 0;font-weight:600}
       </div>
       <div class="card">
         <p class="goal"><span>Aim</span>National Volunteer Week thanks people by name, with the season's hours behind it.</p>
-        <p class="based"><b>Based on:</b> ~60% of each season's new volunteers kept coming back all season at GCM.</p>
+        <p class="based"><b>Based on:</b> at Green City Market I built the volunteer hours dashboard, thanked people on site and in the newsletter, and closed the year with a gathering for everyone.</p>
       </div>
     </div>
   </section>
@@ -122,7 +185,7 @@ dt{font-size:13px;color:var(--mut)}dd{margin:4px 0 0;font-weight:600}
   <section class="accent" aria-labelledby="h-plan">
     <h2 id="h-plan">The plan, month by month</h2>
     <ol class="months">
-      <li><h3>December</h3><p>Work your holiday events as a volunteer before I change anything. Read the Volunteer Handbook and learn the volunteer software.</p></li>
+      <li><h3>December</h3><p>Work your holiday events as a volunteer before I change anything. Read the Volunteer Handbook and learn your volunteer system.</p></li>
       <li><h3>January</h3><p>Start one weekly page: each event's needs, sign-ups and who's cleared.</p></li>
       <li><h3>February to March</h3><p>Book corporate, scout and school groups against spring park projects. Write a run sheet for each recurring event.</p></li>
       <li><h3>April</h3><p>National Volunteer Week. Thank people by name, with the season's real hours.</p></li>
@@ -141,7 +204,7 @@ dt{font-size:13px;color:var(--mut)}dd{margin:4px 0 0;font-weight:600}
     </div>
   </section>
 
-  <p class="foot">M Coburn · (773) 807-9223 · malik.coburn123@gmail.com. Sources, napervilleparks.org: volunteer FAQs and application pages, volunteer and group volunteer pages, inclusion page, April 20, 2026 National Volunteer Week news; Daily Herald on District 203 and 204 student volunteers.</p>
+  <p class="foot">M Coburn · <a class="tel" href="tel:+17738079223">(773) 807-9223</a> · malik.coburn123@gmail.com. Sources, napervilleparks.org: volunteer FAQs and application pages, volunteer and group volunteer pages, inclusion page, April 20, 2026 National Volunteer Week news; Daily Herald on District 203 and 204 student volunteers.</p>
 </main>
 </body>
 </html>
