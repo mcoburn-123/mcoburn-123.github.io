@@ -9,6 +9,18 @@
 <meta property="og:title" content="Club Leader Season Kit">
 <meta property="og:description" content="Your club leaders already bring alumni together. This kit is the support that keeps them coming back.">
 <meta name="theme-color" content="#0B6B3A">
+<meta name="color-scheme" content="light">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mcoburn-123.github.io/alumni/">
+<meta property="og:image" content="https://mcoburn-123.github.io/alumni/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<!-- Asset provenance (Dec 8, 2026): Recraft MCP was not reachable in this session, so assets were derived by hand from this page's own leaf mark.
+     favicon.svg: 64x64, #0B6B3A rounded square, three white leaves at .95/.65/.4 opacity (same shape as .leaf i). apple-touch-icon.png: favicon.svg at 180px.
+     og.png: 1200x630 render of the splash (Lora 700 title, Source Sans 3 kicker, #0B6B3A), no logos or third-party marks. -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,700;1,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
@@ -42,8 +54,8 @@ h2{font-family:Lora,Georgia,serif;color:var(--g);font-size:28px;line-height:1.15
 .card h3{margin:0 0 4px;font-size:18px}
 .card.keep{background:var(--lt);border-color:var(--lt)}
 .stat b{display:block;font-family:Lora,Georgia,serif;font-size:34px;color:var(--g);line-height:1}
-.stat span{font-size:15px;color:var(--mut)}
-.src{font-size:13px;color:var(--mut);margin-top:10px}
+.stat span{font-size:16px;color:var(--mut)}
+.src{font-size:14px;color:var(--mut);margin-top:10px}
 .chart{display:flex;align-items:flex-end;gap:6px;height:200px;margin:14px 0 4px;padding:0 2px}
 .chart div{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;font-size:13px;color:var(--mut)}
 .chart div i{display:block;width:100%;background:var(--g);border-radius:6px 6px 0 0;transition:height .6s}
@@ -62,14 +74,14 @@ form.add label{font-size:14px;font-weight:700}
 form.add input,form.add select{font:inherit;font-size:16px;padding:8px 10px;border:1.5px solid var(--line);border-radius:8px;width:100%}
 .row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .cal{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}
-.cal .m{background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;font-size:15px}
+.cal .m{background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;font-size:16px}
 .cal .m b{color:var(--g);display:block;font-size:16px}
 .cal .m.ex{background:var(--lt);border-color:var(--lt)}
 .cal .m em{font-size:13px;color:var(--mut);font-style:normal}
 table{border-collapse:collapse;width:100%;font-size:15px;background:#fff;border-radius:12px;overflow:hidden}
 th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
 th{background:var(--lt)}
-.note{font-size:14px;color:var(--mut)}
+.note{font-size:16px;color:var(--mut)}
 footer{background:var(--ink);color:#d8e4dc;margin-top:40px;padding:28px 0 40px;font-size:15px}
 footer a{color:#fff}
 @media (max-width:560px){.row2{grid-template-columns:1fr}.req{grid-template-columns:1fr}}
@@ -99,14 +111,14 @@ footer a{color:#fff}
   <h1>Club Leader<br>Season Kit</h1>
   <p class="hook">Your club leaders already bring alumni together. This kit is the support that keeps them, and their guests, coming back.</p>
   <div class="cta">
-    <a class="btn" href="#box">Try the event-in-a-box</a>
+    <a class="btn" href="#box">Try the event checklist</a>
     <a class="btn ghost" href="#ninety">See my first 90 days</a>
   </div>
   <div class="who">M Coburn · (773) 807-9223 · <a href="mailto:malik.coburn123@gmail.com" style="color:#fff">malik.coburn123@gmail.com</a></div>
 </div></div>
 
 <nav class="toc"><div class="wrap">
-  <a href="#working">What's working</a><a href="#box">Event-in-a-box</a><a href="#calendar">Season calendar</a><a href="#pulse">Club pulse</a><a href="#ninety">First 90 days</a>
+  <a href="#working">What's working</a><a href="#box">Event in a box</a><a href="#calendar">Season calendar</a><a href="#pulse">Club pulse</a><a href="#ninety">First 90 days</a>
 </div></nav>
 
 <main class="wrap">
@@ -116,9 +128,9 @@ footer a{color:#fff}
   <h2>What's already working</h2>
   <p>I started with UChicago Alumni &amp; Friends' public pages: the alumni clubs list, the volunteering paths, and the volunteer-led event submission form. I'd keep every one of these.</p>
   <div class="grid">
-    <div class="card keep"><h3>A named person for every club</h3>Each club on the list has a staff liaison with a real email address. Leaders know who to call.</div>
+    <div class="card keep"><h3>A named person for every club</h3>Every club on the list has a staff liaison and an email address beside the name. Leaders know who to call.</div>
     <div class="card keep"><h3>Clear rules for events</h3>Events should promote networking and inclusion, speak to a segment's interests, and connect alumni back to the University. No outside fundraising, no business promotion.</div>
-    <div class="card keep"><h3>A form that asks the right things</h3>The event form asks for fees, deadlines, transit and accessibility before anything goes live. Most programs find those out the night of.</div>
+    <div class="card keep"><h3>A form that asks the right things</h3>The event form asks for fees, deadlines, transit and accessibility before anything goes live, so the details get settled before the invite goes out.</div>
     <div class="card keep"><h3>A door for "I'm not sure"</h3>Five volunteer paths, plus an interest form so a staff member reaches out to people who want to help but haven't picked a lane.</div>
   </div>
   <div class="grid" style="margin-top:12px">
@@ -130,15 +142,16 @@ footer a{color:#fff}
   <div class="bars" id="bars" role="img" aria-label="Clubs per staff liaison: 16, 16, 9 and 7"></div>
   <ul class="take">
     <li><b>Liaison time is the scarce thing.</b> Two liaisons carry 16 clubs each, so anything I build has to save their time, not add to it.</li>
-    <li><b>Leaders do the hosting.</b> Staff can't be at 48 cities' events, so the leader's first event has to go right without us in the room.</li>
+    <li><b>Leaders do the hosting.</b> Staff can't be at every club's events, so a leader's first event has to go right without us in the room.</li>
     <li><b>Returning guests are the signal.</b> A club that sees the same faces twice is building a community. A club that only sees first-timers is running a series of parties.</li>
+    <li><b>I'm reading this from the outside.</b> One public list, no inside numbers. I don't know how the team splits the work beyond who's listed as liaison, and I'd want to before changing anything.</li>
   </ul>
   <div class="src">Sources: alumniandfriends.uchicago.edu, the alumni clubs, volunteering and event submission pages, read Dec 8, 2026. Counts are mine, from the public clubs list.</div>
 </section>
 
 <section id="box">
   <div class="sk">Add 1 · Make a leader's first event go right</div>
-  <h2>Event-in-a-Box</h2>
+  <h2>Event in a Box</h2>
   <div class="builds">Builds on the event submission form. Solid boxes come straight from the form. Dashed boxes are my two additions.</div>
   <p>A prep card a club leader works through before they hit Submit, so the liaison gets a clean request the first time. <b>Tick each one off.</b></p>
   <div class="prog"><i id="pbar"></i></div>
@@ -152,11 +165,11 @@ footer a{color:#fff}
   <h2>Season Calendar</h2>
   <div class="builds">A light rhythm between each liaison and their club leaders, so nobody hears from staff only when something's wrong.</div>
   <div class="cal">
-    <div class="m"><b>Jan</b>20-minute call with each club's leaders. Sketch the year: three or four events, one of them new.</div>
-    <div class="m"><b>Feb–Mar</b>Spring events go through Event-in-a-Box. Each club names one new volunteer to shadow a host.</div>
-    <div class="m"><b>Apr–May</b>Leaders' huddle by region on video: what worked, what drew a crowd, what flopped.</div>
-    <div class="m"><b>Jun–Aug</b>Welcome new graduates who've just moved to each city. A small first event beats a big one.</div>
-    <div class="m"><b>Sep–Oct</b>Fall kickoff. Liaisons attend one event per club in person where travel allows.</div>
+    <div class="m"><b>Jan</b>A 20 minute call with each club's leaders. Sketch the year: three or four events, one of them new.</div>
+    <div class="m"><b>Feb, Mar</b>Spring events go through Event in a Box. Each club names one new volunteer to shadow a host.</div>
+    <div class="m"><b>Apr, May</b>Leaders' huddle by region on video: what worked, what drew a crowd, what flopped.</div>
+    <div class="m"><b>Jun to Aug</b>Welcome new graduates who've just moved to each city. A small first event beats a big one.</div>
+    <div class="m"><b>Sep, Oct</b>Fall kickoff. Liaisons attend one event per club in person where travel allows.</div>
     <div class="m ex"><b>Nov</b>Recognition: thank every leader by name, with their own club's numbers and returning faces.</div>
     <div class="m ex"><b>Dec</b>One-page club plan with each leadership team, so the January call is quick.</div>
   </div>
@@ -165,7 +178,7 @@ footer a{color:#fff}
 <section id="pulse">
   <div class="sk">Add 3 · See all 48 clubs at once</div>
   <h2>Club Pulse</h2>
-  <div class="builds">Built from what the event form and registration already collect. No new data entry for leaders.</div>
+  <div class="builds">Mostly built from what the event form and registration already collect. Leaders add one line: who's learning to host next.</div>
   <p><b>Sample quarter</b> <span class="note">(illustrative numbers)</span></p>
   <table>
     <tr><th>Club</th><th>Events</th><th>Guests</th><th>First-timers</th><th>Came back</th><th>New leader in training</th></tr>
@@ -173,20 +186,20 @@ footer a{color:#fff}
     <tr><td>Club B</td><td>1</td><td>35</td><td>30</td><td>9%</td><td>No</td></tr>
     <tr><td>Club C</td><td>2</td><td>60</td><td>18</td><td>58%</td><td>Yes</td></tr>
   </table>
-  <p style="margin-top:14px">Club B isn't failing. It needs a second event that gives those 30 first-timers a reason to come back, and a second leader so the first one doesn't burn out. That's the conversation the pulse starts.</p>
-  <p class="note">I ran this same count at Green City Market. About 50 new volunteers joined each season, and about 30 of them kept coming back. I checked it every week on an hours dashboard I built.</p>
+  <p style="margin-top:14px">Club B isn't failing. It needs a second event that gives those 30 first-timers a reason to come back, and a second leader so the first one doesn't burn out.</p>
+  <p class="note">I ran this same count at Green City Market. About 50 new volunteers joined that season, and about 30 of them kept coming back all season. I checked it every week on an hours dashboard I built.</p>
 </section>
 
 <section id="ninety">
   <div class="sk">If I'm hired</div>
   <h2>My first 90 days</h2>
   <div class="grid">
-    <div class="card"><h3>Weeks 1–6</h3>Call every club leader in my portfolio before changing anything. Listen more than I talk.</div>
+    <div class="card"><h3>Weeks 1 to 6</h3>Call every club leader in my portfolio before changing anything. Listen more than I talk.</div>
     <div class="card"><h3>By day 45</h3>Attend events in person where I can, and ask leaders what they wish the University did differently.</div>
-    <div class="card"><h3>By day 60</h3>Pilot Event-in-a-Box with three clubs: one strong, one quiet, one brand new.</div>
+    <div class="card"><h3>By day 60</h3>Pilot Event in a Box with three clubs: one strong, one quiet, one brand new.</div>
     <div class="card"><h3>By day 90</h3>First Club Pulse to the team, and a short list of what leaders asked me to drop.</div>
   </div>
-  <p style="margin-top:16px">I've done this kind of work before. I led a 400+ person volunteer community at Green City Market and set up a student volunteer program with UIC's business school that's still running. I also planned a class reunion for 25 where 45 to 50 walked in. I grew up on the South Side, and Hyde Park is home ground.</p>
+  <p style="margin-top:16px">I've done this kind of work before. I led Green City Market's 400+ person volunteer community and partnered with UIC's business school on a student volunteer program that's still running. I also planned a class reunion for 25 where 45 to 50 walked in. I grew up on the South Side, and Hyde Park is home ground.</p>
 </section>
 </main>
 
