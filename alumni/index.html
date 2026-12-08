@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Club Leader Season Kit · M Coburn</title>
+<title>Club Leader Season Kit: a 4-step tour · M Coburn</title>
 <meta name="author" content="M Coburn">
-<meta name="description" content="A work sample for regional alumni engagement: the support behind volunteer club leaders.">
+<meta name="description" content="A 4-step work sample for regional alumni engagement: the support behind volunteer club leaders, with what to expect and what it gets you at each step.">
 <meta property="og:title" content="Club Leader Season Kit">
-<meta property="og:description" content="Your club leaders already bring alumni together. This kit is the support that keeps them coming back.">
+<meta property="og:description" content="Your club leaders already bring alumni together. This kit is the support that keeps them coming back. Four clicks.">
 <meta name="theme-color" content="#800000">
 <meta name="color-scheme" content="light">
 <meta property="og:type" content="website">
@@ -19,220 +19,410 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <!-- Asset provenance (Dec 8, 2026): Recraft MCP was not reachable in this session, so assets were derived by hand from this page's own leaf mark.
-     favicon.svg: 64x64, #800000 rounded square, three white leaves at .95/.65/.4 opacity (same shape as .leaf i). apple-touch-icon.png: favicon.svg at 180px.
-     og.png: 1200x630 render of the splash (Lora 700 title, Source Sans 3 kicker, #800000), no logos or third-party marks. -->
+     favicon.svg: 64x64, #800000 rounded square, three white leaves at .95/.65/.4 opacity. apple-touch-icon.png: favicon.svg at 180px.
+     og.png: 1200x630 render of the splash (Lora 700 title, Source Sans 3), no logos or third-party marks. -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,700;1,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,600;0,700;1,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1" integrity="sha384-jb8JQMbMoBUzgWatfe6COACi2ljcDdZQ2OxczGA3bGNeWe+6DChMTBJemed7ZnvJ" crossorigin="anonymous"></script>
 <style>
-:root{--g:#800000;--g2:#a33a3a;--ink:#1f1416;--mut:#635656;--line:#e6d6d6;--lt:#f7ecec;--bg:#faf7f6;--amb:#8a5a00;--ambl:#fbefd9}
+:root{
+  --m:#800000;      /* maroon: primary */
+  --m2:#a33a3a;     /* lighter maroon: secondary accents */
+  --ml:#f7ecec;     /* maroon tint: quiet panels */
+  --ink:#1f1416;    /* body text */
+  --mut:#5f5253;    /* secondary text */
+  --line:#e6d6d6;   /* rules, borders */
+  --bg:#faf7f6;     /* page */
+  --ok-bg:#e3f1e7;--ok:#1d5e34;   /* status: healthy */
+  --wa-bg:#fbeed6;--wa:#7a4b00;   /* status: watch */
+  --no-bg:#f7dedd;--no:#8a1c1c;   /* status: needs a call */
+}
 *{box-sizing:border-box}
 html,body{margin:0}
-body{font-family:"Source Sans 3",system-ui,sans-serif;color:var(--ink);background:var(--bg);font-size:18px;line-height:1.45;padding-bottom:env(safe-area-inset-bottom)}
-.wrap{max-width:760px;margin:0 auto;padding:0 18px}
-.splash{background:var(--g);color:#fff;min-height:92vh;display:flex;align-items:center}
+body{font-family:"Source Sans 3",system-ui,sans-serif;color:var(--ink);background:var(--bg);font-size:18px;line-height:1.5;padding-bottom:env(safe-area-inset-bottom)}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+a{color:var(--m)}
+:focus-visible{outline:3px solid var(--m2);outline-offset:3px}
+h1,h2,h3{font-family:Lora,Georgia,serif;line-height:1.12}
+button{font:inherit}
+
+/* Splash */
+.splash{background:var(--m);color:#fff;min-height:88vh;display:flex;align-items:center}
 .splash .wrap{padding-top:48px;padding-bottom:48px}
-.kick{font-size:13px;letter-spacing:.09em;text-transform:uppercase;font-weight:700;opacity:.8}
-h1{font-family:Lora,Georgia,serif;font-size:clamp(36px,8vw,58px);line-height:1.02;margin:10px 0 12px}
-.hook{font-family:Lora,Georgia,serif;font-style:italic;font-size:clamp(19px,3.4vw,24px);margin:0 0 26px;max-width:30ch}
-.leaf{display:flex;gap:6px;margin-bottom:6px}.leaf i{width:14px;height:22px;border-radius:14px 0;background:#fff;opacity:.9;display:block}.leaf i:nth-child(2){opacity:.6}.leaf i:nth-child(3){opacity:.35}
-.cta{display:flex;flex-wrap:wrap;gap:10px}
-.btn{font:inherit;font-weight:700;border:0;border-radius:12px;padding:12px 18px;background:#fff;color:var(--g);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
-.btn.ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.6)}
-.btn.g{background:var(--g);color:#fff}.btn.gl{background:var(--lt);color:var(--g)}
-.btn.sm{padding:8px 12px;font-size:15px}
-.who{margin-top:28px;font-size:15px;opacity:.85}
-nav.toc{position:sticky;top:0;background:rgba(250,247,246,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);z-index:5}
-nav.toc .wrap{display:flex;gap:16px;overflow-x:auto;padding-top:10px;padding-bottom:10px;font-size:15px;font-weight:700;white-space:nowrap}
-nav.toc a{color:var(--g);text-decoration:none}
-section{padding:40px 0 10px}
-h2{font-family:Lora,Georgia,serif;color:var(--g);font-size:28px;line-height:1.15;margin:4px 0 10px}
-.sk{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);font-weight:700}
-.builds{font-size:15px;color:var(--g);font-weight:700;background:var(--lt);border-radius:10px;padding:8px 12px;margin:8px 0 12px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
-.card{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:14px 16px}
-.card h3{margin:0 0 4px;font-size:18px}
-.card.keep{background:var(--lt);border-color:var(--lt)}
-.stat b{display:block;font-family:Lora,Georgia,serif;font-size:34px;color:var(--g);line-height:1}
-.stat span{font-size:16px;color:var(--mut)}
-.src{font-size:14px;color:var(--mut);margin-top:10px}
-.chart{display:flex;align-items:flex-end;gap:6px;height:200px;margin:14px 0 4px;padding:0 2px}
-.chart div{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;font-size:13px;color:var(--mut)}
-.chart div i{display:block;width:100%;background:var(--g);border-radius:6px 6px 0 0;transition:height .6s}
-.chart div b{color:var(--ink);font-size:13px;margin-bottom:3px}
-.chart div span{margin-top:4px}
-ul.take{padding-left:20px}ul.take li{margin:6px 0}
-.board-tools{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
-.chip{font:inherit;font-size:14px;font-weight:700;border:1.5px solid var(--line);background:#fff;border-radius:20px;padding:6px 12px;cursor:pointer;color:var(--ink)}
-.chip.on{background:var(--g);border-color:var(--g);color:#fff}
-.req{background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;margin:8px 0;display:grid;grid-template-columns:1fr auto;gap:4px 10px;align-items:center}
-.req .s{font-weight:700}.req .m{font-size:14px;color:var(--mut)}
-.tag{font-size:13px;font-weight:700;padding:4px 10px;border-radius:14px;cursor:pointer;border:0;font-family:inherit;white-space:nowrap}
-.t-new{background:var(--ambl);color:var(--amb)}.t-routed{background:#e8eefc;color:#2a4a9a}.t-ready{background:var(--lt);color:var(--g)}.t-done{background:#eee;color:#555}
-form.add{background:#fff;border:1.5px dashed var(--g2);border-radius:12px;padding:12px 14px;margin:12px 0;display:grid;gap:8px}
-form.add label{font-size:14px;font-weight:700}
-form.add input,form.add select{font:inherit;font-size:16px;padding:8px 10px;border:1.5px solid var(--line);border-radius:8px;width:100%}
-.row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.cal{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}
-.cal .m{background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;font-size:16px}
-.cal .m b{color:var(--g);display:block;font-size:16px}
-.cal .m.ex{background:var(--lt);border-color:var(--lt)}
-.cal .m em{font-size:13px;color:var(--mut);font-style:normal}
-table{border-collapse:collapse;width:100%;font-size:15px;background:#fff;border-radius:12px;overflow:hidden}
-th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
-th{background:var(--lt)}
-.note{font-size:16px;color:var(--mut)}
-footer{background:var(--ink);color:#ecdcdc;margin-top:40px;padding:28px 0 40px;font-size:15px}
-footer a{color:#fff}
-@media (max-width:560px){.row2{grid-template-columns:1fr}.req{grid-template-columns:1fr}}
-@media (prefers-reduced-motion:reduce){.chart div i{transition:none}}
-</style>
-<style>
-.check{background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:10px 14px;margin:8px 0;display:flex;gap:12px;align-items:flex-start;cursor:pointer}
-.check input{width:22px;height:22px;margin-top:2px;accent-color:var(--g);flex:none}
-.check .from{font-size:13px;font-weight:700;color:var(--mut);text-transform:uppercase;letter-spacing:.05em}
-.check.mine{border-style:dashed;border-color:var(--g2)}
-.check.done{background:var(--lt);border-color:var(--lt)}
-.prog{height:12px;background:var(--line);border-radius:10px;overflow:hidden;margin:10px 0 4px}
-.prog i{display:block;height:100%;width:0;background:var(--g);transition:width .3s}
-.ready{font-weight:700;color:var(--g)}
-.bars{display:grid;gap:8px;margin:12px 0}
-.bar{display:grid;grid-template-columns:150px 1fr 40px;gap:10px;align-items:center;font-size:15px}
-.bar i{display:block;height:18px;background:var(--g);border-radius:6px}
+.leaf{display:flex;gap:6px;margin-bottom:18px}.leaf i{width:14px;height:22px;border-radius:14px 0;background:#fff;display:block}
+.leaf i:nth-child(1){opacity:.95}.leaf i:nth-child(2){opacity:.65}.leaf i:nth-child(3){opacity:.4}
+.for{font-size:17px;margin:0;opacity:.9}
+.splash h1{font-size:clamp(40px,9vw,64px);margin:10px 0 14px}
+.hook{font-family:Lora,Georgia,serif;font-style:italic;font-size:clamp(20px,3.6vw,25px);margin:0 0 26px;max-width:28ch}
+.promise{list-style:none;padding:0;margin:0 0 28px;display:grid;gap:6px;font-size:18px}
+.promise li{display:flex;gap:10px;align-items:baseline}
+.promise b{font-family:Lora,Georgia,serif;font-size:20px;min-width:1.2em}
+.btn{border:0;border-radius:12px;padding:14px 22px;font-weight:700;font-size:18px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.btn.light{background:#fff;color:var(--m)}
+.btn.main{background:var(--m);color:#fff}
+.btn.quiet{background:transparent;color:var(--m);border:2px solid var(--line)}
+.contact{margin-top:28px;font-size:16px;opacity:.9;line-height:1.6}
+.contact a{color:#fff}
+
+/* Stepper */
+.stepper{position:sticky;top:0;z-index:5;background:rgba(250,247,246,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.stepper .wrap{display:flex;gap:6px;padding-top:10px;padding-bottom:10px}
+.dot{flex:1;border:0;background:none;padding:0;cursor:pointer;text-align:left;color:var(--mut);font-size:15px;font-weight:600;min-width:0}
+.dot i{display:block;height:6px;border-radius:6px;background:var(--line);margin-bottom:6px}
+.dot[aria-current="step"]{color:var(--m)}
+.dot[aria-current="step"] i,.dot.done i{background:var(--m)}
+.dot .lbl{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* Steps */
+.step{padding:34px 0 20px}
+.step[hidden]{display:none}
+.count{font-family:Lora,Georgia,serif;color:var(--m);font-size:20px;margin:0}
+.step h2{font-size:clamp(30px,6vw,40px);margin:4px 0 16px;color:var(--ink)}
+.step h2:focus{outline:none}
+.expect,.result{border-radius:14px;padding:14px 18px;margin:0 0 20px}
+.expect{background:#fff;border:1.5px solid var(--line)}
+.expect p,.result p{margin:0}
+.expect strong,.result strong{display:block;font-size:16px;color:var(--m);margin-bottom:2px}
+.result{background:var(--ml);margin-top:24px}
+.result ul{margin:6px 0 0;padding-left:20px}
+.result li{margin:4px 0}
+.nav{display:flex;gap:10px;justify-content:space-between;align-items:center;margin:26px 0 10px;flex-wrap:wrap}
+.src{font-size:15px;color:var(--mut);margin-top:14px}
+
+/* Step 1 */
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 18px}
+.fact{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:14px}
+.fact b{display:block;font-family:Lora,Georgia,serif;font-size:38px;color:var(--m);line-height:1}
+.fact span{font-size:16px;color:var(--mut)}
+.keep{margin:0 0 6px;padding-left:20px}.keep li{margin:8px 0}
+.bars{display:grid;gap:8px;margin:12px 0 4px}
+.bar{display:grid;grid-template-columns:110px 1fr 32px;gap:10px;align-items:center;font-size:16px}
+.bar i{display:block;height:18px;background:var(--m);border-radius:6px}
 .bar b{text-align:right}
+
+/* Step 2 */
+.prog{height:12px;background:var(--line);border-radius:10px;overflow:hidden;margin:4px 0 6px}
+.prog i{display:block;height:100%;width:0;background:var(--m);transition:width .25s}
+#pmsg{font-size:16px;color:var(--mut);margin:0 0 10px}
+#pmsg.ready{color:var(--ok);font-weight:700}
+.check{background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:11px 14px;margin:8px 0;display:flex;gap:12px;align-items:flex-start;cursor:pointer}
+.check input{width:22px;height:22px;margin-top:3px;accent-color:var(--m);flex:none}
+.check small{display:block;font-size:15px;color:var(--mut)}
+.check.mine{border-style:dashed;border-color:var(--m2)}
+.check.on{background:var(--ml);border-color:var(--ml)}
+
+/* Step 3: dashboard */
+.dash-top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin:0 0 12px}
+.sample{font-size:15px;color:var(--mut)}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button{border:1.5px solid var(--line);background:#fff;border-radius:20px;padding:6px 12px;font-size:15px;font-weight:700;color:var(--ink);cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--m);border-color:var(--m);color:#fff}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:12px}
+.kpi{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px}
+.kpi b{display:block;font-family:Lora,Georgia,serif;font-size:30px;color:var(--ink);line-height:1.1}
+.kpi span{font-size:15px;color:var(--mut)}
+.panel{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:12px}
+.panel h3{font-size:19px;margin:0 0 8px}
+.chartbox{position:relative;height:300px}
+.tablewrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th,td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+th button{background:none;border:0;padding:0;font-weight:700;color:var(--mut);cursor:pointer;font-size:15px}
+th button:hover{color:var(--ink)}
+td.num,th.num{text-align:right}
+.pill{display:inline-block;padding:2px 10px;border-radius:12px;font-size:14px;font-weight:700}
+.p-ok{background:var(--ok-bg);color:var(--ok)}.p-wa{background:var(--wa-bg);color:var(--wa)}.p-no{background:var(--no-bg);color:var(--no)}
+.read{margin:4px 0 0}
+
+/* Step 4 */
+.plan{display:grid;gap:10px;margin:0 0 18px}
+.plan div{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:12px 16px}
+.plan h3{font-size:19px;margin:0 0 2px;color:var(--m)}
+.year{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:8px 0 18px}
+.year div{background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;font-size:16px}
+.year b{display:block;color:var(--m)}
+.proof{margin:0 0 18px}
+.ask{background:var(--m);color:#fff;border-radius:16px;padding:20px}
+.ask h3{margin:0 0 6px;font-size:24px}
+.ask p{margin:0 0 14px}
+.ask .btn{margin:4px 8px 4px 0}
+
+footer{background:var(--ink);color:#ecdcdc;margin-top:40px;padding:26px 0 40px;font-size:16px}
+footer a{color:#fff}
+
+@media (max-width:620px){
+  .fact b{font-size:30px}
+  .kpis{grid-template-columns:1fr 1fr}
+  .dot{font-size:13px}
+  .bar{grid-template-columns:90px 1fr 28px}
+  .c-region,.c-events,.c-first{display:none}
+  th,td{padding:8px 6px}
+}
 @media (prefers-reduced-motion:reduce){.prog i{transition:none}}
 </style>
 </head>
 <body>
 
 <div class="splash"><div class="wrap">
-  <div class="leaf"><i></i><i></i><i></i></div>
-  <div class="kick">Work sample · Associate Director, Alumni and Volunteer Experience (Regional)</div>
+  <div class="leaf" aria-hidden="true"><i></i><i></i><i></i></div>
+  <p class="for">A work sample for UChicago's Associate Director, Alumni and Volunteer Experience (Regional)</p>
   <h1>Club Leader<br>Season Kit</h1>
-  <p class="hook">Your club leaders already bring alumni together. This kit is the support that keeps them, and their guests, coming back.</p>
-  <div class="cta">
-    <a class="btn" href="#box">Try the event checklist</a>
-    <a class="btn ghost" href="#ninety">See my first 90 days</a>
-  </div>
-  <div class="who">M Coburn · (773) 807-9223 · <a href="mailto:malik.coburn123@gmail.com" style="color:#fff">malik.coburn123@gmail.com</a></div>
+  <p class="hook">Your club leaders already bring alumni together. This is the support that keeps them, and their guests, coming back.</p>
+  <ol class="promise">
+    <li><b>1</b>See your setup from the outside</li>
+    <li><b>2</b>Try the event checklist a leader would use</li>
+    <li><b>3</b>Read a sample club dashboard</li>
+    <li><b>4</b>See my first 90 days</li>
+  </ol>
+  <button class="btn light" id="start" type="button">Start the 4-step tour</button>
+  <p class="contact">About 3 minutes. Every step tells you what you'll see and what it gets you.<br>M Coburn, (773) 807-9223, <a href="mailto:malik.coburn123@gmail.com">malik.coburn123@gmail.com</a></p>
 </div></div>
 
-<nav class="toc"><div class="wrap">
-  <a href="#working">What's working</a><a href="#box">Event in a box</a><a href="#calendar">Season calendar</a><a href="#pulse">Club pulse</a><a href="#ninety">First 90 days</a>
-</div></nav>
+<nav class="stepper" aria-label="Tour steps"><div class="wrap" id="dots"></div></nav>
 
-<main class="wrap">
+<main class="wrap" id="tour">
 
-<section id="working">
-  <div class="sk">Start with respect</div>
-  <h2>What's already working</h2>
-  <p>I started with UChicago Alumni &amp; Friends' public pages: the alumni clubs list, the volunteering paths, and the volunteer-led event submission form. I'd keep every one of these.</p>
-  <div class="grid">
-    <div class="card keep"><h3>A named person for every club</h3>Every club on the list has a staff liaison and an email address beside the name. Leaders know who to call.</div>
-    <div class="card keep"><h3>Clear rules for events</h3>Events should promote networking and inclusion, speak to a segment's interests, and connect alumni back to the University. No outside fundraising, no business promotion.</div>
-    <div class="card keep"><h3>A form that asks the right things</h3>The event form asks for fees, deadlines, transit and accessibility before anything goes live, so the details get settled before the invite goes out.</div>
-    <div class="card keep"><h3>A door for "I'm not sure"</h3>Five volunteer paths, plus an interest form so a staff member reaches out to people who want to help but haven't picked a lane.</div>
+<!-- STEP 1 -->
+<section class="step" id="step-1" data-label="Your setup" hidden>
+  <p class="count">Step 1 of 4</p>
+  <h2 tabindex="-1">Your setup, from the outside</h2>
+  <div class="expect"><strong>What you'll see</strong><p>What's already working on UChicago Alumni &amp; Friends' public pages, and the one number that shapes everything else.</p></div>
+
+  <div class="facts">
+    <div class="fact"><b>48</b><span>regional alumni clubs</span></div>
+    <div class="fact"><b>16</b><span>outside the United States</span></div>
+    <div class="fact"><b>4</b><span>staff liaisons for all 48</span></div>
   </div>
-  <div class="grid" style="margin-top:12px">
-    <div class="card stat"><b>48</b><span>regional alumni clubs on the clubs page</span></div>
-    <div class="card stat"><b>16</b><span>of them outside the United States</span></div>
-    <div class="card stat"><b>4</b><span>staff liaisons across all 48</span></div>
-  </div>
-  <p style="margin-top:16px"><b>Clubs per staff liaison</b></p>
+  <p style="margin:0 0 4px"><b>Clubs per staff liaison</b></p>
   <div class="bars" id="bars" role="img" aria-label="Clubs per staff liaison: 16, 16, 9 and 7"></div>
-  <ul class="take">
-    <li><b>Liaison time is the scarce thing.</b> Two liaisons carry 16 clubs each, so anything I build has to save their time, not add to it.</li>
-    <li><b>Leaders do the hosting.</b> Staff can't be at every club's events, so a leader's first event has to go right without us in the room.</li>
-    <li><b>Returning guests are the signal.</b> A club that sees the same faces twice is building a community. A club that only sees first-timers is running a series of parties.</li>
-    <li><b>I'm reading this from the outside.</b> One public list, no inside numbers. I don't know how the team splits the work beyond who's listed as liaison, and I'd want to before changing anything.</li>
+
+  <p style="margin:18px 0 6px"><b>What I'd keep, all of it:</b></p>
+  <ul class="keep">
+    <li><b>A named person for every club.</b> Each club lists a staff liaison with an email address, so leaders know who to call.</li>
+    <li><b>Clear event rules.</b> Events build networking and inclusion and tie alumni back to the University. No outside fundraising, no business promotion.</li>
+    <li><b>A form that asks the right questions.</b> Fees, deadlines, transit and accessibility get settled before the invite goes out.</li>
+    <li><b>A door for "I'm not sure."</b> Five ways to volunteer, plus an interest form so staff can reach out to people who haven't picked one.</li>
   </ul>
-  <div class="src">Sources: alumniandfriends.uchicago.edu, the alumni clubs, volunteering and event submission pages, read Dec 8, 2026. Counts are mine, from the public clubs list.</div>
+
+  <div class="result"><strong>What it gets you</strong>
+    <ul>
+      <li>Someone who starts from what you've built, not a blank page.</li>
+      <li>One clear rule for everything after this: two liaisons carry 16 clubs each, so new support has to save their time, not add to it.</li>
+    </ul>
+    <p style="margin-top:8px">I'm reading this from the outside, from one public list with no inside numbers. I'd ask how the team splits the work before changing anything.</p>
+  </div>
+  <p class="src">Sources: alumniandfriends.uchicago.edu alumni clubs, volunteering and event submission pages, read Dec 8, 2026. Counts are mine, from the public clubs list.</p>
+  <div class="nav"><span></span><button class="btn main next" type="button">Next: try the event checklist</button></div>
 </section>
 
-<section id="box">
-  <div class="sk">Add 1 · Make a leader's first event go right</div>
-  <h2>Event in a Box</h2>
-  <div class="builds">Builds on the event submission form. Solid boxes come straight from the form. Dashed boxes are my two additions.</div>
-  <p>A prep card a club leader works through before they hit Submit, so the liaison gets a clean request the first time. <b>Tick each one off.</b></p>
-  <div class="prog"><i id="pbar"></i></div>
-  <div id="pmsg" class="note">0 of 10 ready</div>
+<!-- STEP 2 -->
+<section class="step" id="step-2" data-label="Event checklist" hidden>
+  <p class="count">Step 2 of 4</p>
+  <h2 tabindex="-1">Try the event checklist</h2>
+  <div class="expect"><strong>What you'll see</strong><p>The 10 things a club leader gets ready before they submit your event form. Tick them off the way a new leader would. Solid boxes come straight from your form. The two dashed ones are mine.</p></div>
+
+  <div class="prog" aria-hidden="true"><i id="pbar"></i></div>
+  <p id="pmsg" aria-live="polite">0 of 10 ready</p>
   <div id="checks"></div>
-  <div class="note">Nothing here is saved or sent anywhere. It's a demo.</div>
-</section>
+  <p class="src">Nothing here is saved or sent anywhere. It's a demo.</p>
 
-<section id="calendar">
-  <div class="sk">Add 2 · Keep leaders close all year</div>
-  <h2>Season Calendar</h2>
-  <div class="builds">A light rhythm between each liaison and their club leaders, so nobody hears from staff only when something's wrong.</div>
-  <div class="cal">
-    <div class="m"><b>Jan</b>A 20 minute call with each club's leaders. Sketch the year: three or four events, one of them new.</div>
-    <div class="m"><b>Feb, Mar</b>Spring events go through Event in a Box. Each club names one new volunteer to shadow a host.</div>
-    <div class="m"><b>Apr, May</b>Leaders' huddle by region on video: what worked, what drew a crowd, what flopped.</div>
-    <div class="m"><b>Jun to Aug</b>Welcome new graduates who've just moved to each city. A small first event beats a big one.</div>
-    <div class="m"><b>Sep, Oct</b>Fall kickoff. Liaisons attend one event per club in person where travel allows.</div>
-    <div class="m ex"><b>Nov</b>Recognition: thank every leader by name, with their own club's numbers and returning faces.</div>
-    <div class="m ex"><b>Dec</b>One-page club plan with each leadership team, so the January call is quick.</div>
+  <div class="result"><strong>What it gets you</strong>
+    <ul>
+      <li>Event requests that arrive complete the first time, so liaisons stop chasing details by email.</li>
+      <li>A first event that goes right without staff in the room.</li>
+      <li>Headcounts and first-timer counts back within a week, which is the data Step 3 runs on.</li>
+    </ul>
   </div>
+  <div class="nav"><button class="btn quiet back" type="button">Back</button><button class="btn main next" type="button">Next: read the club dashboard</button></div>
 </section>
 
-<section id="pulse">
-  <div class="sk">Add 3 · See all 48 clubs at once</div>
-  <h2>Club Pulse</h2>
-  <div class="builds">Mostly built from what the event form and registration already collect. Leaders add one line: who's learning to host next.</div>
-  <p><b>Sample quarter</b> <span class="note">(illustrative numbers)</span></p>
-  <table>
-    <tr><th>Club</th><th>Events</th><th>Guests</th><th>First-timers</th><th>Came back</th><th>New leader in training</th></tr>
-    <tr><td>Club A</td><td>3</td><td>140</td><td>52</td><td>41%</td><td>Yes</td></tr>
-    <tr><td>Club B</td><td>1</td><td>35</td><td>30</td><td>9%</td><td>No</td></tr>
-    <tr><td>Club C</td><td>2</td><td>60</td><td>18</td><td>58%</td><td>Yes</td></tr>
-  </table>
-  <p style="margin-top:14px">Club B isn't failing. It needs a second event that gives those 30 first-timers a reason to come back, and a second leader so the first one doesn't burn out.</p>
-  <p class="note">I ran this same count at Green City Market. About 50 new volunteers joined that season, and about 30 of them kept coming back all season. I checked it every week on an hours dashboard I built.</p>
-</section>
+<!-- STEP 3 -->
+<section class="step" id="step-3" data-label="Club dashboard" hidden>
+  <p class="count">Step 3 of 4</p>
+  <h2 tabindex="-1">Read a sample club dashboard</h2>
+  <div class="expect"><strong>What you'll see</strong><p>One quarter across 12 made-up clubs. Tap a region to filter, or tap a column to sort. Watch "came back": the share of guests who'd been to a club event before.</p></div>
 
-<section id="ninety">
-  <div class="sk">If I'm hired</div>
-  <h2>My first 90 days</h2>
-  <div class="grid">
-    <div class="card"><h3>Weeks 1 to 6</h3>Call every club leader in my portfolio before changing anything. Listen more than I talk.</div>
-    <div class="card"><h3>By day 45</h3>Attend events in person where I can, and ask leaders what they wish the University did differently.</div>
-    <div class="card"><h3>By day 60</h3>Pilot Event in a Box with three clubs: one strong, one quiet, one brand new.</div>
-    <div class="card"><h3>By day 90</h3>First Club Pulse to the team, and a short list of what leaders asked me to drop.</div>
+  <div class="dash-top">
+    <div class="seg" id="regions" role="group" aria-label="Filter by region"></div>
+    <span class="sample">Sample data, not UChicago's</span>
   </div>
-  <p style="margin-top:16px">I've done this kind of work before. I led Green City Market's 400+ person volunteer community and partnered with UIC's business school on a student volunteer program that's still running. I also planned a class reunion for 25 where 45 to 50 walked in. I grew up on the South Side, and Hyde Park is home ground.</p>
+  <div class="kpis">
+    <div class="kpi"><b id="k-events">0</b><span>events held</span></div>
+    <div class="kpi"><b id="k-guests">0</b><span>guests</span></div>
+    <div class="kpi"><b id="k-back">0%</b><span>came back</span></div>
+    <div class="kpi"><b id="k-lead">0 of 0</b><span>clubs training a new host</span></div>
+  </div>
+  <div class="panel">
+    <h3>Came back, by club</h3>
+    <div class="chartbox"><canvas id="chart" role="img" aria-label="Bar chart of the share of guests who came back, by club"></canvas></div>
+  </div>
+  <div class="panel">
+    <h3>Every club this quarter</h3>
+    <div class="tablewrap"><table id="table"></table></div>
+  </div>
+  <p class="read" id="readout"></p>
+
+  <div class="result"><strong>What it gets you</strong>
+    <ul>
+      <li>Quiet clubs show up early in the quarter, not at year-end.</li>
+      <li>Liaison time goes where it changes something. A club with lots of first-timers and few returns needs a second event, not a pep talk.</li>
+      <li>Thank-yous in November that carry each leader's own numbers.</li>
+    </ul>
+    <p style="margin-top:8px">I ran this same count at Green City Market. About 50 new volunteers joined that season, and about 30 kept coming back all season. I checked it every week on an hours dashboard I built.</p>
+  </div>
+  <div class="nav"><button class="btn quiet back" type="button">Back</button><button class="btn main next" type="button">Next: my first 90 days</button></div>
+</section>
+
+<!-- STEP 4 -->
+<section class="step" id="step-4" data-label="First 90 days" hidden>
+  <p class="count">Step 4 of 4</p>
+  <h2 tabindex="-1">My first 90 days</h2>
+  <div class="expect"><strong>What you'll see</strong><p>What I'd do if hired, when, and what you'd have in hand by day 90.</p></div>
+
+  <div class="plan">
+    <div><h3>Weeks 1 to 6</h3>Call every club leader in my portfolio before changing anything. Listen more than I talk.</div>
+    <div><h3>By day 45</h3>Go to events in person where I can, and ask leaders what they wish the University did differently.</div>
+    <div><h3>By day 60</h3>Pilot the event checklist with three clubs: one strong, one quiet, one brand new.</div>
+    <div><h3>By day 90</h3>First club dashboard to the team, plus a short list of what leaders asked me to drop.</div>
+  </div>
+
+  <p style="margin:0 0 4px"><b>After that, a light rhythm with each club all year:</b></p>
+  <div class="year">
+    <div><b>January</b>A 20 minute call to sketch the year</div>
+    <div><b>Spring</b>Events go through the checklist, and a new volunteer shadows a host</div>
+    <div><b>Summer</b>Welcome new grads who just moved to each city</div>
+    <div><b>Fall</b>Kickoff events, and liaisons visit where travel allows</div>
+    <div><b>November</b>Thank every leader by name, with their numbers</div>
+    <div><b>December</b>A one-page plan with each club</div>
+  </div>
+
+  <div class="result"><strong>What you'd have by day 90</strong>
+    <ul>
+      <li>A checklist tested by three real clubs, ready for the rest.</li>
+      <li>A first dashboard showing which clubs to visit next quarter.</li>
+      <li>A shorter to-do list for leaders, because they told us what to cut.</li>
+    </ul>
+  </div>
+
+  <p class="proof">Why I can do this: I led Green City Market's 400+ person volunteer community and partnered with UIC's business school on a student volunteer program that's still running. I also planned a class reunion for 25 where 45 to 50 walked in. I grew up on the South Side, and Hyde Park is home ground.</p>
+
+  <div class="ask">
+    <h3>Let's talk for 15 minutes</h3>
+    <p>I'll walk your team through any step and hear what I got wrong.</p>
+    <a class="btn light" href="mailto:malik.coburn123@gmail.com?subject=Club%20Leader%20Season%20Kit">Email M Coburn</a>
+    <a class="btn light" href="https://linkedin.com/in/m-coburn">LinkedIn</a>
+  </div>
+  <div class="nav"><button class="btn quiet back" type="button">Back</button><button class="btn quiet" type="button" id="restart">Start over</button></div>
 </section>
 </main>
 
 <footer><div class="wrap">
-  M Coburn · Chicago · (773) 807-9223 · <a href="mailto:malik.coburn123@gmail.com">malik.coburn123@gmail.com</a> · <a href="https://linkedin.com/in/m-coburn">linkedin.com/in/m-coburn</a><br>
-  <span style="opacity:.7">An independent work sample built from public UChicago Alumni &amp; Friends pages. Not affiliated with or endorsed by the University of Chicago.</span>
+  M Coburn, Chicago. (773) 807-9223. <a href="mailto:malik.coburn123@gmail.com">malik.coburn123@gmail.com</a>. <a href="https://linkedin.com/in/m-coburn">linkedin.com/in/m-coburn</a><br>
+  <span style="opacity:.75">An independent work sample built from public UChicago Alumni &amp; Friends pages. Not affiliated with or endorsed by the University of Chicago. Dashboard numbers are made up.</span>
 </div></footer>
 
 <script>
-const bars=[["Liaison 1 · international",16],["Liaison 2",16],["Liaison 3",9],["Liaison 4",7]];
-const bx=document.getElementById('bars');
-bars.forEach(([n,v])=>{const d=document.createElement('div');d.className='bar';d.innerHTML=`<span>${n}</span><div><i style="width:${v/16*100}%"></i></div><b>${v}</b>`;bx.appendChild(d)});
+/* ---------- tour ---------- */
+const steps=[...document.querySelectorAll('.step')];
+const dots=document.getElementById('dots');
+steps.forEach((s,i)=>{const b=document.createElement('button');b.className='dot';b.type='button';
+  b.innerHTML=`<i></i><span class="lbl">${i+1}. ${s.dataset.label}</span>`;b.onclick=()=>go(i);dots.appendChild(b)});
+let cur=-1;
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function go(i,push=true){
+  cur=i;steps.forEach((s,j)=>s.hidden=j!==i);
+  [...dots.children].forEach((d,j)=>{d.classList.toggle('done',j<i);if(j===i)d.setAttribute('aria-current','step');else d.removeAttribute('aria-current')});
+  if(push&&location.hash!=='#step-'+(i+1))history.pushState(null,'','#step-'+(i+1));
+  document.querySelector('.stepper').scrollIntoView({behavior:reduce?'auto':'smooth'});
+  setTimeout(()=>steps[i].querySelector('h2').focus({preventScroll:true}),50);
+  if(i===2)drawChart();
+}
+document.getElementById('start').onclick=()=>go(0);
+document.getElementById('restart').onclick=()=>go(0);
+document.querySelectorAll('.next').forEach(b=>b.onclick=()=>go(cur+1));
+document.querySelectorAll('.back').forEach(b=>b.onclick=()=>go(cur-1));
+function fromHash(){const m=location.hash.match(/step-([1-4])/);if(m)go(+m[1]-1,false);else{steps.forEach(s=>s.hidden=true);cur=-1;[...dots.children].forEach(d=>{d.classList.remove('done');d.removeAttribute('aria-current')})}}
+window.addEventListener('popstate',fromHash);
 
+/* ---------- step 1 ---------- */
+[["International",16],["Liaison 2",16],["Liaison 3",9],["Liaison 4",7]].forEach(([n,v])=>{const d=document.createElement('div');d.className='bar';
+  d.innerHTML=`<span>${n}</span><div><i style="width:${v/16*100}%"></i></div><b>${v}</b>`;document.getElementById('bars').appendChild(d)});
+
+/* ---------- step 2 ---------- */
 const ITEMS=[
- ["form","Title and a one-line summary a busy alum would stop for"],
- ["form","Who it's for, and how it connects them back to the University"],
- ["form","Date, start and end time, and the right time zone"],
- ["form","Venue and address, plus parking or transit and accessibility details"],
- ["form","Registration: UChicago builds the page, or you link your own"],
- ["form","Ticket types and prices (or 'complimentary'), capacity, and when registration closes"],
- ["form","A photo you own, 425 × 425 pixels, under 1 MB"],
- ["form","Rules check: no outside fundraising and no business promotion"],
- ["mine","A greeter named for first-timers, so nobody stands alone by the door"],
- ["mine","Within a week: headcount, first-timers and one photo back to your liaison"]
+ [0,"A title and one-line summary","Something a busy alum would stop for"],
+ [0,"Who it's for","And how it ties them back to the University"],
+ [0,"Date, time and time zone",""],
+ [0,"Venue and address","Plus parking or transit, and accessibility details"],
+ [0,"How people register","UChicago builds the page, or you link your own"],
+ [0,"Tickets","Prices or 'complimentary', capacity, and when registration closes"],
+ [0,"One photo you own","425 by 425 pixels, under 1 MB"],
+ [0,"The rules check","No outside fundraising, no business promotion"],
+ [1,"A greeter for first-timers","So nobody stands alone by the door"],
+ [1,"Numbers back within a week","Headcount, first-timers and one photo, sent to your liaison"]
 ];
 const box=document.getElementById('checks');
-function upd(){const n=box.querySelectorAll('input:checked').length;
- document.getElementById('pbar').style.width=(n/ITEMS.length*100)+'%';
- const m=document.getElementById('pmsg');m.textContent=n===ITEMS.length?'Ready to submit. Your liaison gets a clean request the first time.':`${n} of ${ITEMS.length} ready`;m.className=n===ITEMS.length?'ready':'note';}
-ITEMS.forEach(([k,t],i)=>{const l=document.createElement('label');l.className='check'+(k==='mine'?' mine':'');
- l.innerHTML=`<input type="checkbox" id="c${i}"><div><div class="from">${k==='mine'?'My addition':'From the form'}</div>${t}</div>`;
- l.querySelector('input').addEventListener('change',e=>{l.classList.toggle('done',e.target.checked);upd()});box.appendChild(l)});
+function upd(){const n=box.querySelectorAll('input:checked').length;document.getElementById('pbar').style.width=n*10+'%';
+  const m=document.getElementById('pmsg');m.textContent=n===10?'All 10 ready. Your liaison gets a complete request the first time.':`${n} of 10 ready`;m.className=n===10?'ready':''}
+ITEMS.forEach(([mine,t,sub],i)=>{const l=document.createElement('label');l.className='check'+(mine?' mine':'');
+  l.innerHTML=`<input type="checkbox"><div><b>${t}</b><small>${mine?'My addition. ':'From your form. '}${sub}</small></div>`;
+  l.querySelector('input').addEventListener('change',e=>{l.classList.toggle('on',e.target.checked);upd()});box.appendChild(l)});
 upd();
+
+/* ---------- step 3: sample dashboard (made-up numbers) ---------- */
+const CLUBS=[
+ {club:"Club A",region:"Midwest",events:3,guests:140,first:52,lead:true},
+ {club:"Club B",region:"Midwest",events:1,guests:35,first:30,lead:false},
+ {club:"Club C",region:"Midwest",events:2,guests:60,first:22,lead:true},
+ {club:"Club D",region:"East",events:4,guests:210,first:95,lead:true},
+ {club:"Club E",region:"East",events:2,guests:48,first:33,lead:false},
+ {club:"Club F",region:"East",events:1,guests:22,first:9,lead:true},
+ {club:"Club G",region:"West",events:3,guests:120,first:41,lead:true},
+ {club:"Club H",region:"West",events:1,guests:28,first:25,lead:false},
+ {club:"Club I",region:"West",events:2,guests:70,first:38,lead:false},
+ {club:"Club J",region:"International",events:2,guests:55,first:20,lead:true},
+ {club:"Club K",region:"International",events:1,guests:40,first:34,lead:false},
+ {club:"Club L",region:"International",events:0,guests:0,first:0,lead:false}
+].map(c=>({...c,back:c.guests?Math.round((c.guests-c.first)/c.guests*100):0}));
+function status(c){
+  if(c.events===0||c.back<25)return["Needs a call","p-no"];
+  if(c.back>=50&&c.lead)return["Healthy","p-ok"];
+  return["Watch","p-wa"];
+}
+let region="All",sortKey="back",sortDir=-1,chart=null;
+const seg=document.getElementById('regions');
+["All","Midwest","East","West","International"].forEach(r=>{const b=document.createElement('button');b.type='button';b.textContent=r;b.setAttribute('aria-pressed',r===region);
+  b.onclick=()=>{region=r;[...seg.children].forEach(x=>x.setAttribute('aria-pressed',x.textContent===r));render()};seg.appendChild(b)});
+function rows(){return CLUBS.filter(c=>region==="All"||c.region===region)}
+const COLS=[["club","Club",0],["region","Region",0],["events","Events",1],["guests","Guests",1],["first","First-timers",1],["back","Came back",1],["status","Status",0]];
+function render(){
+  const r=rows();const g=r.reduce((a,c)=>a+c.guests,0),f=r.reduce((a,c)=>a+c.first,0);
+  document.getElementById('k-events').textContent=r.reduce((a,c)=>a+c.events,0);
+  document.getElementById('k-guests').textContent=g.toLocaleString();
+  document.getElementById('k-back').textContent=(g?Math.round((g-f)/g*100):0)+'%';
+  document.getElementById('k-lead').textContent=`${r.filter(c=>c.lead).length} of ${r.length}`;
+  const val=(c,k)=>k==='status'?status(c)[0]:c[k];
+  const s=[...r].sort((a,b)=>{const av=val(a,sortKey),bv=val(b,sortKey);return(av<bv?-1:av>bv?1:0)*sortDir});
+  const t=document.getElementById('table');
+  t.innerHTML='<thead><tr>'+COLS.map(([k,l,n])=>`<th class="c-${k} ${n?'num':''}" aria-sort="${sortKey===k?(sortDir>0?'ascending':'descending'):'none'}"><button type="button" data-k="${k}">${l}${sortKey===k?(sortDir>0?' ▲':' ▼'):''}</button></th>`).join('')+'</tr></thead><tbody>'+
+   s.map(c=>{const[st,cl]=status(c);return`<tr><td class="c-club">${c.club}</td><td class="c-region">${c.region}</td><td class="c-events num">${c.events}</td><td class="c-guests num">${c.guests}</td><td class="c-first num">${c.first}</td><td class="c-back num">${c.events?c.back+'%':'none yet'}</td><td class="c-status"><span class="pill ${cl}">${st}</span></td></tr>`}).join('')+'</tbody>';
+  t.querySelectorAll('th button').forEach(b=>b.onclick=()=>{const k=b.dataset.k;if(sortKey===k)sortDir*=-1;else{sortKey=k;sortDir=-1}render()});
+  const needs=r.filter(c=>status(c)[1]==='p-no').map(c=>c.club);
+  document.getElementById('readout').innerHTML=needs.length?`<b>How I'd read it:</b> ${needs.join(', ')} ${needs.length>1?'need':'needs'} a call this month. Lots of first-timers and few returns means a club needs a reason to come back, and usually a second host so the first leader doesn't burn out.`:`<b>How I'd read it:</b> no club here needs a rescue call this month. Spend the time on recognition instead.`;
+  drawChart();
+}
+function drawChart(){
+  if(!window.Chart||cur!==2)return;
+  const r=rows().filter(c=>c.events>0).sort((a,b)=>b.back-a.back);
+  const data={labels:r.map(c=>c.club),datasets:[{data:r.map(c=>c.back),backgroundColor:r.map(c=>c.back<25?'#c97a7a':'#800000'),borderRadius:5}]};
+  if(chart){chart.data=data;chart.update('none');return}
+  chart=new Chart(document.getElementById('chart'),{type:'bar',data,options:{indexAxis:'y',responsive:true,maintainAspectRatio:false,animation:false,
+    plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>`${c.parsed.x}% of guests came back`}}},
+    scales:{x:{min:0,max:100,ticks:{callback:v=>v+'%',font:{size:14}},grid:{color:'#efe4e4'}},y:{ticks:{font:{size:14}},grid:{display:false}}}}});
+}
+render();
+fromHash();
 </script>
 </body>
 </html>
