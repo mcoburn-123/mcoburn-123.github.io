@@ -49,6 +49,7 @@ button{font:inherit}
 
 /* Splash */
 .splash{background:var(--m);color:#fff;min-height:88vh;display:flex;align-items:center}
+.splash[hidden]{display:none}
 .splash .wrap{padding-top:48px;padding-bottom:48px}
 .leaf{display:flex;gap:6px;margin-bottom:18px}.leaf i{width:14px;height:22px;border-radius:14px 0;background:#fff;display:block}
 .leaf i:nth-child(1){opacity:.95}.leaf i:nth-child(2){opacity:.65}.leaf i:nth-child(3){opacity:.4}
@@ -67,7 +68,14 @@ button{font:inherit}
 
 /* Stepper */
 .stepper{position:sticky;top:0;z-index:5;background:rgba(250,247,246,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
-.stepper .wrap{display:flex;gap:6px;padding-top:10px;padding-bottom:10px}
+.stepper .wrap{display:flex;gap:12px;align-items:center;padding-top:10px;padding-bottom:10px}
+#dots{display:flex;gap:6px;flex:1;min-width:0}
+.snav{display:flex;gap:6px;flex:none}
+.snav button{border-radius:10px;padding:8px 14px;font-size:16px;font-weight:700;cursor:pointer}
+#sBack{background:transparent;border:2px solid var(--line);color:var(--m)}
+#sNext{background:var(--m);border:2px solid var(--m);color:#fff}
+.snav button[hidden]{display:none}
+.stepper[hidden]{display:none}
 .dot{flex:1;border:0;background:none;padding:0;cursor:pointer;text-align:left;color:var(--mut);font-size:15px;font-weight:600;min-width:0}
 .dot i{display:block;height:6px;border-radius:6px;background:var(--line);margin-bottom:6px}
 .dot[aria-current="step"]{color:var(--m)}
@@ -124,7 +132,11 @@ button{font:inherit}
 .kpi span{font-size:15px;color:var(--mut)}
 .panel{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:12px}
 .panel h3{font-size:19px;margin:0 0 8px}
-.chartbox{position:relative;height:300px}
+.chartbox{position:relative;height:250px}
+.more{background:none;border:0;color:var(--m);font-weight:700;font-size:16px;cursor:pointer;padding:8px 0 0;text-decoration:underline}
+.keep2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 6px}
+.keep2 div{background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:10px 14px;font-size:16px}
+.keep2 b{display:block;font-size:17px}
 .tablewrap{overflow-x:auto}
 table{border-collapse:collapse;width:100%;font-size:16px}
 th,td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
@@ -155,7 +167,10 @@ footer a{color:#fff}
   .fact b{font-size:30px}
   .kpis{grid-template-columns:1fr 1fr}
   .dot{font-size:13px}
-  .bar{grid-template-columns:90px 1fr 28px}
+  .bar{grid-template-columns:96px 1fr 28px}
+  .keep2{grid-template-columns:1fr}
+  .dot .lbl{display:none}
+  .snav button{padding:8px 12px}
   .c-region,.c-events,.c-first{display:none}
   th,td{padding:8px 6px}
 }
@@ -179,7 +194,7 @@ footer a{color:#fff}
   <p class="contact">About 3 minutes. Every step tells you what you'll see and what it gets you.<br>M Coburn, (773) 807-9223, <a href="mailto:malik.coburn123@gmail.com">malik.coburn123@gmail.com</a></p>
 </div></div>
 
-<nav class="stepper" aria-label="Tour steps"><div class="wrap" id="dots"></div></nav>
+<nav class="stepper" aria-label="Tour steps" hidden><div class="wrap"><div id="dots"></div><div class="snav"><button type="button" id="sBack">Back</button><button type="button" id="sNext">Next</button></div></div></nav>
 
 <main class="wrap" id="tour">
 
@@ -197,13 +212,13 @@ footer a{color:#fff}
   <p style="margin:0 0 4px"><b>Clubs per staff liaison</b></p>
   <div class="bars" id="bars" role="img" aria-label="Clubs per staff liaison: 16, 16, 9 and 7"></div>
 
-  <p style="margin:18px 0 6px"><b>What I'd keep, all of it:</b></p>
-  <ul class="keep">
-    <li><b>A named person for every club.</b> Each club lists a staff liaison with an email address, so leaders know who to call.</li>
-    <li><b>Clear event rules.</b> Events build networking and inclusion and tie alumni back to the University. No outside fundraising, no business promotion.</li>
-    <li><b>A form that asks the right questions.</b> Fees, deadlines, transit and accessibility get settled before the invite goes out.</li>
-    <li><b>A door for "I'm not sure."</b> Five ways to volunteer, plus an interest form so staff can reach out to people who haven't picked one.</li>
-  </ul>
+  <p style="margin:18px 0 8px"><b>What I'd keep, all of it:</b></p>
+  <div class="keep2">
+    <div><b>A named liaison per club</b>Leaders know who to call.</div>
+    <div><b>Clear event rules</b>No outside fundraising or business promotion.</div>
+    <div><b>An event form that asks the right things</b>Fees, transit and accessibility, up front.</div>
+    <div><b>A door for "I'm not sure"</b>An interest form, so staff reach out.</div>
+  </div>
 
   <div class="result"><strong>What it gets you</strong>
     <ul>
@@ -220,7 +235,7 @@ footer a{color:#fff}
 <section class="step" id="step-2" data-label="Event checklist" hidden>
   <p class="count">Step 2 of 4</p>
   <h2 tabindex="-1">Try the event checklist</h2>
-  <div class="expect"><strong>What you'll see</strong><p>The 10 things a club leader gets ready before they submit your event form. Tick them off the way a new leader would. Solid boxes come straight from your form. The two dashed ones are mine.</p></div>
+  <div class="expect"><strong>What you'll see</strong><p>The 10 things a club leader gets ready before they submit your event form. Tick them off the way a new leader would. Solid boxes come straight from your form. The two dashed ones are mine. Tick a few, or skip ahead: Next works either way.</p></div>
 
   <div class="prog" aria-hidden="true"><i id="pbar"></i></div>
   <p id="pmsg" aria-live="polite">0 of 10 ready</p>
@@ -241,7 +256,7 @@ footer a{color:#fff}
 <section class="step" id="step-3" data-label="Club dashboard" hidden>
   <p class="count">Step 3 of 4</p>
   <h2 tabindex="-1">Read a sample club dashboard</h2>
-  <div class="expect"><strong>What you'll see</strong><p>One quarter across 12 made-up clubs. Tap a region to filter, or tap a column to sort. Watch "came back": the share of guests who'd been to a club event before.</p></div>
+  <div class="expect"><strong>What you'll see</strong><p>One quarter across 12 made-up clubs. Tap a region to filter. The table opens on the clubs that need a call this month. Watch "came back": the share of guests who'd been to a club event before.</p></div>
 
   <div class="dash-top">
     <div class="seg" id="regions" role="group" aria-label="Filter by region"></div>
@@ -258,8 +273,9 @@ footer a{color:#fff}
     <div class="chartbox"><canvas id="chart" role="img" aria-label="Bar chart of the share of guests who came back, by club"></canvas></div>
   </div>
   <div class="panel">
-    <h3>Every club this quarter</h3>
+    <h3 id="tTitle">Clubs that need a call</h3>
     <div class="tablewrap"><table id="table"></table></div>
+    <button class="more" type="button" id="toggleAll">Show all 12 clubs</button>
   </div>
   <p class="read" id="readout"></p>
 
@@ -327,26 +343,34 @@ footer a{color:#fff}
 const steps=[...document.querySelectorAll('.step')];
 const dots=document.getElementById('dots');
 steps.forEach((s,i)=>{const b=document.createElement('button');b.className='dot';b.type='button';
-  b.innerHTML=`<i></i><span class="lbl">${i+1}. ${s.dataset.label}</span>`;b.onclick=()=>go(i);dots.appendChild(b)});
+  b.innerHTML=`<i></i><span class="lbl">${i+1}. ${s.dataset.label}</span>`;b.setAttribute('aria-label',`Step ${i+1}: ${s.dataset.label}`);b.onclick=()=>go(i);dots.appendChild(b)});
 let cur=-1;
-const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const splash=document.querySelector('.splash'),stepper=document.querySelector('.stepper');
+const sBack=document.getElementById('sBack'),sNext=document.getElementById('sNext');
+const NEXT=["Next: event checklist","Next: club dashboard","Next: first 90 days",""];
 function go(i,push=true){
-  cur=i;steps.forEach((s,j)=>s.hidden=j!==i);
+  cur=i;splash.hidden=true;stepper.hidden=false;
+  steps.forEach((s,j)=>s.hidden=j!==i);
   [...dots.children].forEach((d,j)=>{d.classList.toggle('done',j<i);if(j===i)d.setAttribute('aria-current','step');else d.removeAttribute('aria-current')});
+  sBack.textContent=i===0?'Cover':'Back';
+  sNext.hidden=i===3;sNext.textContent=window.innerWidth<620?'Next':NEXT[i];
   if(push&&location.hash!=='#step-'+(i+1))history.pushState(null,'','#step-'+(i+1));
-  document.querySelector('.stepper').scrollIntoView({behavior:reduce?'auto':'smooth'});
+  window.scrollTo(0,0);
   setTimeout(()=>steps[i].querySelector('h2').focus({preventScroll:true}),50);
   if(i===2)drawChart();
 }
+function cover(push=true){cur=-1;splash.hidden=false;stepper.hidden=true;steps.forEach(s=>s.hidden=true);if(push)history.pushState(null,'',location.pathname);window.scrollTo(0,0)}
+sBack.onclick=()=>cur===0?cover():go(cur-1);
+sNext.onclick=()=>go(cur+1);
 document.getElementById('start').onclick=()=>go(0);
 document.getElementById('restart').onclick=()=>go(0);
 document.querySelectorAll('.next').forEach(b=>b.onclick=()=>go(cur+1));
 document.querySelectorAll('.back').forEach(b=>b.onclick=()=>go(cur-1));
-function fromHash(){const m=location.hash.match(/step-([1-4])/);if(m)go(+m[1]-1,false);else{steps.forEach(s=>s.hidden=true);cur=-1;[...dots.children].forEach(d=>{d.classList.remove('done');d.removeAttribute('aria-current')})}}
+function fromHash(){const m=location.hash.match(/step-([1-4])/);if(m)go(+m[1]-1,false);else cover(false)}
 window.addEventListener('popstate',fromHash);
 
 /* ---------- step 1 ---------- */
-[["International",16],["Liaison 2",16],["Liaison 3",9],["Liaison 4",7]].forEach(([n,v])=>{const d=document.createElement('div');d.className='bar';
+[["Liaison 1, intl.",16],["Liaison 2",16],["Liaison 3",9],["Liaison 4",7]].forEach(([n,v])=>{const d=document.createElement('div');d.className='bar';
   d.innerHTML=`<span>${n}</span><div><i style="width:${v/16*100}%"></i></div><b>${v}</b>`;document.getElementById('bars').appendChild(d)});
 
 /* ---------- step 2 ---------- */
@@ -390,7 +414,7 @@ function status(c){
   if(c.back>=50&&c.lead)return["Healthy","p-ok"];
   return["Watch","p-wa"];
 }
-let region="All",sortKey="back",sortDir=-1,chart=null;
+let region="All",sortKey="back",sortDir=-1,chart=null,showAll=false;
 const seg=document.getElementById('regions');
 ["All","Midwest","East","West","International"].forEach(r=>{const b=document.createElement('button');b.type='button';b.textContent=r;b.setAttribute('aria-pressed',r===region);
   b.onclick=()=>{region=r;[...seg.children].forEach(x=>x.setAttribute('aria-pressed',x.textContent===r));render()};seg.appendChild(b)});
@@ -403,13 +427,20 @@ function render(){
   document.getElementById('k-back').textContent=(g?Math.round((g-f)/g*100):0)+'%';
   document.getElementById('k-lead').textContent=`${r.filter(c=>c.lead).length} of ${r.length}`;
   const val=(c,k)=>k==='status'?status(c)[0]:c[k];
-  const s=[...r].sort((a,b)=>{const av=val(a,sortKey),bv=val(b,sortKey);return(av<bv?-1:av>bv?1:0)*sortDir});
+  const shown=showAll?r:r.filter(c=>status(c)[1]==='p-no');
+  document.getElementById('tTitle').textContent=showAll?'Every club this quarter':'Clubs that need a call';
+  document.getElementById('toggleAll').textContent=showAll?'Show only clubs that need a call':`Show all ${r.length} clubs`;
+  const s=[...shown].sort((a,b)=>{const av=val(a,sortKey),bv=val(b,sortKey);return(av<bv?-1:av>bv?1:0)*sortDir});
   const t=document.getElementById('table');
-  t.innerHTML='<thead><tr>'+COLS.map(([k,l,n])=>`<th class="c-${k} ${n?'num':''}" aria-sort="${sortKey===k?(sortDir>0?'ascending':'descending'):'none'}"><button type="button" data-k="${k}">${l}${sortKey===k?(sortDir>0?' ▲':' ▼'):''}</button></th>`).join('')+'</tr></thead><tbody>'+
+  t.innerHTML='<thead><tr>'+COLS.map(([k,l,n])=>`<th class="c-${k} ${n?'num':''}" aria-sort="${sortKey===k?(sortDir>0?'ascending':'descending'):'none'}"><button type="button" data-k="${k}">${l}${sortKey===k?(sortDir>0?' ▲':' ▼'):''}</button></th>`).join('')+'</tr></thead><tbody>'+(s.length?'':`<tr><td colspan="7">No club here needs a call this month.</td></tr>`)+
    s.map(c=>{const[st,cl]=status(c);return`<tr><td class="c-club">${c.club}</td><td class="c-region">${c.region}</td><td class="c-events num">${c.events}</td><td class="c-guests num">${c.guests}</td><td class="c-first num">${c.first}</td><td class="c-back num">${c.events?c.back+'%':'none yet'}</td><td class="c-status"><span class="pill ${cl}">${st}</span></td></tr>`}).join('')+'</tbody>';
   t.querySelectorAll('th button').forEach(b=>b.onclick=()=>{const k=b.dataset.k;if(sortKey===k)sortDir*=-1;else{sortKey=k;sortDir=-1}render()});
-  const needs=r.filter(c=>status(c)[1]==='p-no').map(c=>c.club);
-  document.getElementById('readout').innerHTML=needs.length?`<b>How I'd read it:</b> ${needs.join(', ')} ${needs.length>1?'need':'needs'} a call this month. Lots of first-timers and few returns means a club needs a reason to come back, and usually a second host so the first leader doesn't burn out.`:`<b>How I'd read it:</b> no club here needs a rescue call this month. Spend the time on recognition instead.`;
+  const low=r.filter(c=>c.events>0&&c.back<25).map(c=>c.club),none=r.filter(c=>c.events===0).map(c=>c.club);
+  const and=a=>a.length>1?a.slice(0,-1).join(', ')+' and '+a.at(-1):a[0];
+  let txt=[];
+  if(low.length)txt.push(`${and(low)} drew mostly first-timers who didn't come back. ${low.length>1?'Each needs':'It needs'} a second event that gives them a reason to return, and usually a second host so the first leader doesn't burn out.`);
+  if(none.length)txt.push(`${and(none)} hasn't held an event yet. Start with a small one and a named greeter.`);
+  document.getElementById('readout').innerHTML=`<b>How I'd read it:</b> `+(txt.length?txt.join(' '):'no club here needs a call this month. Spend the time on recognition instead.');
   drawChart();
 }
 function drawChart(){
@@ -421,6 +452,7 @@ function drawChart(){
     plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>`${c.parsed.x}% of guests came back`}}},
     scales:{x:{min:0,max:100,ticks:{callback:v=>v+'%',font:{size:14}},grid:{color:'#efe4e4'}},y:{ticks:{font:{size:14}},grid:{display:false}}}}});
 }
+document.getElementById('toggleAll').onclick=()=>{showAll=!showAll;render()};
 render();
 fromHash();
 </script>
