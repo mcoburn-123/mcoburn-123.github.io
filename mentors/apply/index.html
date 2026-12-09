@@ -6,42 +6,61 @@
 <title>Application Package · M Coburn</title>
 <meta name="author" content="M Coburn">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#1F3550">
+<meta name="theme-color" content="#F6F5F1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lora:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#1F3550;--g:#2B5A7E;--ink:#1C2733;--mut:#5A6878;--line:#DCE4EC;--lt:#EAF1F7;--bg:#F6F8FB;--warm:#C08A55}
-*{box-sizing:border-box}html,body{margin:0}
-body{font-family:"Source Sans 3",system-ui,sans-serif;color:var(--ink);background:var(--bg);font-size:19px;line-height:1.55}
-.wrap{max-width:600px;margin:0 auto;padding:0 22px}
-header{background:linear-gradient(160deg,#1F3550,#2B4A6B);color:#fff;padding:40px 0 32px}
-.cap{font-size:14px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;opacity:.85}
-h1{font-family:Lora,Georgia,serif;font-size:clamp(28px,7vw,38px);line-height:1.12;margin:8px 0 10px}
-header p{margin:0;opacity:.92}
-main{padding:28px 0 10px}
-.item{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:center;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:12px;text-decoration:none;color:var(--ink)}
-.item:hover,.item:focus-visible{border-color:var(--g)}
-.item .n{font-family:Lora,Georgia,serif;font-size:30px;color:var(--g);line-height:1}
-.item b{display:block;font-size:20px;color:var(--navy)}
+:root{--bg:#F6F5F1;--ink:#141414;--mut:#55534E;--line:#DDDAD2;--card:#FFFFFF;--accent:#1F4FD8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Inter,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+h1,h2{font-family:"Space Grotesk",system-ui,sans-serif;margin:0}
+a{color:var(--ink)}a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.wrap{max-width:860px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:5;background:rgba(246,245,241,.94);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px}
+.name{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:18px;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.pill{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border-radius:999px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600}
+.pill:hover{color:#fff;background:#173FB0}
+main.wrap{padding-top:56px;padding-bottom:64px;display:flex;flex-direction:column;gap:40px}
+.label{margin:0;font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+.hero{display:flex;flex-direction:column;gap:18px}
+h1{font-size:clamp(34px,6vw,64px);line-height:1.02;font-weight:700;letter-spacing:-.02em}
+.outcome{margin:0;font-size:clamp(18px,2.2vw,22px);line-height:1.4}
+.items{display:flex;flex-direction:column;gap:12px}
+.item{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;text-decoration:none;color:var(--ink);min-height:72px}
+.item:hover{border-color:var(--ink);color:var(--ink)}
+.item .n{font-family:"Space Grotesk",sans-serif;font-size:30px;font-weight:700;line-height:1}
+.item b{display:block;font-family:"Space Grotesk",sans-serif;font-size:20px}
 .item span{display:block;font-size:16px;color:var(--mut)}
-.item.star{border-left:6px solid var(--warm)}
-:focus-visible{outline:3px solid var(--g);outline-offset:3px}
-footer{margin:28px 0 0;padding:20px 0 44px;border-top:1px solid var(--line);font-size:15px;color:var(--mut)}
-a{color:var(--g)}
+.item.star{border:2px solid var(--accent)}
+.item.star .n{color:var(--accent)}
+.foot{margin:0;font-size:13px;color:var(--mut);border-top:1px solid var(--line);padding-top:20px}
+.foot a{color:var(--mut)}
+a[href^="tel:"]{display:inline-flex;align-items:center;min-height:44px}
+@media (max-width:520px){main.wrap{padding-top:36px}.name{font-size:16px}.pill{padding:0 16px}}
 </style>
 </head>
 <body>
-<header><div class="wrap">
-  <div class="cap">Application package · M Coburn</div>
-  <h1>Director of Volunteer Recruitment &amp; Engagement, Chicago</h1>
-  <p>Updated December 7, 2026. My October application is on file; these are the current versions.</p>
-</div></header>
+<header>
+  <div class="wrap">
+    <a class="name" href="../">M Coburn</a>
+    <a class="pill" href="mailto:malik.coburn123@gmail.com?subject=Director%20of%20Volunteer%20Recruitment%20%26%20Engagement%20-%20M%20Coburn">Email M Coburn</a>
+  </div>
+</header>
 <main class="wrap">
-  <a class="item star" href="../"><div class="n">1</div><div><b>Work sample: first 90 days</b><span>A 1-minute walk-through and the plan toward 550 to 725 new mentors a year.</span></div></a>
-  <a class="item" href="MCoburn_CoverLetter.pdf"><div class="n">2</div><div><b>Cover letter</b><span>One page, PDF.</span></div></a>
-  <a class="item" href="MCoburn_Resume.pdf"><div class="n">3</div><div><b>Resume</b><span>One page, PDF.</span></div></a>
+  <section class="hero" aria-labelledby="h1">
+    <p class="label">Application package · iMentor Chicago</p>
+    <h1 id="h1">Director of Volunteer Recruitment &amp; Engagement, Chicago</h1>
+    <p class="outcome">Updated December 7, 2026. My October application is on file; these are the current versions.</p>
+  </section>
+  <div class="items">
+    <a class="item star" href="../"><div class="n">1</div><div><b>Work sample: first 90 days</b><span>A 1-minute walk-through and the plan toward 550 to 725 new mentors a year.</span></div></a>
+    <a class="item" href="MCoburn_CoverLetter.pdf"><div class="n">2</div><div><b>Cover letter</b><span>One page, PDF.</span></div></a>
+    <a class="item" href="MCoburn_Resume.pdf"><div class="n">3</div><div><b>Resume</b><span>One page, PDF.</span></div></a>
+  </div>
+  <p class="foot">M Coburn · <a href="tel:+17738079223">(773) 807-9223</a> · <a href="mailto:malik.coburn123@gmail.com">malik.coburn123@gmail.com</a> · <a href="https://www.linkedin.com/in/m-coburn">LinkedIn</a></p>
 </main>
-<footer class="wrap">M Coburn · <a href="tel:+17738079223">(773) 807-9223</a> · <a href="mailto:malik.coburn123@gmail.com">malik.coburn123@gmail.com</a> · <a href="https://www.linkedin.com/in/m-coburn">LinkedIn</a></footer>
 </body>
 </html>
