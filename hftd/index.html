@@ -33,6 +33,7 @@ td:last-child{white-space:nowrap;color:var(--mut)}
 .links{display:flex;flex-wrap:wrap;gap:12px}.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:2px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:600;border-radius:3px}
 .links a:hover,.links a:focus-visible{background:var(--ink);color:var(--bg);outline:none}
 .note{color:var(--mut);font-size:14px;margin-top:18px}
+.letter{max-width:720px;background:var(--panel);padding:clamp(18px,3vw,36px);border-radius:4px}.letter p{margin:0 0 12px}
 @media(max-width:600px){.poster .wrap{grid-template-columns:1fr}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}td:last-child{white-space:normal}}
 @media(prefers-reduced-motion:reduce){.bill div{transform:none}}
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
@@ -56,6 +57,7 @@ td:last-child{white-space:nowrap;color:var(--mut)}
 
 <section class="band"><div class="wrap"><h2>The first 60 days, as a set list</h2><ol class="set" id="set"></ol></div></section>
 
+<section class="band" id="application"><div class="wrap"><h2>My application</h2><div class="links" style="margin-bottom:22px"><a href="MCoburn_Resume_CoverLetter.pdf">Full application (PDF)</a><a href="MCoburn_Resume.pdf">Resume (PDF)</a><a href="MCoburn_CoverLetter.pdf">Cover letter (PDF)</a></div><div class="letter"><p>Dear Benjamin Kohn and the Hope For The Day team,</p><p>My first real test at Green City Market was the volunteer orientation for Chef BBQ, an event of 1,400 people. I was brand new. Several people in that room had worked it longer than I'd had the job, and a couple of them let me know. By the end of the season they'd bought in, the cranky ones included.</p><p>It wasn't a better slide deck. I started where I always start, by asking how people liked to communicate, and then I kept checking in on shift instead of disappearing after orientation. That's how I run programs. Listen first, then build the system.</p><p>That's why Hope For The Day caught my eye. You take prevention to people at shows and in schools, and my work started in that same world. I recruited and supervised 125+ seasonal eco-educators for large public events. At the 2024 DNC I helped run food rescue at McCormick Place, where the team rescued 27,652 pounds of food.</p><p>Your Program Director owns programs, people and money end to end, and I've done that. I led Green City Market's volunteer community of 400+ and built a UIC student volunteer program that's still running. At MAB Facilities Management I supervise crews of 6 to 10, with reviews and payroll sign-off, and I owned the budget and monthly funder report on a $173,022 contract. As board president of Rhythm Seed Farm I wrote the budget for a $137,610 grant.</p><p>I also like a number I can check. For an Illinois EPA study I set daily and weekly outreach targets, built the dashboard that tracked them, and mapped 400+ partners across 28 Cook County communities.</p><p>In my first 60 days I'd sit in on your programs and partner meetings before changing anything. Then each program gets one page with its KPIs and budget that we review monthly. Think of it as a sound check before the show.</p><p>I'm ready to start January 1, and I'll follow up next week.</p><p>Sincerely,<br>M Coburn</p></div></div></section>
 <section class="band"><div class="wrap"><h2>Where I've worked</h2>
 <table class="stack"><thead><tr><th>Role</th><th>Organization</th><th>When</th></tr></thead><tbody id="hist"></tbody></table></div></section>
 
@@ -63,8 +65,6 @@ td:last-child{white-space:nowrap;color:var(--mut)}
 <div class="links">
 <a href="https://public.tableau.com/app/profile/malik.coburn">Tableau dashboards</a>
 <a href="https://www.linkedin.com/in/m-coburn">LinkedIn</a>
-<a href="MCoburn_Resume.pdf">Resume (PDF)</a>
-<a href="MCoburn_CoverLetter.pdf">Cover letter (PDF)</a>
 </div>
 <p class="note">Email malik.coburn123@gmail.com · Phone (773) 807-9223 · Chicago, IL</p></div></section>
 <script>{
