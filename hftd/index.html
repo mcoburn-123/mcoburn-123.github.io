@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>M Coburn for Hope For The Day</title>
+<meta name="author" content="M Coburn">
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="A one-page candidate portfolio for a nonprofit Program Director role, laid out like a gig poster and set list. It shows proof points, a 60-day plan as a numbered set list, work history and links to work samples. Similar to a personal portfolio or a candidate one-pager.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, direct, a little punk; a candidate talking to a music-rooted nonprofit
+   IDEA: a gig poster plus a taped-up set list
+   PICTURE: stacked poster block with the three headline numbers as billing
+   COLOUR and TYPE: white ground, ink, field green, one hot orange accent; Archivo Black + Inter
+   LAYOUT: poster band, proof rows, set list, history table, links */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111312);--ink:light-dark(#141614,#eef1ee);--mut:light-dark(#555c56,#a9b1aa);--g:light-dark(#1f7a3a,#46b26a);--o:light-dark(#e2521f,#ff7a45);--line:light-dark(#dfe4df,#2a302b);--panel:light-dark(#f3f6f3,#1a1e1b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1140px;margin:0 auto}
+h1,h2,.bill b{font-family:"Archivo Black",Impact,sans-serif;font-weight:400;line-height:1.05;text-wrap:balance;margin:0}
+h1{font-size:clamp(36px,6vw,52px)}h2{font-size:clamp(26px,3.5vw,34px);margin-bottom:16px}
+.poster{background:var(--g);color:#fff}.poster .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.kick{font-weight:600;opacity:.9;margin:0 0 10px}.lede{font-size:18px;max-width:34em;margin:16px 0 0}
+.bill{display:grid;gap:10px}.bill div{background:#0e3f1d;border-left:6px solid var(--o);padding:14px 18px;transform:rotate(-.6deg)}
+.bill div:nth-child(2){transform:rotate(.5deg)}.bill b{display:block;font-size:clamp(30px,4.5vw,44px);color:#fff}.bill span{font-size:14px;color:#d6eadb}
+.proof{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.proof p{margin:0;padding:16px 0;border-top:2px solid var(--ink)}.proof strong{display:block;font-size:17px;margin-bottom:4px}
+ol.set{list-style:none;padding:0;margin:0;counter-reset:s;background:var(--panel);padding:8px clamp(16px,3vw,32px);border-radius:4px;max-width:760px}
+ol.set li{counter-increment:s;display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:8px;padding:14px 0;border-bottom:1px dashed var(--line)}
+ol.set li:last-child{border:0}ol.set li::before{content:counter(s);font:22px/1 "Archivo Black",sans-serif;color:var(--o)}
+.when{color:var(--mut);font-size:14px;white-space:nowrap}
+table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:14px;color:var(--mut);font-weight:600}
+td:last-child{white-space:nowrap;color:var(--mut)}
+.links{display:flex;flex-wrap:wrap;gap:12px}.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:2px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:600;border-radius:3px}
+.links a:hover,.links a:focus-visible{background:var(--ink);color:var(--bg);outline:none}
+.note{color:var(--mut);font-size:14px;margin-top:18px}
+@media(max-width:600px){.poster .wrap{grid-template-columns:1fr}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}td:last-child{white-space:normal}}
+@media(prefers-reduced-motion:reduce){.bill div{transform:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
+<section class="band poster"><div class="wrap">
+<div><p class="kick">M Coburn · Program Director candidate · Hope For The Day</p>
+<h1>I started where you did: at the show, talking to people.</h1>
+<p class="lede">13 years building community programs in Chicago, from festival grounds to farmers markets. I recruit, train and supervise the people who run them, and I measure what they do.</p></div>
+<div class="bill">
+<div><b>400+</b><span>volunteers in the Green City Market community I led</span></div>
+<div><b>125+</b><span>seasonal eco-educators I recruited, trained and supervised for large public events</span></div>
+<div><b>27,652 lbs</b><span>food rescued at McCormick Place for the 2024 DNC, a team I helped run</span></div>
+</div></div></section>
+
+<section class="band"><div class="wrap"><h2>What the role asks, and where I've done it</h2><div class="proof">
+<p><strong>Program strategy and KPIs</strong>Set daily and weekly outreach targets for an Illinois EPA study across 28 Cook County communities and built the dashboard that tracked them.</p>
+<p><strong>Staff and volunteer supervision</strong>Supervise field crews of 6 to 10 at MAB, with reviews and payroll sign-off. Built a UIC student volunteer program that's still running.</p>
+<p><strong>Budgets, grants, compliance</strong>Owned the budget and monthly funder report on a $173,022 contract. Wrote the budget for a winning $137,610 grant as Rhythm Seed Farm's board president.</p>
+<p><strong>Partners and public events</strong>Mapped 400+ partners for the EPA study. Spoke at the Chicago Food Policy Summit and EcoFarm.</p>
+<p><strong>Care in the room</strong>Psychological First Aid certificate (Johns Hopkins). Bilingual outreach in Spanish.</p>
+</div></div></section>
+
+<section class="band"><div class="wrap"><h2>The first 60 days, as a set list</h2><ol class="set" id="set"></ol></div></section>
+
+<section class="band"><div class="wrap"><h2>Where I've worked</h2>
+<table class="stack"><thead><tr><th>Role</th><th>Organization</th><th>When</th></tr></thead><tbody id="hist"></tbody></table></div></section>
+
+<section class="band"><div class="wrap"><h2>Work samples and contact</h2>
+<div class="links">
+<a href="https://public.tableau.com/app/profile/malik.coburn">Tableau dashboards</a>
+<a href="https://www.linkedin.com/in/m-coburn">LinkedIn</a>
+<a href="MCoburn_Resume.pdf">Resume (PDF)</a>
+<a href="MCoburn_CoverLetter.pdf">Cover letter (PDF)</a>
+</div>
+<p class="note">Email malik.coburn123@gmail.com · Phone (773) 807-9223 · Chicago, IL</p></div></section>
+<script>{
+const set=[["Weeks 1-2","Listen first. Sit in on school sessions, Sip of Hope shifts and streaming campaigns before changing anything."],["Weeks 2-4","Meet each program lead one on one: what's working, what's stuck, what they'd cut."],["Weeks 3-5","Map partners: schools, venues, agencies and funders, with who owns each relationship."],["Weeks 4-6","One page per program with its goals, KPIs and budget, reviewed monthly with the ED."],["Weeks 6-8","Pick one fix per program, ship it, and report back to the board in plain numbers."]];
+document.getElementById('set').innerHTML=set.map(([w,t])=>`<li><div><span class="when">${w}</span><br>${t}</div></li>`).join('');
+const h=[["Field Operations Director","MAB Facilities Management","2026"],["Volunteer Manager","Green City Market","Mar to Sep 2026"],["Project Manager (contract)","Bright Beat","Oct 2024 to Jan 2026"],["Founder","123 Footprint LLC","2024 to now"],["Board President","Rhythm Seed Farm","2022 to now"],["People & Culture Generalist","Impact NW","Oct 2021 to Aug 2022"],["Event Sustainability Supervisor","Bright Beat","Jun 2013 to Aug 2014"]];
+document.getElementById('hist').innerHTML=h.map(r=>'<tr>'+r.map(c=>`<td>${c.replace(/&/g,'&amp;')}</td>`).join('')+'</tr>').join('');
+}</script>
+</body></html>
