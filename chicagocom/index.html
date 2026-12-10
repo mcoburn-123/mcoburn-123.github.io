@@ -3,132 +3,141 @@
 <title>M Coburn · A first draft of the steward playbook</title>
 <meta name="author" content="M Coburn"><meta name="robots" content="noindex">
 <meta name="description" content="An independent work sample by M Coburn for the Community Stewards Lead role: a weekly cohort rhythm, a 1:1 coaching page, a community health scorecard, a moderation ladder and a first 90 days.">
+<link rel="preload" href="fonts/InterDisplay-Medium.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fbfaf6,#121412);--ink:light-dark(#171a17,#eceee9);--mut:light-dark(#5a615b,#a7aea8);--g:light-dark(#1f7a3a,#4fb873);--a:light-dark(#c2410c,#fb8a4f);--line:light-dark(#e2e4dc,#2a2f2a);--card:light-dark(#ffffff,#1a1d1a);--soft:light-dark(#eef4ee,#18241b)}
+@font-face{font-family:"Inter Display";src:url(fonts/InterDisplay-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Inter Display";src:url(fonts/InterDisplay-Medium.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/Inter-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/Inter-SemiBold.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"JetBrains Mono";src:url(fonts/JetBrainsMono-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+:root{--bg:#E7E5DF;--ink:#16163A;--a:#1B2AAE;--mut:#4A4A68;--line:#1B2AAE}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Liberation Sans",sans-serif}
-.w{max-width:980px;margin:0 auto;padding:0 20px}
-header{padding:56px 0 32px;border-bottom:1px solid var(--line)}
-.k{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--g);font-weight:700;margin:0 0 10px}
-h1{font-size:clamp(32px,5.5vw,52px);line-height:1.05;margin:0 0 16px;letter-spacing:-.02em;text-wrap:balance}
-h2{font-size:clamp(22px,3vw,28px);margin:0 0 6px;letter-spacing:-.01em}
-.lede{font-size:19px;max-width:40em;margin:0}
-.mut{color:var(--mut)}
-section{padding:40px 0;border-bottom:1px solid var(--line)}
-.hoods{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0;padding:0;list-style:none}
-.hoods li{padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-weight:600}
-.hoods li.me{border-color:var(--g);background:var(--soft)}
-.hoods li.me span{display:block;font-size:12px;font-weight:500;color:var(--g)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:20px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px}
-.card h3{margin:0 0 6px;font-size:17px}
-.card p{margin:0}
-.when{font-size:13px;font-weight:700;color:var(--a);text-transform:uppercase;letter-spacing:.08em;margin:0 0 4px}
-table{width:100%;border-collapse:collapse;margin-top:18px;font-size:16px}
-th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
-th{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--mut)}
-ol.ladder{list-style:none;padding:0;margin:20px 0 0;counter-reset:l}
-ol.ladder li{counter-increment:l;display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px dashed var(--line)}
-ol.ladder li::before{content:counter(l);width:36px;height:36px;border-radius:50%;background:var(--g);color:#fff;display:grid;place-items:center;font-weight:700}
-.coach{background:var(--soft);border-left:5px solid var(--g);padding:18px 22px;border-radius:6px;margin-top:20px}
-.coach ol{margin:8px 0 0;padding-left:22px}
-.proof li{margin-bottom:8px}
-.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
-.btn{display:inline-block;padding:12px 18px;border-radius:8px;background:var(--g);color:#fff;text-decoration:none;font-weight:700}
-.btn.o{background:transparent;color:var(--g);border:2px solid var(--g)}
-footer{padding:28px 0 48px;font-size:14px}
-a{color:var(--g)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2,h3,.aim,.big{font-family:"Inter Display",Inter,system-ui,sans-serif;font-weight:500;color:var(--a)}
+.mono,.label,.brand,nav a,.pill,.ghost,.meta dt,.rows b,th,.based,.hoods span,.foot{font-family:"JetBrains Mono",ui-monospace,Menlo,monospace}
+a{color:var(--a)}a:focus-visible{outline:3px solid var(--a);outline-offset:3px}
+.w{max-width:1200px;margin:0 auto;padding:0 24px}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.barin{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:12px;padding-bottom:12px}
+.brand{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;background:var(--a);color:#fff!important;text-decoration:none;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+nav{display:flex;gap:0;align-items:stretch}nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;text-decoration:none;font-size:13px;letter-spacing:.06em;text-transform:uppercase;background:#fff;color:var(--a)}
+.pill{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;background:var(--a);color:#fff!important;text-decoration:none;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.pill:hover{background:#101C86}
+.ghost{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid var(--a);text-decoration:none;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--a)}
+.ghost:hover{background:#fff}
+section{padding:64px 0}
+.label{margin:0;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
+h1{font-size:clamp(48px,9.5vw,132px);line-height:.92;letter-spacing:-.035em;margin:22px 0 28px}
+.h1b{display:block}
+.out{font-size:22px;line-height:1.45;max-width:720px;margin:0}
+.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0;margin:40px 0 0;border-top:1px solid var(--line)}
+.meta>div{padding:14px 16px 14px 0;border-bottom:1px solid var(--line)}
+.meta dt{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}.meta dd{margin:4px 0 0;font-weight:600}
+.hoods{list-style:none;padding:0;margin:28px 0 0;display:flex;flex-wrap:wrap;gap:0;border-left:1px solid var(--line)}
+.hoods li{padding:10px 18px;border:1px solid var(--line);border-left:0;font-weight:600;background:transparent}
+.hoods li.me{background:var(--a);color:#fff}.hoods span{display:block;font-size:11px;letter-spacing:.04em;text-transform:uppercase;font-weight:400;color:#C9CEFF}
+h2{font-size:clamp(34px,5vw,60px);line-height:1;letter-spacing:-.03em;margin:12px 0 14px}.dim{opacity:.55}
+.sub{color:var(--mut);margin:0;max-width:720px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0}.grid2>div{padding:0 32px 0 0}.grid2>div+div{border-left:1px solid var(--line);padding:0 0 0 32px}
+.grid2 p{font-size:18px;margin:0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0;margin-top:28px;border-top:1px solid var(--line)}
+.card{padding:26px 24px 28px 0;border-bottom:1px solid var(--line)}
+.card+.card{padding-left:24px;border-left:1px solid var(--line)}
+.big{margin:0 0 14px;font-size:clamp(40px,5vw,64px);line-height:1;letter-spacing:-.03em}
+.aim{margin:0;font-size:20px;line-height:1.25;color:var(--ink)}.based{margin:14px 0 0;font-size:12.5px;line-height:1.6;letter-spacing:.02em;text-transform:uppercase;color:var(--mut)}
+.rows{list-style:none;padding:0;margin:28px 0 0;border-bottom:1px solid var(--line)}.rows li{display:grid;grid-template-columns:170px minmax(0,1fr);gap:16px;padding:18px 0;border-top:1px solid var(--line);font-size:19px}
+
+.rows b{font-weight:400;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--a);padding-top:5px}
+.coach{background:#fff;padding:28px 30px;margin-top:28px;border:1px solid var(--line)}
+.coach strong{font-family:"Inter Display",Inter,sans-serif;font-weight:500;font-size:22px;color:var(--a)}
+.coach ol{margin:12px 0 0;padding-left:22px}.coach li{margin-bottom:6px}
+table{width:100%;border-collapse:collapse;margin-top:28px;border-top:1px solid var(--line)}
+th,td{text-align:left;padding:16px 16px 16px 0;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);font-weight:400}
+td b{font-family:"Inter Display",Inter,sans-serif;font-weight:500;font-size:22px;color:var(--a)}
+.ladder{list-style:none;padding:0;margin:28px 0 0;counter-reset:l;border-bottom:1px solid var(--line)}
+.ladder li{counter-increment:l;display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;align-items:start;padding:18px 0;border-top:1px solid var(--line)}
+.ladder li::before{content:"[0" counter(l) "]";font-family:"JetBrains Mono",monospace;font-size:13px;color:var(--a);padding-top:3px}
+.ladder b{color:var(--a)}
+.planwrap{background:var(--a);color:#fff}
+.planwrap h2,.planwrap h3{color:#fff}.panel .sub{color:#D4D8FF}.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0;margin-top:28px;border-top:1px solid rgba(255,255,255,.6)}
+.grid3>div{padding:20px 24px 4px 0}.grid3>div+div{border-left:1px solid rgba(255,255,255,.6);padding-left:24px}
+.grid3 h3{margin:0 0 8px;font-size:24px;letter-spacing:-.01em}.grid3 p{margin:0;color:#EEF0FF}
+.proof{list-style:none;margin:20px 0 0;padding:0;border-bottom:1px solid var(--line)}.proof li{padding:14px 0;border-top:1px solid var(--line)}
+.cta h2{font-size:clamp(34px,5vw,60px)}.btns{display:flex;flex-wrap:wrap;gap:0;margin-top:28px}.btns .ghost{margin-left:-1px}
+.foot{padding-top:24px;padding-bottom:48px;font-size:11.5px;letter-spacing:.03em;text-transform:uppercase;line-height:1.7;color:var(--mut);border-top:1px solid var(--line)}
+@media (max-width:640px){.rows li{grid-template-columns:1fr;gap:2px}nav a:not(.pill){display:none}th:nth-child(3),td:nth-child(3){display:none}section{padding:48px 0}
+.grid2>div,.grid2>div+div{padding:0;border-left:0}.grid2>div+div{margin-top:36px;padding-top:28px;border-top:1px solid var(--line)}
+.card,.card+.card{padding:22px 0;border-left:0}.grid3>div,.grid3>div+div{padding:18px 0;border-left:0;border-bottom:1px solid rgba(255,255,255,.4)}.brand{font-size:11px;padding:0 12px}.hoods{gap:6px;border-left:0}.hoods li{border-left:1px solid var(--line)}}
+
 </style></head><body>
-<header><div class="w">
-<p class="k">Work sample · Community Stewards Lead</p>
-<h1>A first draft of the steward playbook</h1>
-<p class="lede">How I'd run the first cohort of chicago.com stewards: a weekly rhythm, a 1:1 coaching page, a short health scorecard and my first 90 days. It's a starting point to argue with, built only from the job posting and the public launch news.</p>
-<p class="mut" style="margin-top:14px">M Coburn · Chicago · (773) 807-9223 · <a href="mailto:malik.coburn123@gmail.com">malik.coburn123@gmail.com</a></p>
-<ul class="hoods" aria-label="The five pilot communities">
-<li>Avondale</li>
-<li class="me">Bronzeville<span>my crews worked lots here in 2026</span></li>
-<li>Edgewater &amp; Andersonville</li>
-<li>Evanston</li>
-<li class="me">South Shore<span>my crews worked lots here in 2026</span></li>
-</ul>
-</div></header>
-
+<header class="bar"><div class="w barin"><a class="brand" href="#top">M Coburn</a><nav><a href="#plan">90-day plan</a><a class="pill" href="mailto:malik.coburn123@gmail.com">Email me</a></nav></div></header>
+<main id="top">
 <section><div class="w">
-<h2>The weekly rhythm</h2>
-<p class="mut">Stewards work alone most of the week. The rhythm keeps them from feeling alone. Times are a proposal.</p>
-<div class="grid">
-<div class="card"><p class="when">Every week</p><h3>A 30-minute 1:1 with each steward</h3><p>Same day, same time, same three questions (below). Five stewards, about two and a half hours of my week.</p></div>
-<div class="card"><p class="when">Every week</p><h3>One prompt in the peer channel</h3><p>A real question from one neighborhood, answered by the other four before I weigh in.</p></div>
-<div class="card"><p class="when">Every week</p><h3>Newsletter check</h3><p>Each steward's issue gets a quick read before it goes out, mostly for links, dates and tone.</p></div>
-<div class="card"><p class="when">Every month</p><h3>Cohort workshop</h3><p>One skill, one product update, and one steward teaching the others what worked for them.</p></div>
-<div class="card"><p class="when">Every quarter</p><h3>Walk the neighborhood</h3><p>I spend a day in each community with its steward: a ward meeting, a block club, the spots people post about.</p></div>
-</div>
+<p class="label">Work sample · Community Stewards Lead · chicago.com</p>
+<h1><span class="h1a">A first draft of</span> <span class="h1b">the steward playbook</span></h1>
+<p class="out">How I'd coach chicago.com's first five stewards: a weekly rhythm, a 1:1 page, a short scorecard and my first 90 days.</p>
+<dl class="meta"><div><dt>For</dt><dd>Chicago Public Media</dd></div><div><dt>Role</dt><dd>Community Stewards Lead</dd></div><div><dt>Built from</dt><dd>The posting and public launch news</dd></div><div><dt>Contact</dt><dd><a href="tel:+17738079223">(773) 807-9223</a></dd></div></dl>
+<ul class="hoods" aria-label="The five pilot communities"><li>Avondale</li><li class="me">Bronzeville <span>my crews worked lots here in 2026</span></li><li>Edgewater &amp; Andersonville</li><li>Evanston</li><li class="me">South Shore <span>my crews worked lots here in 2026</span></li></ul>
 </div></section>
 
-<section><div class="w">
-<h2>The 1:1 coaching page</h2>
-<p class="mut">One page per steward, kept for the year, so patterns show up before problems do.</p>
-<div class="coach">
-<strong>Three questions, every week</strong>
-<ol>
-<li>What did your neighbors respond to this week?</li>
-<li>What's stuck, and what do you need from me or the product team?</li>
-<li>What's one thing you'll try next week, and how will we know if it worked?</li>
+<section><div class="w grid2">
+<div><h2>The need</h2><p>Five paid stewards, each working alone in their own neighborhood. The posting asks for a playbook, training, 1:1 coaching and a way to read growth, retention and engagement before chicago.com adds a sixth community.</p></div>
+<div><h2>What I'd build</h2><p>One weekly rhythm so nobody feels alone, one coaching page per steward, a four-line scorecard and a moderation ladder written with product and editorial. Watch first, then build: the first rule I learned as a permaculture designer.</p></div>
+</div></section>
+
+<section><div class="w"><p class="label tag">Intended results</p><h2><span class="dim">Three goals,</span> each with a receipt.</h2><p class="sub">Goals, not results yet. Each one rests on something I've done.</p>
+<div class="cards">
+<div class="card c1"><p class="big">Day 90</p><p class="aim">Aim: most new stewards still leading at Day 90</p><p class="based">Based on: about 30 of the roughly 50 new volunteers I brought on at Green City Market this season kept coming back</p></div>
+<div class="card c2"><p class="big">Playbook v1</p><p class="aim">Aim: a playbook stewards use without asking</p><p class="based">Based on: I wrote Green City Market's volunteer handbook, training and weekly newsletter</p></div>
+<div class="card c3"><p class="big">5 &rarr; 1 page</p><p class="aim">Aim: every community's numbers on one page</p><p class="based">Based on: the KPI dashboard I built for an Illinois EPA study across 28 communities</p></div>
+</div></div></section>
+
+<section><div class="w"><h2>The weekly rhythm</h2><p class="sub">Stewards work alone most of the week. The rhythm keeps them from feeling alone. Times are a proposal.</p>
+<ol class="rows">
+<li><b>Every week</b><span>A 30-minute 1:1 with each steward, same day and time. Five stewards, about two and a half hours of my week.</span></li>
+<li><b>Every week</b><span>One real question in the peer channel, answered by the other four before I weigh in.</span></li>
+<li><b>Every week</b><span>A quick read of each steward's newsletter before it goes out, mostly for links, dates and tone.</span></li>
+<li><b>Every month</b><span>Cohort workshop: one skill, one product update, and one steward teaching the others what worked.</span></li>
+<li><b>Every quarter</b><span>A day in each neighborhood with its steward: a ward meeting, a block club, the spots people post about.</span></li>
 </ol>
-<p style="margin:10px 0 0">Plus one number from the scorecard, chosen by the steward.</p>
-</div>
+<div class="coach"><strong>The 1:1 page: three questions, every week</strong>
+<ol><li>What did your neighbors respond to this week?</li><li>What's stuck, and what do you need from me or the product team?</li><li>What's one thing you'll try next week, and how will we know if it worked?</li></ol>
+<p style="margin:6px 0 0">Plus one number from the scorecard, chosen by the steward. One page per steward, kept for the year.</p></div>
 </div></section>
 
-<section><div class="w">
-<h2>A short community health scorecard</h2>
-<p class="mut">The posting names growth, retention and engagement. These are my first guesses at how to read them, to agree with the team and the data partners.</p>
-<table>
-<thead><tr><th>Measure</th><th>What I'd look at</th><th>Why a steward cares</th></tr></thead>
-<tbody>
-<tr><td><b>Growth</b></td><td>New members per week, and how they found the community</td><td>Shows which outreach is working on their blocks</td></tr>
+<section><div class="w"><h2>A short community health scorecard</h2><p class="sub">The posting names growth, retention and engagement. These are first guesses at how to read them, to agree with the team and the data partners.</p>
+<table><thead><tr><th>Measure</th><th>What I'd look at</th><th>Why a steward cares</th></tr></thead><tbody>
+<tr><td><b>Growth</b></td><td>New members per week, and how they found the community</td><td>Shows which outreach works on their blocks</td></tr>
 <tr><td><b>Retention</b></td><td>Share of new members still active four weeks later</td><td>Whether people stay after their first visit</td></tr>
 <tr><td><b>Engagement</b></td><td>Replies per post, and posts that get a neighbor's answer within a day</td><td>Conversation, not just announcements</td></tr>
-<tr><td><b>Online to offline</b></td><td>Calendar events added, and events people say they went to</td><td>The point of chicago.com: neighbors meeting in person</td></tr>
-</tbody></table>
-</div></section>
+<tr><td><b>Online to offline</b></td><td>Calendar events added, and events people say they went to</td><td>Neighbors meeting in person</td></tr>
+</tbody></table></div></section>
 
-<section><div class="w">
-<h2>A moderation ladder (draft)</h2>
-<p class="mut">This is where I'd lean hardest on your product and editorial teams. A steward should know which step they're on and when to hand it up.</p>
+<section><div class="w"><h2>A moderation ladder (draft)</h2><p class="sub">This is where I'd lean hardest on your product and editorial teams. A steward should know which step they're on and when to hand it up.</p>
 <ol class="ladder">
 <li><div><b>Nudge in public.</b> A friendly reply that restates the community norm. The goal is for most disagreements to end here.</div></li>
 <li><div><b>Message in private.</b> The steward reaches out one on one before anything comes down.</div></li>
 <li><div><b>Hide and explain.</b> A post comes down with a note on which norm it broke.</div></li>
 <li><div><b>Hand it to the lead.</b> Anything about safety, a named person, or a claim the steward can't check comes to me the same day.</div></li>
 <li><div><b>Bring in editorial.</b> Possible misinformation or a story tip goes to the right newsroom contact, keeping chicago.com's role separate from WBEZ and the Sun-Times.</div></li>
-</ol>
-</div></section>
+</ol></div></section>
 
-<section><div class="w">
-<h2>My first 90 days</h2>
-<p class="mut">Observe before acting is the first rule I learned as a permaculture designer. It applies to people too.</p>
-<div class="grid">
-<div class="card"><p class="when">Days 1 to 30 · Listen</p><h3>Learn the five neighborhoods</h3><p>A day in each community with its steward. Read every feed. Meet product, marketing and editorial, and write down how stewards ask each team for help today.</p></div>
-<div class="card"><p class="when">Days 31 to 60 · Build</p><h3>Playbook version one</h3><p>Onboarding guide, posting guide, event checklist and the moderation ladder. Open the peer channel. Agree on the scorecard with the data partners.</p></div>
-<div class="card"><p class="when">Days 61 to 90 · Coach</p><h3>A plan for each neighborhood</h3><p>Each steward writes a one-page strategy for their community with me. First cohort workshop. A draft checklist for what a sixth neighborhood would need.</p></div>
-</div>
-</div></section>
+<section id="plan" class="planwrap"><div class="w panel"><h2>My first 90 days</h2><p class="sub">Observe before acting. It applies to neighborhoods too.</p>
+<div class="grid3">
+<div><h3>Days 1 to 30 · Listen</h3><p>A day in each community with its steward. Read every feed. Meet product, marketing and editorial, and write down how stewards ask each team for help today.</p></div>
+<div><h3>Days 31 to 60 · Build</h3><p>Playbook version one: onboarding, posting guide, event checklist and the moderation ladder. Open the peer channel. Agree on the scorecard.</p></div>
+<div><h3>Days 61 to 90 · Coach</h3><p>A one-page strategy per neighborhood, written with each steward. The first cohort workshop. A draft checklist for community six.</p></div>
+</div></div></section>
 
-<section><div class="w">
-<h2>Why I think I can do this</h2>
+<section class="cta"><div class="w"><h2>Why I think I can do this</h2>
 <ul class="proof">
-<li>Led Green City Market's 400+ person volunteer community. About 30 of the roughly 50 new volunteers I brought on this season kept coming back. I wrote the handbook, the training and a weekly newsletter.</li>
+<li>Led Green City Market's 400+ person volunteer community and wrote its handbook, training and weekly newsletter.</li>
 <li>Recruited, trained and supervised 125+ seasonal eco-educators. At the 2024 DNC I led about 120 volunteers per shift and coached two paid mentees across venues.</li>
 <li>Mapped 400+ partners across 28 communities for an Illinois EPA study and built the dashboard that tracked every contact and follow-up.</li>
 <li>Helped teach and certify 100+ permaculture students in person and online, in Google Classroom and Mighty Networks.</li>
 </ul>
-<div class="btns">
-<a class="btn" href="MCoburn_Resume.pdf">Resume (PDF)</a>
-<a class="btn o" href="MCoburn_CoverLetter.pdf">Cover letter (PDF)</a>
-</div>
+<div class="btns"><a class="pill" href="mailto:malik.coburn123@gmail.com">Email M Coburn</a><a class="ghost" href="MCoburn_Resume.pdf">Resume (PDF)</a><a class="ghost" href="MCoburn_CoverLetter.pdf">Cover letter (PDF)</a></div>
 </div></section>
-
-<footer><div class="w mut">
-Independent work sample by M Coburn, built from the public job posting and Chicago Public Media's October 7, 2026 launch announcement. Not affiliated with or endorsed by Chicago Public Media, chicago.com, Roundabout or New_ Public. Measures and times are proposals, not data.
-</div></footer>
+</main>
+<footer class="w foot">Independent work sample by M Coburn, built from the public job posting and Chicago Public Media's October 7, 2026 launch announcement. Not affiliated with or endorsed by Chicago Public Media, chicago.com, Roundabout or New_ Public. Measures and times are proposals, not data.</footer>
 </body></html>
