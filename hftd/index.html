@@ -36,7 +36,10 @@ td:last-child{white-space:nowrap;color:var(--mut)}
 .letter{max-width:720px;background:var(--panel);padding:clamp(18px,3vw,36px);border-radius:4px}.letter p{margin:0 0 12px}
 @media(max-width:600px){.poster .wrap{grid-template-columns:1fr}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}td:last-child{white-space:normal}}
 @media(prefers-reduced-motion:reduce){.bill div{transform:none}}
-</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script src="/favicon-anim.js" defer></script>
+</head><body>
 <section class="band poster"><div class="wrap">
 <div><p class="kick">M Coburn · Program Director candidate · Hope For The Day</p>
 <h1>I started where you did: at the show, talking to people.</h1>
