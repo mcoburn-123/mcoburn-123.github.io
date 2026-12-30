@@ -1,0 +1,5 @@
+﻿Load,What’s missing,Who has it,Status,Next step
+"Sample load 101, potatoes",Delivery confirmation,Receiving partner,Waiting,"Call the warehouse, not the office"
+"Sample load 102, apples",Carrier invoice,Carrier,Ask,Send the order number with the request
+"Sample load 103, onions",Case count differs,Partner and donor,Ask,Get both counts in writing
+"Sample load 104, squash",Nothing,Nobody,Closed,Donor receipt sent
